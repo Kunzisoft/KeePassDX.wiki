@@ -1,0 +1,7 @@
+# Welcome to the KeePassDX wiki!
+
+This wiki is intended to assist you in the installation and use of KeePass DX.
+
+The application is constantly changing, feel free to adapt and update the help procedures when necessary.
+
+## Glossary
