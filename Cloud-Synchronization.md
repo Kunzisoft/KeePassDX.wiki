@@ -4,10 +4,11 @@ It is not planned to integrate the cloud APIs directly to KeePass DX because it 
 Data synchronization has not been developed yet but is planned.
 In order to have the most complete visibility of online services that work with KeePass DX, you can leave comments to indicate if your file manager or cloud client is fully working or not depending of Android and KeePass DX version.
 
+The creation of a file manager fully compatible with WebDav and Cloud clients is under study. Feel free to mention tools that would facilitate its construction.
 
 | File manager / Cloud Client  | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
-| Direct http / https/ ftp link | **Not directly**, only  *content://* and *file://* are directly supported in the app, you have to go through an online file manager to access files by these online protocols | - | - | Yes
+| Direct http / https/ ftp link | Only  *content://* and *file://* are supported directly in the app, you have to go through an online file manager to access files by these online protocols | - | - | No
 | NextCloud App | - | Source code open, Free license | More difficult to set up for a private server | No
 | OwnCloud App | Partially | Source code open, Free license | More difficult to set up for a private server | No
 | Google Drive App | Partially, the recovered file name is not correct, synchronization is not done. #172 | Easy to use | Unopened source code, proprietary license | No
