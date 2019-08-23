@@ -7,3 +7,7 @@ The application is constantly changing, feel free to adapt and update the help p
 ## Glossary
  * [F.A.Q](https://github.com/Kunzisoft/KeePassDX/wiki/F.A.Q.)
  * [Cloud Synchronization](https://github.com/Kunzisoft/KeePassDX/wiki/Cloud-Synchronization)
+ * Form filling
+   * Clipboard
+   * [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard)
+   * [AutoFill](https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill)
