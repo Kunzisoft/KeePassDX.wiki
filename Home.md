@@ -5,3 +5,4 @@ This wiki is intended to assist you in the installation and use of KeePass DX.
 The application is constantly changing, feel free to adapt and update the help procedures when necessary.
 
 ## Glossary
+ * [F.A.Q](https://github.com/Kunzisoft/KeePassDX/wiki/F.A.Q.)
