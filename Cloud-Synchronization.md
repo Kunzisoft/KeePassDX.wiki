@@ -8,10 +8,10 @@ The creation of a file manager fully compatible with WebDav and Cloud clients is
 
 | File manager / Cloud Client  | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
-| Direct http / https/ ftp link | Only  *content://* and *file://* are supported directly in the app, you have to go through an online file manager to access files by these online protocols | - | - | No
+| Direct http / https/ ftp link | Only *content://* and *file://* are supported directly in the app, you have to go through an online file manager to access files by these online protocols | - | - | No
 | NextCloud App | - | Source code open, Free license | More difficult to set up for a private server | No
 | OwnCloud App | Partially | Source code open, Free license | More difficult to set up for a private server | No
-| Google Drive App | Partially, the recovered file name is not correct, synchronization is not done. #172 | Easy to use | Unopened source code, proprietary license | No
+| Google Drive App | Partially, the recovered file name is not correct, synchronization is not done. [#172](https://github.com/Kunzisoft/KeePassDX/issues/172) | Easy to use | Unopened source code, proprietary license | No
 | Dropbox App | - | - | - | No
 | OneDrive App | - | - | - | No
 | PCloud App | - | - | - | No
