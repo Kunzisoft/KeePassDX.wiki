@@ -1,5 +1,3 @@
-# F.A.Q
-
 ## Why KeePass DX?
 KeePass DX is an Android app implemented from Keepass password manager.
 
