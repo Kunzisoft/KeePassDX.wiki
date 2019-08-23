@@ -43,7 +43,7 @@ We're thinking about creating or modifying an open source file manager app to ma
 Not for the moment but it's planned. other features need to be done before.
 
 ## Why are updates not available at the same time on all stores?
-**PlayStore** only needs an APK generated and manually signed to be available on the store, it usually takes 20 minutes to be available because it is deployed with fastlane. But the management of the APK and its data by the google servers is obscure.
+**PlayStore** only needs an APK generated and manually signed to be available on the store, it usually takes few hours to be available because it is deployed with fastlane. But the management of the APK and its data by the google servers is obscure.
 **F-Droid**, to ensure that the code is open source, checks the sources directly on git repository (by checking the presence of new tags) and builds itself the APK that the server signs during the compilation of code and dependencies. Updating the project will take 1-5 days for F-Droid to analyze all available repositories, build sources and deploy the generated APK. So F-Droid is slower for deployment but it is run by volunteers and guaranteed a clean APK. :)
 
 ## Why a Libre, Free and Pro version?
@@ -52,6 +52,9 @@ All versions currently have the same usage features.
  * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/), for paranoids, is the version provided by F-Droid, it is guaranteed without any proprietary code and is not linked to any closed service. The app is automatically signed and compiled from the github repository. It is possible to unlock the themes with a procedure.
  * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version of the Google Play Store. It is compiled and signed by the developers and sent to the Play Store to be cataloged by Google. It has the same features as other versions with alternative themes blocked.
  * [The Pro version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro), for people who want everything, is the unlocked version of the Google Play Store. It has unlocked themes and will have content to facilitate the integration of entries for commonly used services. (It is currently available only to assist developments.)
+
+For the moment, there is no difference between Libre, Free and Pro versions code (except for access to the themes). Later, the pro version will offer content to easily fill in entries for the most used commercial services (mainly sign icons and templates for google, amazon ...) but no services in the background of the app.
+The Libre version will remain a version without any proprietary content and will not offer basic tools facilitating the recording of commonly used inputs.
 
 ## Why not give direct access to alternative themes?
 Alternative themes are present to encourage users to contribute. They might just not be there because they do not provide any usage feature but are rather cool and replace the advertisement.
