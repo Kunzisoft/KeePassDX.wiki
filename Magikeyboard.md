@@ -5,6 +5,7 @@ The Magikeyboard was created to securely copy the elements of an entry. This aut
 1. Activate "Magikeyboard" in the settings.
 
 [[images/magikeyboard/input_settings.jpg]]
+[[images/magikeyboard/keyboard_activation.jpg]]
 
   * In KeePassDX App settings `"Settings" -> "Form filling" -> "Magikeyboard"`
   * or directly in the device settings, usually `"Settings"->"Language & input" -> "Current Keyboard"`
