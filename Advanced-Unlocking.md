@@ -3,8 +3,7 @@ Biometric recognition allows you to unlock your database in a number of ways by 
 Depending on the devices, it is possible to unlock with:
 * Fingerprint
 * Face unlock
-* Device password
-* Pattern
+* Other secure locking systems compatible with your device
 
 **Warning: Advanced unlocking does not exempt you from retaining the master password of your database. This is only an help to the opening.**
 
