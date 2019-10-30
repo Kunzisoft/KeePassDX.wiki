@@ -13,7 +13,7 @@ The Magikeyboard was created to securely copy the elements of an entry. This aut
 
 1. In your form, change the default keyboard by MagiKeyboard
   * By pressing the space bar if your default keyboard permit it
-  * Or by another way (Keyboard switcher on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher) for example)
+  * Or by another way (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
 
 [[images/magikeyboard/keyboard_selection.jpg]]
 
