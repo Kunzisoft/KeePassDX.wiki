@@ -2,17 +2,16 @@ The Magikeyboard was created to securely copy the elements of an entry. This aut
 
 ## Activation
 
-1. Activate "Magikeyboard" in the settings.
+1. Activate "Magikeyboard" in the settings : 
+  * In KeePassDX App settings `"Settings" -> "Form filling" -> "Device Keyboard Settings"`
+  * or directly in the device settings, usually `"Settings"->"Language & input" -> "Current Keyboard"`
 
 [[images/magikeyboard/input_settings.jpg]]
 [[images/magikeyboard/keyboard_activation.jpg]]
 
-  * In KeePassDX App settings `"Settings" -> "Form filling" -> "Magikeyboard"`
-  * or directly in the device settings, usually `"Settings"->"Language & input" -> "Current Keyboard"`
-
 ## Usage
 
-1. In you form, change the default keyboard by MagiKeyboard
+1. In your form, change the default keyboard by MagiKeyboard
 
 [[images/magikeyboard/keyboard_selection.jpg]]
 
