@@ -4,7 +4,12 @@ It is not planned to integrate the cloud APIs directly to KeePass DX because it 
 Data synchronization has not been developed yet but is planned.
 In order to have the most complete visibility of online services that work with KeePass DX, you can leave comments to indicate if your file manager or cloud client is fully working or not depending of Android and KeePass DX version.
 
-The creation of a file manager fully compatible with WebDav and Cloud clients is under study. Feel free to mention tools that would facilitate its construction.
+**NOTE**: *You have to see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by external file manager (that can be broken if the file manager don't want to provide the element and show the error "Could not find file. Try reopening it from you file browser").*
+
+*If the link is broken, reopen the file manager first, then select the .kdbx file from it. 
+KeePass DX will then launch automatically with the right configuration (same workflow for each editor in PC).*
+
+*The creation of a file manager fully compatible with WebDav and Cloud clients is under study. Feel free to mention tools that would facilitate its construction or file managers that keep KeePass links.*
 
 | File manager / Cloud Client  | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
