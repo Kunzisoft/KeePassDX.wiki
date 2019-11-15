@@ -26,15 +26,19 @@ We allow users to save and use passwords, keys and digital identities in a secur
 You can increase the security of your database by changing the encryption algorythm and increasing the rounds of encryption keys. (In Settings -> Database Settings when your database is open) _Warning: Increase the number of rounds sparingly to have a reasonable opening time._
 
 ## Why not an online version?
-The offline and online client concepts only exists with other apps because the file access network tools are directly integrated into the code of the main app. Which is a very dubious choice knowing that it **is not normally the purpose of an Android password management app to take care of external file synchronization on clouds** (which can be under closed licensed and recover your data base), it is rather the purpose of the [file management app](https://developer.android.com/guide/topics/providers/document-provider).
+The offline and online client concepts only exists with other apps because the file access network tools are directly integrated into the code of the main app. Which is a very dubious choice knowing that it **is not normally the purpose of an Android password management app to take care of external file synchronization on clouds** (which can be under closed licensed and recover your data base), it is rather the purpose of the [file managemer app](https://developer.android.com/guide/topics/providers/document-provider).
 
 ## Can I store my data on a cloud storage?
 Yes this is possible. You can of course add the cloud app of your choice to your file manager ([NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/), [Owncloud](https://search.f-droid.org/?q=owncloud), [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android), [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs)...). We recommend using a cloud with personal server and open source license, like [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) to be sure how your databases are stored.
 
 ## How to open my database file from a cloud?
-Keepass DX uses the default file manager of your device. **If this manager is not connected to your cloud, you need to open your cloud app and select your database file.** The linked file provided by the content provider may have a strange name with series of numbers and letters (like eab4678a-33f1-4890-acba-42f1b5cbac13), an alias feature is in development for better visibility.
+Keepass DX uses the default file manager of your device. **If this manager is not connected to your cloud, you need to open your cloud app and select your database file.** The linked file provided by the content provider may have a strange name with series of numbers and letters (like eab4678a-33f1-4890-acba-42f1b5cbac13), the alias feature can be used for better visibility.
 
 We're thinking about creating or modifying an open source file manager app to make it easier to open remote files.
+
+## Why do I see an error asking me to re-open the database file from my file brower?
+KeePass DX uses one of your device's file manager and stores the generated links in the "recent databases" list.
+If the file manager used breaks the link, it is necessary to reopen the file from your manager because it does not have the functionality to keep the persistent links. (More information on [File Manager and Sync](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync))
 
 ## Can I recover my passwords on another device if I loose my main device?
 **Yes** you can, but you **must first save the .kdb or .kdbx file from your database to an external storage** (like a hardrive or a cloud). We recommend you save your data after each modification so incase you loose your android device you could retrieve the data and import it into the new KeePass DX installed on the new android device.
