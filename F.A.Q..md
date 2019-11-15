@@ -59,7 +59,7 @@ The Libre version will remain a version without any proprietary content and will
 ## Why not give direct access to alternative themes?
 Alternative themes are present to encourage users to contribute. They might just not be there because they do not provide any usage feature but are rather cool and replace the advertisement.
 
-The procedure to unlock these themes in KeePass Libre is sent by email manually so feel free to ask at [contact@kunzisoft.com](contact@kunzisoft.com) if you have made a contribution.
+The procedure to unlock these themes in KeePass Libre is sent by email manually so feel free to ask at [contact@kunzisoft.com](mailto:contact@kunzisoft.com) if you have made a contribution.
 
 ## Why KeePass DX is still in beta?
 **Developments are not yet completed** and basic features such as managing attachments and synchronization are not yet integrated. Of course, the app respects a specific update workflow to avoid bugs even in its beta version.
