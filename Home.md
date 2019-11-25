@@ -8,7 +8,7 @@ The application is constantly changing, feel free to adapt and update the help p
  * [F.A.Q](https://github.com/Kunzisoft/KeePassDX/wiki/F.A.Q.)
  * [File Manager / Sync](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync)
  * Form filling
-   * Clipboard
+   * [Clipboard](https://github.com/Kunzisoft/KeePassDX/wiki/Clipboard)
    * [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard)
    * [AutoFill](https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill)
 * [Advanced unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking)
