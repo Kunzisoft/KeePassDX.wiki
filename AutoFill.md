@@ -8,4 +8,4 @@ Copy/Paste is not the same feature of the app, when the app is started in Autofi
 
 ## Why is the autofill not available for Android devices below Android N (7.0 API 24)?
 The autofill is a service built directly into the heart of the Android system and is not present in older versions.
-But you can use the [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard), which was specifically created to overcome this problem and be compatible with older devices.
+But you can use the [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard), which was specifically created to overcome this problem and is compatible with older devices.
