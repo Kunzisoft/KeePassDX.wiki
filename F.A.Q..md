@@ -46,6 +46,9 @@ If the file manager used breaks the link, it is necessary to reopen the file fro
 ## Does this app display attachments?
 Not for the moment but it's planned. other features need to be done before.
 
+## Why is the database file smaller after a save?
+The code for the database is constantly optimized (by ordering the nodes, managing the compression, and using the adapted version of the base). The file size will be smaller but all data will be present.
+
 ## Why are updates not available at the same time on all stores?
  - **PlayStore** only needs an APK generated and manually signed to be available on the store, it usually takes few hours to be available because it is deployed with fastlane. But the management of the APK and its data by the google servers is obscure.
  - **F-Droid**, to ensure that the code is open source, checks the sources directly on git repository (by checking the presence of new tags) and builds itself the APK that the server signs during the compilation of code and dependencies. Updating the project will take 1-5 days for F-Droid to analyze all available repositories, build sources and deploy the generated APK. So F-Droid is slower for deployment but it is run by volunteers and guaranteed a clean APK. :)
