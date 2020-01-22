@@ -23,13 +23,13 @@ In order to have the most complete visibility of online services that work with 
 
 *The creation of a file manager fully compatible with WebDav and Cloud clients is under study. Feel free to mention tools that would facilitate its construction or file managers that keep KeePass links.*
 
-| File manager / Cloud Client  | Works | Pros | Cons | Officially tested
+| File manager / Cloud Client App | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
-| Direct http / https/ ftp link | Only *content://* and *file://* are supported directly in the app, you have to go through an online file manager to access files by these online protocols | - | - | No
-| NextCloud App | - | Source code open, Free license | More difficult to set up for a private server | No
-| OwnCloud App | Partially | Source code open, Free license | More difficult to set up for a private server | No
-| Google Drive App | Partially, synchronization is not done. [#172](https://github.com/Kunzisoft/KeePassDX/issues/172) | Easy to use | Unopened source code, proprietary license | No
-| Dropbox App | Breaks the file link systematically | - | Unopened source code, proprietary license | No
-| OneDrive App | - | - | Unopened source code, proprietary license | No
-| PCloud App | - | - | - | No
-| Teamdrive | - | - | - | No
+| File (default app) | Fully | Integrated by default with multiple android systems ([Lineage OS](https://lineageos.org/), [AOSP](https://source.android.com/), ...) | - | Yes
+| [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Yes | Source code open, Free license | - | No
+| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | - | Source code open, Free license | More difficult to set up for a private server | No
+| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | Partially | Source code open, Free license | More difficult to set up for a private server | No
+| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Partially, synchronization is not done. [#172](https://github.com/Kunzisoft/KeePassDX/issues/172) | Easy to use | Unopened source code, proprietary license | No
+| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Breaks the file link systematically | - | Unopened source code, proprietary license | No
+| [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
+| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | - | - | - | No
