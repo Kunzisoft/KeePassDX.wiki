@@ -1,6 +1,6 @@
 # File Manager
 
-**KeePass DX App** uses external file manager of your device and uses the connection capabilities of these third-party app to edit .kbdx files.
+**KeePass DX App** uses external file manager of your device and uses the [connection capabilities](https://developer.android.com/guide/topics/providers/document-provider) of these third-party app to edit .kbdx files.
 
 KeePass DX communicates with a separate file manager or cloud clients that can be online or offline, the goal is to encapsulate the components and stay in the philosophy of free software with the best security possible.
 
@@ -17,9 +17,11 @@ KeePass DX will then launch automatically with the right configuration.*
 
 # Compatibility
 
-The creation of a file manager fully compatible with WebDav and Cloud clients is under study. Feel free to mention tools that would facilitate its construction or file managers that keep KeePass links.
+Several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)). To overcome this problem, KeePassDX explicitly requests write access rights.
 
 In order to have the most complete visibility of online services that work with KeePass DX, you can leave comments to indicate if your file manager or cloud client is fully working or not.
+
+*The creation of a file manager fully compatible with WebDav and Cloud clients is under study. Feel free to mention tools that would facilitate its construction or file managers that keep KeePass links.*
 
 | File manager / Cloud Client  | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
