@@ -2,12 +2,15 @@ The Magikeyboard was created to securely copy the elements of an entry. This aut
 
 ## Activation
 
-1. Activate "Magikeyboard" in the settings : 
+1. Activate "Magikeyboard" in the settings: 
   * In KeePassDX App settings `"Settings" -> "Form filling" -> "Device Keyboard Settings"`
   * or directly in the device settings, usually `"Settings"->"Language & input" -> "Current Keyboard"`
 
 [[images/magikeyboard/input_settings.jpg]]
 [[images/magikeyboard/keyboard_activation.jpg]]
+
+2. *For Xiaomi devices (with MIUI) only*:
+ * Enable "Show lock screen" permissions `"Settings" -> "Manage Apps" -> "KeePassDX" -> "Other permissions" -> "Show on Lock screen"`. Otherwise you will not be able to open the app from the key button.
 
 ## Usage
 
