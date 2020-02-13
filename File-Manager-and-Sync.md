@@ -10,10 +10,14 @@ Competing data synchronization has not been developed yet but is planned.
 
 # Explanation
 
-You have to see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by external file manager (that can be broken if the file manager don't want to provide the element and show the error "Could not find file. Try reopening it from you file browser").
+You have to see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by external file manager.
+
+Several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error "Could not find file. Try reopening it from you file browser". Ask the developers of your file manager app to modify this behavior.
 
 *If the link is broken, reopen the file manager first, then select the .kdbx file from it. 
 KeePassDX will then launch automatically with the right configuration.*
+
+Note that opening a .kdb or .kdbx file from the KeePassDX "OPEN" button offers a better chance of keeping an active link (because it adds the flag [FLAG_GRANT_PERSISTABLE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent#FLAG_GRANT_PERSISTABLE_URI_PERMISSION))
 
 # Compatibility
 
@@ -30,6 +34,6 @@ In order to have the most complete visibility of online services that work with 
 | [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | - | Source code open, Free license | More difficult to set up for a private server | No
 | [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | Partially | Source code open, Free license | More difficult to set up for a private server | No
 | [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Partially, synchronization is not done. [#172](https://github.com/Kunzisoft/KeePassDX/issues/172) | Easy to use | Unopened source code, proprietary license | No
-| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Breaks the file link systematically | - | Unopened source code, proprietary license | No
+| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | Unopened source code, proprietary license | No
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
 | [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | - | - | - | No
