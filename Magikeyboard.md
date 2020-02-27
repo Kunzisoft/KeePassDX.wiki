@@ -1,22 +1,23 @@
-The Magikeyboard was created to securely copy the elements of an entry. This automatic fill mode does not depend on the autofill services of the device and does not share its information with other applications.**This is the safest way to copy an entry.**
+Created to securely copy the elements of an entry.
+This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps.**This is the safest way to copy an entry.**
 
 ## Activation
 
 1. Activate "Magikeyboard" in the settings: 
-  * In KeePassDX App settings `"Settings" -> "Form filling" -> "Device Keyboard Settings"`
-  * or directly in the device settings, usually `"Settings"->"Language & input" -> "Current Keyboard"`
+  * In the KeePassDX app settings `"Settings" -> "Form filling" -> "Device Keyboard Settings"`
+  * OR directly from the device settings, usually `"Settings"->"Language & Input" -> "Current Keyboard"`
 
 [[images/magikeyboard/input_settings.jpg]]
 [[images/magikeyboard/keyboard_activation.jpg]]
 
 2. *For Xiaomi devices (with MIUI) only*:
- * Enable "Show lock screen" permissions `"Settings" -> "Manage Apps" -> "KeePassDX" -> "Other permissions" -> "Show on Lock screen"`. Otherwise you will not be able to open the app from the key button.
+ * Turn on "Show lock screen" permissions `"Settings" → "Manage Apps" → "KeePassDX" → "Other permissions" → "Show on Lock screen"`. Otherwise you will not be able to open the app from the key button.
 
 ## Usage
 
-1. In your form, change the default keyboard by MagiKeyboard
-  * By pressing the space bar if your default keyboard permit it
-  * Or by another way (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
+1. In your form, change the default keyboard with MagiKeyboard
+  * By pressing the space bar (if your default keyboard permits it)
+  * OR in another way: (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
 
 [[images/magikeyboard/keyboard_selection.jpg]]
 
@@ -34,6 +35,6 @@ The Magikeyboard was created to securely copy the elements of an entry. This aut
 
 [[images/magikeyboard/close_database.jpg]]
 
-5. Back to your previous keyboard by pressing the keyboard button.
+5. Go back to your previous keyboard by pressing the keyboard button.
 
 [[images/magikeyboard/change_default_keyboard.jpg]]
