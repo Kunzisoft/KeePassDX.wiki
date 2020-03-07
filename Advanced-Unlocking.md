@@ -6,7 +6,7 @@ Depending on the devices, it is possible to unlock with:
 * Face unlock
 * Other secure locking systems compatible with your device
 
-**Warning: Advanced unlocking does not exempt you from remembering the master password of your database. This is only a convenient way of opening the database.**
+**Warning: Advanced unlocking does not exempt you from remembering the master password of your database. This is only a convenient way to open your database.**
 
 # How to set up biometric scanning for advanced unlocking?
 
