@@ -9,20 +9,67 @@ Depending on the devices, it is possible to unlock with:
 **Warning: Advanced unlocking does not exempt you from remembering the master password of your database. This is only a convenient way of opening the database.**
 
 # How to set up biometric scanning for advanced unlocking?
-1. Save your biometric for your device in the settings of the device.
-2. Enter your database lock credentials
-3. Open the biometric prompt by clicking the biometric button.
+
+## A. Configure biometrics in the device
+*This procedure is based on version 10 of Android to register a fingerprint. If you want to register a facial print or if you have another version of Android, the procedure may be different, please refer to the manual of your device.*
+
+1. Click on the biometric button when no fingerprint is saved on the device.
+
+[[images/biometric/not_set_up.jpg]]
+
+2. Select "Fingerprint" from the menu.
+
+[[images/biometric/fingerprint_setting.jpg]]
+
+3. Choose a screen lock
+
+[[images/biometric/fingerprint_setting_screen_lock.jpg]]
+[[images/biometric/fingerprint_setting_set_password.jpg]]
+
+**Note: KeePassDX will not be able to operate biometric recognition if a screen lock is not defined.**
+
+4. Register your fingerprint
+
+[[images/biometric/fingerprint_setting_explanation.jpg]]
+[[images/biometric/fingerprint_setting_added.jpg]]
+
+[[images/biometric/fingerprint_setting_list.jpg]]
+
+*You should see the new fingerprint saved in your device*
+
+5. Return to KeePassDX to link a database to the registered fingerprint
+
+## B. Link database credentials to biometric recognition
+
+1. Insert the credentials of the database (password, key file, ...)
+2. Open the biometric prompt by clicking the biometric button.
+
+[[images/biometric/type_passord.jpg]]
+
 4. Use your biometric unlock method to store your database lock password securely.
 
-# Usage
-1. Open the biometric prompt by clicking the biometric button.
-2. Scan your fingerprint to open the database when password is turned off.
-3. _Optional_: Change the preference to quickly open the biometric prompt (to not repeat step 1.) in: 
-  * Settings → Advanced unlock → Auto open biometric prompt
+[[images/biometric/save_recognition.jpg]]
+
+**Note: the database must open by itself, if this is not the case, an error has occurred. Check if the credentials are correct and the error messages.**
+
+## C. Use biometric recognition to open the database
+
+1. Open the biometric prompt by clicking the biometric button when a database is linked to a fingerprint (The credentials check boxes should not be checked).
+
+[[images/biometric/open_database.jpg]]
+
+2. Scan your fingerprint to open the database.
+
+[[images/biometric/open_recognition.jpg]]
+
+## D. _Optional_ Change preference to quickly open the biometric prompt
+It is possible to automate the opening of the biometric prompt in the parameters (to not repeat step C.1.) in: 
+  * *Settings → Advanced unlock → Auto open biometric prompt*
 
 # Errors
 If "The keystore is not properly initialized." is displayed, the keystore on your device is not accessible to store or retrieve a secure biometric key.
 The problem can happen if:
+* You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
-* The keystore has corrupted keys. In this case, it may be necessary to delete the current keys from the app. (Settings → Advanced Unlock → Delete encryption keys) or delete the keystore file (/data/misc/keystore/user_0/)
+* The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (Settings → Advanced Unlock → Delete encryption keys) or delete the keystore file (/data/misc/keystore/user_0/)
 * Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable biometric recognition.
