@@ -14,9 +14,9 @@ Press the small pop-up when it appears, you will then be asked to select an entr
 
 The service automatically fills in the user and password fields.
 
-# Remarks
+# Improvements
 
-Copy/paste is a different function of the app. When KeePassDX is started in autofill mode (after clicking "Sign in with KeePassDX"), each entry becomes a callback function that returns username and password.
+There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
 
 ## Why is the auto-fill not available for Android devices running anything before Android 8.0 (API level 26)?
 The [auto-fill](https://developer.android.com/guide/topics/text/autofill) service is built directly into the heart of the Android system, and was not present in earlier versions.
@@ -25,17 +25,13 @@ KeePassDX will not use the [accessibility service](https://developer.android.com
 
 You can however use the [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard), which was specifically created to overcome this problem and is compatible with older devices.
 
-## Improvements
+## Password form recognition
+The form to fill in username and password is recognized if explicitly defined with [`android:autofillHints`](https://developer.android.com/reference/android/R.styleable#View_autofillHints) or if it contains [`input`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) elements (with types : *username* and *password*). Otherwise, the dialog box is not offered. When KeePassDX is started in autofill mode (after clicking "Sign in with KeePassDX"), each entry becomes a callback function that returns username and password. If you want other behavior, please request it.
 
-There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
-
-# Password form recognition
-The form to fill in username and password is recognized if explicitly defined with [`android:autofillHints`](https://developer.android.com/reference/android/R.styleable#View_autofillHints) or if it contains [`input`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) elements (with types : *username* and *password*). Otherwise, the dialog box is not offered. If you want other behavior, please request it.
-
-# Chrome Bug
+## Chrome Bug
 The Chrome browser may not offer autofill, this is a known bug that cannot be resolved from the KeePassDX app. It's a Chrome bug, try updating your browser or changing it by antoher if autofill is a feature you want.
 
-# Autofill disabled
+## Autofill disabled
 The autofill may not work if the form has explicitly requested to disable autofill (with [`importantForAutofill="no"`](https://developer.android.com/reference/android/R.styleable#View_importantForAutofill) or [`autocomplete="off"`](https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning_off_form_autocompletion)). In this case, ask the application or website to remove these tags.
 
 *Part of the autofill code is inspired by [Android-AutofillFramework](https://github.com/googlesamples/android-AutofillFramework).*
