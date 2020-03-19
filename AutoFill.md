@@ -30,12 +30,12 @@ You can however use the [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wi
 There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
 
 # Password form recognition
-The form to fill in username and password is recognized if explicitly defined with `android:autofillHints` or if it contains input methods (username and password). Otherwise, the dialog box is not offered. If you want other behavior, please request it.
+The form to fill in username and password is recognized if explicitly defined with [`android:autofillHints`](https://developer.android.com/reference/android/R.styleable#View_autofillHints) or if it contains [`input`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) elements (with types : *username* and *password*). Otherwise, the dialog box is not offered. If you want other behavior, please request it.
 
 # Chrome Bug
 The Chrome browser may not offer autofill, this is a known bug that cannot be resolved from the KeePassDX app. It's a Chrome bug, try updating your browser or changing it by antoher if autofill is a feature you want.
 
 # Autofill disabled
-The autofill may not work if the form has explicitly requested to not have an autofill (with *[importantForAutofill="no"](https://developer.android.com/reference/android/R.styleable#View_importantForAutofill)* or *[autocomplete="off"](https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning_off_form_autocompletion)*). In this case, ask the application or website to remove these tags.
+The autofill may not work if the form has explicitly requested to disable autofill (with [`importantForAutofill="no"`](https://developer.android.com/reference/android/R.styleable#View_importantForAutofill) or [`autocomplete="off"`](https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning_off_form_autocompletion)). In this case, ask the application or website to remove these tags.
 
 *Part of the autofill code is inspired by [Android-AutofillFramework](https://github.com/googlesamples/android-AutofillFramework).*
