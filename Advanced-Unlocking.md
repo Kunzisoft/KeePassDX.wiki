@@ -67,10 +67,10 @@ It is possible to automate the opening of the biometric prompt in the parameters
   * *Settings → Advanced unlock → Auto open biometric prompt*
 
 # Errors
-If "The keystore is not properly initialized." is displayed, the keystore on your device is not accessible to store or retrieve a secure biometric key.
+If a keystore error is displayed, the keystore on your device is not accessible to store or retrieve a secure biometric key.
 The problem can happen if:
 * You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
-* If the keystore operation failed. Your custom ROM or firmware may have disable key writing. Check in your device settings.
+* The keystore operation failed. Your custom ROM or firmware may have disable key writing. Check in your device settings.
 * The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (Settings → Advanced Unlock → Delete encryption keys) or delete the keystore file (/data/misc/keystore/user_0/)
 * Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable biometric recognition.
