@@ -18,7 +18,7 @@ The service automatically fills in the user and password fields.
 
 There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
 
-## Why is the auto-fill not available for Android devices running anything before Android 8.0 (API level 26)?
+## Why is the auto-fill not available for Android devices before Android 8.0 (API level 26)?
 The [auto-fill](https://developer.android.com/guide/topics/text/autofill) service is built directly into the heart of the Android system, and was not present in earlier versions.
 
 KeePassDX will not use the [accessibility service](https://developer.android.com/reference/android/accessibilityservice/AccessibilityService) for older devices. It is a service which is not made for this purpose, and this technical aspect is deprecated by Google. In addition, this will require too much work for devices that are no longer produced.
