@@ -10,7 +10,7 @@ Competing data synchronization has not been developed, but is planned.
 
 # Explanation
 
-You want see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by an external file manager.
+You should see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by an external file manager.
 
 Several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error "Could not find file. Try reopening it from you file browser". Ask the developers of your file manager app to modify this behavior.
 
