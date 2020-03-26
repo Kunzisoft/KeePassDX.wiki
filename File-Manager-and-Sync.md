@@ -21,13 +21,11 @@ Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a
 
 # Compatibility
 
-Several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)).
+When using Storage Access Framework, write permissions are no longer required. But beware of the links provided, if you select your file from the list of recent files, the file may be read-only. Several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)).
 
-When using Storage Access Framework, write permissions are no longer required. But beware of the links provided, if you select your file from the list of recent files, the file may be read-only, so it is advisable to choose it from the root of the mounted disks.
+In order to have the most complete visibility of file services that work with KeePassDX, you can leave comments to indicate whether your file manager or cloud client works fully working or not.
 
-In order to have the most complete visibility of online services that work with KeePassDX, you can leave comments to indicate whether your file manager or cloud client works fully working or not.
-
-*The creation of a file manager fully compatible with WebDAV and cloud clients is being persued. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
+*The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
 
 | File manager / cloud client app | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
