@@ -37,3 +37,4 @@ In order to have the most complete visibility of the file services that work wit
 | [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | Unopened source code, proprietary license | No
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
 | [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | - | - | - | No
+| [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link systematically | - | Unopened source code, proprietary license | No
