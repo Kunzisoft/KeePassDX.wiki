@@ -1,6 +1,6 @@
 # File Manager
 
-The **KeePassDX** app uses the default external file manager of your device and the [connection capabilities](https://developer.android.com/guide/topics/providers/document-provider) of theis third-party app to edit .kbdx files.
+The **KeePassDX** app uses your device's external file managers and the [connection capabilities](https://developer.android.com/guide/topics/providers/document-provider) of these third-party app to edit .kbdx files.
 
 KeePassDX communicates with a separate file manager, or cloud clients that can be online or offline, the goal is to encapsulate the components, in the philosophy of libre software with the best security possible.
 
