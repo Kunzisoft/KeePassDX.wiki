@@ -12,7 +12,7 @@ Competing data synchronization has not been developed, but is planned.
 
 You should see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by an external file manager.
 
-Several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error "Could not find file. Try reopening it from you file browser". Ask the developers of your file manager app to modify this behavior.
+Several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error `Access to the file has been revoked. Please reopen it from the associated file manager.` or `Could not find file. Try reopening it from you file browser`. You must therefore reselect the database file from your file manager. (You can ask the developers of your file manager app to modify this behavior.)
 
 *If the link is broken, re-open the file manager first, then select the .kdbx file from it. 
 KeePassDX will then launch automatically with the right configuration.*
