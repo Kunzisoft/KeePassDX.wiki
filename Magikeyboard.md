@@ -10,7 +10,7 @@ This automatic fill mode does not depend on the auto-fill services of the device
 [[images/magikeyboard/input_settings.jpg]]
 [[images/magikeyboard/keyboard_activation.jpg]]
 
-2. *For Xiaomi devices (with MIUI) only*:
+2. *For Xiaomi devices (with MIUI)*:
  * Turn on "Show lock screen" permissions `"Settings" → "Manage Apps" → "KeePassDX" → "Other permissions" → "Show on Lock screen"`. Otherwise you will not be able to open the app from the key button.
 
 ## Usage
