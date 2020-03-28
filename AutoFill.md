@@ -4,7 +4,10 @@
 
 You must select **KeePass from autofilling** in the *Autofill service* menu on your device.
 
-A dialog box may ask you if you are sure to trust the app: **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
+1. A dialog box may ask you if you are sure to trust the app: **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
+
+2. For Xiaomi devices (with MIUI):
+Turn on "Show lock screen" permissions "Settings" → "Manage Apps" → "KeePassDX" → "Other permissions" → "Show on Lock screen". Otherwise you will not be able to open the app from the key button.
 
 # Usage
 
