@@ -5,13 +5,13 @@ KeePassDX was created to meet the security and usability needs of having a KeePa
  * Easy secure password management and form filling tools.
  * Only libre software tools to guarantee the security of the app.
  * Libre software store and no closed API
- * Native langage (Java) for weight, security and a better integration of the app.
+ * Native langage (Kotlin, Java, C) for a small app size, security and a better integration.
  * Android design, architecture and ergonomics.
 
 ## What makes KeePassDX stand out from other password managers?
  * Your sensitive data is not stored on a private server or in a closed cloud. You have control of your passwords.
  * KeePass file standards are used to maintain compatibility and portability with different devices (computers and portable devices with different operating systems).
- * The code is libre software, meaning you can check how the encryption algorithms are implemented.
+ * The code is open source, meaning you can check how the encryption algorithms are implemented.
  * The developers are attentive to your needs, and can even integrate the features you define.
  * No advertising. Not even in the free version.
 
@@ -27,15 +27,13 @@ Users are allowed to save and use passwords, keys and digital identities in a se
 You can increase the security of your database by changing the encryption algorithm and increase the rounds of encryption keys. (In Settings → Database Settings when your database is open) _Warning: Increase the number of rounds sparingly to maintain a reasonable opening time._
 
 ## Why not an online version?
-The offline and online client concepts only exists ih other apps because the file access network tools are directly integrated into the code of the main app. This is a very dubious choice considering **it is not normally the purpose of an Android password management app to take care of external file synchronization on clouds** (which can be under closed licensed and recover your database), it is rather the purpose of the [file manager app](https://developer.android.com/guide/topics/providers/document-provider).
+The offline and online client concepts only exists in other apps because the file access network tools are directly integrated into the code of the main app. It’s a choice that doesn’t meet design and safety standards considering **it is not normally the purpose of an Android password editor app to take care of external file synchronization on clouds** (which can be under closed licensed and recover your database), it is rather the purpose of the [file manager app](https://developer.android.com/guide/topics/providers/document-provider). Of course, you use the file manager you want, whether it is connected to internet or not.
 
 ## Can I store my data in cloud storage?
-Yes. You can of course add the cloud app of your choice to your file manager ([NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/). We recommend using a cloud with a personal server and AGPLv3+ license, like [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/). If you want a minimal tool, use [BorgBackup](https://borgbackup.readthedocs.io/en/stable/).
+Yes. You can of course add the cloud app of your choice to your file manager. We recommend using a cloud with a personal server and AGPLv3+ license. You can find a non-exhaustive [list of compatible file managers](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync#compatibility) on the wiki.
 
 ## How do I open my database file from a cloud?
-KeepassDX uses the default file manager on your device. **If this manager is not connected to your cloud, you need to open your cloud app and select your database file.** The linked file provided by the content provider may have a strange name with a series of numbers and letters (like eab4678a-33f1-4890-acba-42f1b5cbac13), the alias feature can be used for better visibility.
-
-Creating or modifying an existing libre file manager app would make it easier to open remote files.
+KeepassDX uses the file managers on your device. **If your default manager is not connected to your cloud, you need to open your cloud app and select your database file.** The linked file provided by the content provider may have a strange name, the alias feature can be used for better visibility.
 
 ## Why do I see an error asking me to re-open the database file from my file browser?
 KeePassDX uses one of your device's file manager and stores the generated links in the "recent databases" list.
@@ -45,7 +43,7 @@ If the selected file manager breaks the link, it is necessary to re-open the fil
 **Yes**, but you **must save the .kdb or .kdbx file from your database to external storage first** (like a hard-drive or to a secure cloud). It is recommended to save your data after each modification in case you loose your Android device. That way you can retrieve the data and import it into a new installation of KeePass DX on your new Android device.
 
 ## Does this app display attachments?
-Not at the moment, but it's planned. Other features take precedence.
+**Yes**, you can download your attached files but the upload code is not yet done. This feature is intended but must be designed in a secure manner because uses critical data. You can contribute if you are interested in its design.
 
 ## Why is the database file smaller after a save?
 The code for the database is constantly optimized (by ordering the nodes, managing the compression, and using the adapted version of the base). The filesize will be smaller, but all data will be present.
@@ -65,15 +63,12 @@ For the moment, there is no difference between the Libre, Free and Pro version o
 The Libre version will remain a version without any proprietary content and will not offer basic tools facilitating the recording of commonly used inputs.
 
 ## Why not give direct access to alternative themes?
-Instead of providing any functionality, they are a cool incentive to contribute, and replace the advertisement.
+Instead of directly providing these optional visual styles, they are an incentive to contribute and replace advertising without depriving users of functionality in the free version.
 
 The procedure to unlock these themes in KeePass Libre is sent by e-mail manually so feel free to ask at [contact@kunzisoft.com](mailto:contact@kunzisoft.com) if you have made a contribution.
 
 ## Why is KeePassDX still in beta?
-**Developments are not yet completed** and basic features such as managing attachments and synchronization are not yet integrated. Of course, the app respects a specific update workflow to avoid bugs even in its beta version.
-
-## Is an iOS version planned?
-**Yes**, but the Android version is used by a majority of users and only if there is high demand.
+**Developments are not yet completed** and we want to make sure that no bug is present for the stability and the security. Of course, the app respects a specific update workflow to avoid bugs even in its beta version.
 
 ## Can I suggest features and report bugs for the app?
 **Yes**, do so on GitHub: [https://github.com/Kunzisoft/KeePassDX/issues](https://github.com/Kunzisoft/KeePassDX/issues)
