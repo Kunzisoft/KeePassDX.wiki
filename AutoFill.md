@@ -32,7 +32,7 @@ You can however use the [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wi
 The form to fill in username and password is recognized if explicitly defined with [`android:autofillHints`](https://developer.android.com/reference/android/R.styleable#View_autofillHints) or if it contains [`input`](https://developer.mozilla.org/en-US/docs/Web/HTML/Element/input) elements (with types : *username* and *password*). Otherwise, the dialog box is not offered. When KeePassDX is started in autofill mode (after clicking "Sign in with KeePassDX"), each entry becomes a callback function that returns username and password. If you want other behavior, please request it.
 
 ## Chrome Bug
-The Chrome browser may not offer autofill, this is a known bug that cannot be resolved from the KeePassDX app. It's a Chrome bug, try updating your browser or changing it by antoher if autofill is a feature you want.
+The Chrome browser may not offer autofill, this is a known bug that cannot be resolved from the KeePassDX app. It's a Chrome bug, try updating your browser or changing it by another if autofill is a feature you want.
 
 ## Autofill disabled
 The autofill may not work if the form has explicitly requested to disable autofill (with [`importantForAutofill="no"`](https://developer.android.com/reference/android/R.styleable#View_importantForAutofill) or [`autocomplete="off"`](https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning_off_form_autocompletion)). In this case, ask the application or website to remove these tags.
