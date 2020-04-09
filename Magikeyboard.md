@@ -13,8 +13,10 @@ This automatic fill mode does not depend on the auto-fill services of the device
 2. Activate special OS settings:
 
 Activating settings in your system may be necessary to use Magikeyboard, otherwise you will not be able to open the app from the key button.
+
 *Batterie saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Magikeyboard. In this case, set the parameter `"Battery Saver"` to `"No restriction"`. (Note that the app does not use the battery unnecessarily)
+
 *For Xiaomi devices (with MIUI)*:
  * Turn on "Show lock screen" permissions `"Settings" → "Manage Apps" → "KeePassDX" → "Other permissions" → "Show on Lock screen"`.
 
