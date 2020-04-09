@@ -7,7 +7,7 @@ You must select **KeePass from autofilling** in the *Autofill service* menu on y
 1. A dialog box may ask you if you are sure to trust the app: **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
 2. *Autofill does not normally require permissions, but some systems require the activation of special permissions.*:
-Turn on "Display pop-up windows while running in the background" permissions. Otherwise you will not be able to open the app from the popup.
+Turn on `Display pop-up windows while running in the background` permissions. Otherwise you will not be able to open the app from the popup.
 
 # Usage
 
