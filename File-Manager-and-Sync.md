@@ -35,10 +35,12 @@ KeePassDX will then launch automatically with the right configuration.*
 
 ## Why disparate compatibility?
 
-When using Storage Access Framework, write permissions are no longer required. But beware of the links provided, if you select your file from the list of recent files, the file may be read-only. Several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)).
-Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a better chance of keeping an active link (because it adds the flag FLAG_GRANT_PERSISTABLE_URI_PERMISSION)
+File managers content providers must be compatible with the standard intents [ACTION_OPEN_DOCUMENT](https://developer.android.com/reference/android/content/Intent#ACTION_OPEN_DOCUMENT), [ACTION_CREATE_DOCUMENT](https://developer.android.com/reference/android/content/Intent#ACTION_CREATE_DOCUMENT) and keep the links active with the flag [FLAG_GRANT_PERSISTABLE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent#FLAG_GRANT_PERSISTABLE_URI_PERMISSION) to be fully functional. 
+**These methods are standardized and provided in the official documentation of Android, so it is not the fault of KeePassDX if your preferred file manager does not use these methods.**
 
-File managers content providers must be compatible with the standard intents [ACTION_OPEN_DOCUMENT](https://developer.android.com/reference/android/content/Intent#ACTION_OPEN_DOCUMENT), [ACTION_CREATE_DOCUMENT](https://developer.android.com/reference/android/content/Intent#ACTION_CREATE_DOCUMENT) and keep the links active with the flag [FLAG_GRANT_PERSISTABLE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent#FLAG_GRANT_PERSISTABLE_URI_PERMISSION) to be fully functional.
+When using Storage Access Framework, write permissions are no longer required.
+But beware of the links provided, if you select your file from the list of recent files, the file may be read-only because several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)) or the link is simply break.
+Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a better chance of keeping an active link (because it adds appropriate flags)
 
 Write permissions are only used for file managers that use the [ACTION_GET_CONTENT](https://developer.android.com/reference/android/content/Intent#ACTION_GET_CONTENT) intent in order to maintain compatibility with managers who cannot use the standard method.
 **Write permissions in KeePass are therefore not normally necessary if the manager has been created correctly.**
