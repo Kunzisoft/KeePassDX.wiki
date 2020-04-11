@@ -45,4 +45,5 @@ Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a
 Write permissions are only used for file managers that use the [ACTION_GET_CONTENT](https://developer.android.com/reference/android/content/Intent#ACTION_GET_CONTENT) intent in order to maintain compatibility with managers who cannot use the standard method.
 **Write permissions in KeePass are therefore not normally necessary if the manager has been created correctly.**
 
-Competing data synchronization has not been developed, but is planned.
+## Synchronization
+Synchronization of KeePass files makes it possible to update the data of the same file opened and modified from two places at the same time. For the moment, this functionality is not implemented because it requires an in-depth study on the recording of concurrent data (but is planned). It is therefore recommended, for the moment, to close the database and reopen it if an external modification to the file has been made.
