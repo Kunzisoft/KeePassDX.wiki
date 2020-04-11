@@ -1,6 +1,6 @@
 # File Manager
 
-The **KeePassDX** app uses your device's external file managers and the [*storage access framework* connection capabilities](https://developer.android.com/guide/topics/providers/document-provider) of these third-party app to edit .kbdx files.
+The **KeePassDX** app uses your device's external file managers and the [*storage access framework* connection capabilities](https://developer.android.com/guide/topics/providers/document-provider) of these third-party app to edit database files.
 
 You should see KeePassDX as a file editor and not a file manager. Links in the list of recent databases are only quick references to access historic links provides by the external file manager used to open your database file.
 
@@ -9,8 +9,6 @@ You should see KeePassDX as a file editor and not a file manager. Links in the l
 KeePassDX communicates with a separate file manager, or cloud clients that can be online or offline, the goal is to encapsulate the components, in the philosophy of libre software with the best security possible.
 
 In order to have the most complete visibility of the file services that work with KeePass, you can leave comments to indicate whether your file manager or your cloud client is fully working or not.
-
-*The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
 
 | File manager / cloud client app | Works | Pros | Cons | Officially tested
 | --- | --- | --- | -------- | --- |
@@ -23,6 +21,8 @@ In order to have the most complete visibility of the file services that work wit
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
 | [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | - | - | - | No
 | [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link systematically | - | Unopened source code, proprietary license | No
+
+*The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
 
 # Explanation
 
