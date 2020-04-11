@@ -2,26 +2,11 @@
 
 The **KeePassDX** app uses your device's external file managers and the [*storage access framework* connection capabilities](https://developer.android.com/guide/topics/providers/document-provider) of these third-party app to edit .kbdx files.
 
-KeePassDX communicates with a separate file manager, or cloud clients that can be online or offline, the goal is to encapsulate the components, in the philosophy of libre software with the best security possible.
-
-It is not planned to integrate the cloud APIs directly in KeePassDX, because it would be necessary to integrate each client one-by-one (incidentally this could cause security breaches and is not necessarily compatible with the libre licensed code-base).
-
-Competing data synchronization has not been developed, but is planned.
-
-# Explanation
-
-You should see KeePassDX as a file editor. Links in "recent databases" are only quick references to access historic links provides by an external file manager.
-
-Several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error `Access to the file revoked by the file manager` or `Could not find file. Try reopening it from you file browser`. You must therefore reselect the database file from your file manager. (You can ask the developers of your file manager app to modify this behavior.)
-
-*If the link is broken, re-open the file manager first, then select the .kdbx file from it. 
-KeePassDX will then launch automatically with the right configuration.*
-
-Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a better chance of keeping an active link (because it adds the flag [FLAG_GRANT_PERSISTABLE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent#FLAG_GRANT_PERSISTABLE_URI_PERMISSION))
+You should see KeePassDX as a file editor and not a file manager. Links in the list of recent databases are only quick references to access historic links provides by the external file manager used to open your database file.
 
 # Compatibility
 
-When using Storage Access Framework, write permissions are no longer required. But beware of the links provided, if you select your file from the list of recent files, the file may be read-only. Several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)).
+KeePassDX communicates with a separate file manager, or cloud clients that can be online or offline, the goal is to encapsulate the components, in the philosophy of libre software with the best security possible.
 
 In order to have the most complete visibility of the file services that work with KeePass, you can leave comments to indicate whether your file manager or your cloud client is fully working or not.
 
@@ -38,3 +23,24 @@ In order to have the most complete visibility of the file services that work wit
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
 | [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | - | - | - | No
 | [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link systematically | - | Unopened source code, proprietary license | No
+
+# Explanation
+
+It is not planned to integrate the cloud APIs directly in KeePassDX, because it would be necessary to integrate each client one-by-one (incidentally this could cause security breaches and is not necessarily compatible with the libre licensed code-base).
+
+Several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error `Access to the file revoked by the file manager` or `Could not find file. Try reopening it from you file browser`. You must therefore reselect the database file from your file manager. (You can ask the developers of your file manager app to modify this behavior.)
+
+*If the link is broken, re-open the file manager first, then select the .kdbx file from it. 
+KeePassDX will then launch automatically with the right configuration.*
+
+## Why disparate compatibility?
+
+When using Storage Access Framework, write permissions are no longer required. But beware of the links provided, if you select your file from the list of recent files, the file may be read-only. Several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)).
+Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a better chance of keeping an active link (because it adds the flag FLAG_GRANT_PERSISTABLE_URI_PERMISSION)
+
+File managers content providers must be compatible with the standard intents [ACTION_OPEN_DOCUMENT](https://developer.android.com/reference/android/content/Intent#ACTION_OPEN_DOCUMENT), [ACTION_CREATE_DOCUMENT](https://developer.android.com/reference/android/content/Intent#ACTION_CREATE_DOCUMENT) and keep the links active with the flag [FLAG_GRANT_PERSISTABLE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent#FLAG_GRANT_PERSISTABLE_URI_PERMISSION) to be fully functional.
+
+Write permissions are only used for file managers that use the [ACTION_GET_CONTENT](https://developer.android.com/reference/android/content/Intent#ACTION_GET_CONTENT) intent in order to maintain compatibility with managers who cannot use the standard method.
+**Write permissions in KeePass are therefore not normally necessary if the manager has been created correctly.**
+
+Competing data synchronization has not been developed, but is planned.
