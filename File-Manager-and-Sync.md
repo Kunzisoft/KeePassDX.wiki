@@ -8,19 +8,21 @@ You should see KeePassDX as a file editor and not a file manager. Links in the l
 
 KeePassDX communicates with a separate file manager, or cloud clients that can be online or offline, the goal is to encapsulate the components, in the philosophy of libre software with the best security possible.
 
+**Important note: in many cloud applications, you must select your database files from the cloud app and not from KeePassDX.**
+
 In order to have the most complete visibility of the file services that work with KeePass, you can leave comments to indicate whether your file manager or your cloud client is fully working or not.
 
 | File manager / cloud client app | Works | Pros | Cons | Officially tested
-| --- | --- | --- | -------- | --- |
+| --- | --- | --- | --- | --- |
 | File (default app) | Fully | Integrated by default with multiple Android systems ([Lineage OS](https://lineageos.org/), [AOSP](https://source.android.com/), ...) | - | Yes
-| [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Yes | Libre | - | No
-| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | - | Libre | More difficult to set up for a private server | No
-| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | Partially | Libre | More difficult to set up for a private server | No
-| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Partially, synchronization is not done. [#172](https://github.com/Kunzisoft/KeePassDX/issues/172) | Easy to use | Unopened source code, proprietary license | No
-| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | Unopened source code, proprietary license | No
+| [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Fully | Libre, connection to an FTP server | Does not integrate other cloud applications | Yes
+| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | Fully if integrated with de default File app | Libre | More difficult to set up for a private server | Yes (3.11.0)
+| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | - | Libre | More difficult to set up for a private server | No
+| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Fully if integrated with de default File app [#172](https://github.com/Kunzisoft/KeePassDX/issues/172) | Easy to use | Unopened source code, proprietary license | Yes (2.19.212.04.80)
+| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Partially. Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | Unopened source code, proprietary license | No
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
-| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes | - | - | No
-| [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link systematically | - | Unopened source code, proprietary license | No
+| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes. In its latest version | - | - | No
+| [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link after a file modification | - | Unopened source code, proprietary license | No
 
 *The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
 
@@ -45,5 +47,5 @@ Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a
 Write permissions are only used for file managers that use the [ACTION_GET_CONTENT](https://developer.android.com/reference/android/content/Intent#ACTION_GET_CONTENT) intent in order to maintain compatibility with managers who cannot use the standard method.
 **Write permissions in KeePass are therefore not normally necessary if the manager has been created correctly.**
 
-## Synchronization
-Synchronization of KeePass files makes it possible to update the data of the same file opened and modified from two places at the same time. For the moment, this functionality is not implemented because it requires an in-depth study on the recording of concurrent data (but is planned). It is therefore recommended, for the moment, to close the database and reopen it if an external modification to the file has been made.
+## Native synchronization
+Native synchronization of KeePass files makes it possible to update the data of the same file opened and modified from two places at the same time. Unfortunately, this functionality is not yet implemented because it requires an in-depth study on the recording of concurrent data (but is planned). It is therefore recommended, at the moment, to close the database and reopen it if an external modification to the file has been made.
