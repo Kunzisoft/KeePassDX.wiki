@@ -17,6 +17,22 @@ Press the small pop-up when it appears, you will then be asked to select an entr
 
 The service automatically fills in the user and password fields.
 
+# Auto-search
+
+It is possible to configure entries to automatically proposes the correct credentials.
+In fact, you can create custom fields for automatic searches of an app or web site because the parser looks in all entry fields and returns up to 6 credentials but it is advisable to respect the conventions below for better compatibility.
+
+## Application
+
+You must complete a **custom field** with the name `applicationId` and as value the application Id of the app.
+It is easy to see the application id when the autofill requests to connect. _It is indicated next to the "app" icon on a green background._
+
+## Website
+
+You must complete the field `URL` with the corresponding http or https link.
+Note: only the web domain is really important (it may be different if you are on a mobile version of the visited site) 
+It is easy to see the web domain when the autofill requests to connect. _It is indicated next to the "web" icon on a green background._
+
 # Improvements
 
 There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
