@@ -16,10 +16,11 @@ In order to have the most complete visibility of the file services that work wit
 | --- | --- | --- | --- | --- |
 | File (default app) | Fully | Integrated by default with multiple Android systems ([Lineage OS](https://lineageos.org/), [AOSP](https://source.android.com/), ...) | - | Yes
 | [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Fully | Libre, connection to an FTP server | Does not integrate other cloud applications | Yes
-| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | Fully if integrated with de default File app | Libre | More difficult to set up for a private server | Yes (3.11.0)
-| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | - | Libre | More difficult to set up for a private server | No
-| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Fully if integrated with default File app | Easy to use | Unopened source code, proprietary license | Yes (2.19.212.04.80)
-| [RCX](https://play.google.com/store/apps/details?id=io.github.x0b.rcx) | Partially. Works from the application itself | Easy to use, connections to a large amount of remote services. Opened source code | Contains proprietary APIs | No
+| [RCX](https://play.google.com/store/apps/details?id=io.github.x0b.rcx) | Partially. Works from the application itself | Easy to use, connections to a large amount of remote services (HTTP, FTP, SFTP, WEBDAV). Opened source code | Contains proprietary APIs | No
+| [Mixplorer](https://labs.xda-developers.com/store/app/com.mixplorer) | Fully | Easy to use, connections to a large amount of remote services (SAMBA, FTP, SFTP, WEBDAV) | Closed source code | No
+| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | Yes if integrated with de default File app | Open source | More difficult to set up for a private server | Yes (3.11.0)
+| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | - | Open source | More difficult to set up for a private server | No
+| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Yes if integrated with default File app | Easy to use | Unopened source code, proprietary license | Yes (2.19.212.04.80)
 | [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Partially. Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | Unopened source code, proprietary license | No
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Unopened source code, proprietary license | No
 | [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes. In its latest version | - | - | No
