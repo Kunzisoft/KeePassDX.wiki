@@ -16,7 +16,7 @@ If your Android device is connected with a Google account and uses the [Android 
 
 ### What is **not** backed up by the *Google Android Backup API*:
 * Preferences in "Database settings" section (contained directly in the KeePass file).
-* Internal SQLite database which stores recently used files.
+* Internal SQLite database which stores recently used links.
 * Fingerprints linked to each KeePass file.
 
 For more technical information:
