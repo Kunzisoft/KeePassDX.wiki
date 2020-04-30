@@ -43,5 +43,4 @@ Remember to save a copy of your file again if new entries are added.
 
 ## Backup by app routine
 
-To go further in the backup process, you can set up automatic routines that will back up KeePass files.
-By using tools like [Syncthing](https://syncthing.net/) or by using *file manager application* which perform backups after file modifications (See [file-manager and sync section](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync)).
+To go further in the backup process, you can set up automatic routines that will back up KeePass files by using tools like [Syncthing](https://syncthing.net/) or by using *file manager application* which perform backups after file modifications (See [file-manager and sync section](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync)).
