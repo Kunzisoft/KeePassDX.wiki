@@ -13,7 +13,7 @@ You must select **KeePass from autofilling** in the *Autofill service* menu on y
 Activating settings in your system may be necessary to use Autofill, otherwise you will not be able to open the app from the key button.
 
 *Some systems require the activation of special permissions (MIUI)*:
- * Turn on `"Show lock screen"` / `"Display pop-up windows while running in the background"` permissions `"Settings" → "Manage Apps" → "KeePassDX" → "Other permissions"`.
+ * Turn on `"Show lock screen"` / `"Display pop-up windows while running in the background"` permissions in `"Settings" → "Manage Apps" → "KeePassDX" → "Other permissions"`.
 
 *Batterie saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Autofill. In this case, set the parameter `"Battery Saver"` to `"No restriction"`. (Note that the app does not use the battery unnecessarily)
