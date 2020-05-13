@@ -27,7 +27,7 @@ The choice of the master password is important because it is the first bulwark a
 The key file should not be overlooked as it increases the level of security if you already use a password.
 
 A key file can be any file! A hash of the file is made in order to have a unique identifier.
-It is therefore recommended to use a file that is not public.
+It is therefore recommended to use a file that contains unpredictable data.
 
 *Caution: A key file must not be modified because its hash would become different.*
 
