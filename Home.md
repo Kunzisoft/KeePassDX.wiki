@@ -6,6 +6,7 @@ The app is constantly changing, feel free to adapt and update the help procedure
 
 ## Glossary
  * [FAQ](https://github.com/Kunzisoft/KeePassDX/wiki/FAQ)
+ * [Credentials](https://github.com/Kunzisoft/KeePassDX/wiki/Credentials)
  * [Backup](https://github.com/Kunzisoft/KeePassDX/wiki/Backup)
  * [File Manager / Sync](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync)
  * Form filling
