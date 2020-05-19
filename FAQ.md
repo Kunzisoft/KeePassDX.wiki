@@ -39,8 +39,8 @@ KeepassDX uses the file managers on your device. **If your default manager is no
 KeePassDX uses one of your device's file manager and stores the generated links in the "recent databases" list.
 If the selected file manager breaks the link, it is necessary to re-open the file from your manager because it does not have the functionality to keep the persistent links. (More info on this in [File Manager and Sync](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync))
 
-## Can I recover my passwords on another device if I loose my main device?
-**Yes**, but you **must save the .kdb or .kdbx file from your database to external storage first** (like a hard-drive or to a secure cloud). It is recommended to save your data after each modification in case you loose your Android device. That way you can retrieve the data and import it into a new installation of KeePass DX on your new Android device.
+## Can I recover my passwords on another device if I lose my main device?
+**Yes**, but you **must save the .kdb or .kdbx file from your database to external storage first** (like a hard-drive or to a secure cloud). It is recommended to save your data after each modification in case you lose your Android device. That way you can retrieve the data and import it into a new installation of KeePass DX on your new Android device.
 
 ## Does this app display attachments?
 **Yes**, you can download your attached files but the upload code is not yet done. This feature is intended but must be designed in a secure manner because uses critical data. You can contribute if you are interested in its design.
