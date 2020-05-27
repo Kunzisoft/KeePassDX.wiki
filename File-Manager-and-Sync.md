@@ -12,19 +12,19 @@ KeePassDX communicates with a separate file manager, or cloud clients that can b
 
 In order to have the most complete visibility of the file services that work with KeePass, you can leave comments to indicate whether your file manager or your cloud client is fully working or not.
 
-| File manager / cloud client app | Works | Pros | Cons | Officially tested
-| --- | --- | --- | --- | --- |
-| File (default app) | Fully | Integrated by default with multiple Android systems ([Lineage OS](https://lineageos.org/), [AOSP](https://source.android.com/), ...) | - | Yes
-| [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Fully | Open source, connection to an FTP server | Does not integrate other cloud applications | Yes
-| [RCX](https://play.google.com/store/apps/details?id=io.github.x0b.rcx) | Partially. Works from the application itself | Easy to use, connections to a large amount of remote services (Clouds, HTTP, FTP, SFTP, WebDAV). Opened source code | Contains proprietary APIs | No
-| [Mixplorer](https://labs.xda-developers.com/store/app/com.mixplorer) | Fully | Easy to use, connections to a large amount of protocols (SAMBA, FTP, SFTP, WebDAV) | Closed source code | No
-| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | Yes if integrated with de default File app | Open source | More difficult to set up for a private server | Yes (3.11.0)
-| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | - | Open source | More difficult to set up for a private server | No
-| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Yes if integrated with default File app | Easy to use | Closed source code, proprietary license | Yes (2.19.212.04.80)
-| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Partially. Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | Closed source code, proprietary license | No
-| [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | - | Closed source code, proprietary license | No
-| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes. In its latest version | - | - | No
-| [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link after a file modification | - | Closed source code, proprietary license | No
+| File manager / cloud client app | Works | Intent action | Pros | Cons | Officially tested
+| --- | --- | --- | --- | --- | --- |
+| File (default app) | Fully | Open - Create | Integrated by default with multiple Android systems ([Lineage OS](https://lineageos.org/), [AOSP](https://source.android.com/), ...) | - | Yes
+| [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Partially (only open action) | Open | Open source, connection to an FTP server | Does not integrate other cloud applications | Yes
+| [RCX](https://play.google.com/store/apps/details?id=io.github.x0b.rcx) | Partially. Works from the application itself | - | Easy to use, connections to a large amount of remote services (Clouds, HTTP, FTP, SFTP, WebDAV). Opened source code | Contains proprietary APIs | No
+| [Mixplorer](https://labs.xda-developers.com/store/app/com.mixplorer) | Fully | Open - Create | Easy to use, connections to a large amount of protocols (SAMBA, FTP, SFTP, WebDAV) | Closed source code | No
+| [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | Yes if integrated with de default File app | ? | Open source | More difficult to set up for a private server | No
+| [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | - | ? | Open source | More difficult to set up for a private server | No
+| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Yes if integrated with default File app | ? | Easy to use | Closed source code, proprietary license | No
+| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Partially. Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | ? | - | Closed source code, proprietary license | No
+| [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | ? | - | Closed source code, proprietary license | No
+| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes. In its latest version | ? | - | - | No
+| [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link after a file modification | ? | - | Closed source code, proprietary license | No
 
 *The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
 
