@@ -20,8 +20,8 @@ In order to have the most complete visibility of the file services that work wit
 | [Mixplorer](https://labs.xda-developers.com/store/app/com.mixplorer) | Fully | Open - Create | Easy to use, connections to a large amount of protocols (SAMBA, FTP, SFTP, WebDAV) | Closed source code | No
 | [NextCloud](https://f-droid.org/en/packages/com.nextcloud.client/) | Yes if integrated with de default File app | ? | Open source | More difficult to set up for a private server | No
 | [OwnCloud](https://f-droid.org/en/packages/com.owncloud.android/) | - | ? | Open source | More difficult to set up for a private server | No
-| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Yes if integrated with default File app | ? | Easy to use | Closed source code, proprietary license | No
-| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Partially. Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | ? | - | Closed source code, proprietary license | No
+| [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Yes if integrated with default File app | - | Easy to use | Closed source code, proprietary license | No
+| [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Partially. Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | - | Closed source code, proprietary license | No
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | ? | - | Closed source code, proprietary license | No
 | [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes. In its latest version | ? | - | - | No
 | [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link after a file modification | ? | - | Closed source code, proprietary license | No
