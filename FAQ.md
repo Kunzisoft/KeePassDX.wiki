@@ -19,7 +19,7 @@ KeePassDX was created to meet the security and usability needs of having a KeePa
 **No**, you can not open a database file without the master password (and/or) the associated keyfile. Be sure to remember your master password and save the keyfile in a safe place.
 
 ## Can I open my database easily other than with a password?
-**Yes**, there is a secure fingerprint opening option for Android devices that support this feature, so no one can access the app without scanning your fingerprint or enter your master key. (You must always know your master password, the fingerprint is only a quick unlock tool.)
+**Yes**, there is a secure fingerprint opening option for Android devices that support this feature, so no one can access the app without scanning your fingerprint or enter your master key. (You must always know your master password, the fingerprint is only a faster unlocking tool.)
 
 ## How am I sure my passwords are safely stored in the app?
 Users are allowed to save and use passwords, keys and digital identities in a secure way by **integrating the last encryption algorithms** and **Android architecture standards**. All the source-code can be used, studied, changed, and distributed freely.
