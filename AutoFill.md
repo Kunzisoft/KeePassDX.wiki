@@ -61,7 +61,9 @@ Some web browser as Edge, Samsung Internet and Chrome browser may not offer auto
 
 These browsers simply do not offer the ability to use autofill:
  - Try updating your browser (if it doesn't help, leave a message to the authors of the app concerned to find a solution)
- - Change your browser to a more efficient one
+ - Switch to another browser
+
+The upstream bug for Chromium is https://bugs.chromium.org/p/chromium/issues/detail?id=1015381
 
 ## Autofill disabled
 The autofill may not work if the form has explicitly requested to disable autofill (with [`importantForAutofill="no"`](https://developer.android.com/reference/android/R.styleable#View_importantForAutofill) or [`autocomplete="off"`](https://developer.mozilla.org/en-US/docs/Web/Security/Securing_your_site/Turning_off_form_autocompletion)). In this case, ask the application or website to remove these tags.
