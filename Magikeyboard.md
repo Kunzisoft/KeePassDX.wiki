@@ -17,6 +17,10 @@ Activating settings in your system may be necessary to use Magikeyboard, otherwi
 *Some systems require the activation of special permissions (MIUI)*:
  * Turn on "`Show lock screen`" / "`Display pop-up windows while running in the background`" permissions in `"Settings" → "Manage Apps" → "KeePassDX" → "Other permissions"`.
 
+**Important note:**  
+It seems that some Xiaomi devices has changed the MIUI system to block the display of an application from a keyboard. Some users have used [App Ops](https://play.google.com/store/apps/details?id=rikka.appops) and turn on a closed "Unknown Ops" to bypass this behaviour.
+_If someone with a Xiaomi device can find a lasting solution, it would be much appreciated._
+
 *Batterie saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Magikeyboard. In this case, set the parameter `"Battery Saver"` to `"No restriction"`. (Note that the app does not use the battery unnecessarily)
 
