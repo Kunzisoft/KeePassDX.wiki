@@ -46,6 +46,18 @@ It is easy to see the web domain when the autofill requests to connect. _It is i
 
 There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
 
+# Blocklist
+
+It is possible to add an application ID or a web domain to the blocklist to prevent the popup from opening for a specific application:
+
+1. Click on the Autofill "Sign-in with KeePassDX" popup
+2. In the selection mode bar, press the blocking button.
+3. Restart the app that displays the autofill popup to take the changes into account.
+
+**Important note: If the autofill is correctly integrated in the web browser which displays the form, it is possible to block only the current URL, but this feature does not work for web browsers that use the autofill compatibility mode (like Chrome).**
+
+This is due to a non-implementation of the autofill methods on the host browser app, so you must contact the developers of the corresponding browser to add this functionality.
+
 ## Why is the auto-fill not available for Android devices before Android 8.0 (API level 26)?
 The [auto-fill](https://developer.android.com/guide/topics/text/autofill) service is built directly into the heart of the Android system, and was not present in earlier versions.
 
