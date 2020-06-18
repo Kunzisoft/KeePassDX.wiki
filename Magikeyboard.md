@@ -24,7 +24,7 @@ _If someone with a Xiaomi device can find a lasting solution, it would be much a
 *Batterie saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Magikeyboard. In this case, set the parameter `"Battery Saver"` to `"No restriction"`. (Note that the app does not use the battery unnecessarily)
 
-## Usage
+## Usage A
 
 1. In your form, change the default keyboard with MagiKeyboard
   * By pressing the space bar (if your default keyboard permits it)
@@ -49,3 +49,15 @@ _If someone with a Xiaomi device can find a lasting solution, it would be much a
 5. Go back to your previous keyboard by pressing the keyboard button.
 
 [[images/magikeyboard/change_default_keyboard.jpg]]
+
+## Usage B
+
+It is possible to use the sharing function in a web browser to automatically search for the web domain and populate the Magikeyboard.
+
+1. Activate the setting `Settings -> Form filling -> Magikeyboard settings -> Search shared info`
+
+2. From your web browser, click on the `Share` button and select the KeePassDX app
+
+3. The following steps are the same as Usage A from point 3.
+
+**If you have configured an entry with a compatible URL linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.**
