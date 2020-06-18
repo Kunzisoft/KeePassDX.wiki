@@ -42,10 +42,6 @@ You must complete the field `URL` with the corresponding http or https link.
 Note: only the web domain is really important (it may be different if you are on a mobile version of the visited site) 
 It is easy to see the web domain when the autofill requests to connect. _It is indicated next to the "web" icon on a green background._
 
-# Improvements
-
-There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
-
 # Blocklist
 
 It is possible to add an application ID or a web domain to the blocklist to prevent the popup from opening for a specific application:
@@ -59,6 +55,10 @@ You can manually add and remove applicationIds and webDomains from blocklists in
 **Important note: If the autofill is correctly integrated in the web browser which displays the form, it is possible to block only the current URL, but this feature does not work for web browsers that use the autofill compatibility mode (like Chrome).**
 
 This is due to a non-implementation of the autofill methods on the host browser app, so you must contact the developers of the corresponding browser to add this functionality.
+
+# Improvements
+
+There may be improvements or small bugs to fix, in this case, check if a corresponding issue is not already open and leave your comment indicating how to upgrade the service. Autofill feature is constantly evolving with a custom algorithm according to your remarks.
 
 ## Why is the auto-fill not available for Android devices before Android 8.0 (API level 26)?
 The [auto-fill](https://developer.android.com/guide/topics/text/autofill) service is built directly into the heart of the Android system, and was not present in earlier versions.
