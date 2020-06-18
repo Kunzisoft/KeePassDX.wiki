@@ -48,7 +48,7 @@ It is possible to add an application ID or a web domain to the blocklist to prev
 
 1. Click on the Autofill "Sign-in with KeePassDX" popup
 2. In the selection mode bar, press the blocking button.
-3. Restart the app that displays the autofill popup to take the changes into account.
+3. Restart the app that displays the autofill popup for the changes to take effect.
 
 You can manually add and remove applicationIds and webDomains from blocklists in the settings `Settings -> Form filling -> Autofill settings -> Filter`.
 
