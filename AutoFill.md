@@ -22,7 +22,7 @@ Activating settings in your system may be necessary to use Autofill, otherwise y
 
 Press the small pop-up when it appears, you will then be asked to select an entry (also to unlock a database if none is open)
 
-![device-2018-03-27-141209](https://user-images.githubusercontent.com/19224038/37966524-1396eec8-31c9-11e8-8f07-6fc1c7fd4c42.png)
+![Screenshot from 2020-06-25 13-27-22](https://user-images.githubusercontent.com/19224038/85712396-95327000-b6e8-11ea-903a-5a2298b1595b.jpg)
 
 The service automatically fills in the user and password fields.
 
@@ -46,9 +46,13 @@ It is easy to see the web domain when the autofill requests to connect. _It is i
 
 It is possible to add an application ID or a web domain to the blocklist to prevent the popup from opening for a specific application:
 
-1. Click on the Autofill "Sign-in with KeePassDX" popup
-2. In the selection mode bar, press the blocking button.
-3. Restart the app that displays the autofill popup for the changes to take effect.
+1. Check that no database is open.
+2. Click on the Autofill "Sign-in with KeePassDX" popup.
+3. In the selection mode bar, press the blocking button at right.
+
+![Screenshot from 2020-06-25 13-27-37](https://user-images.githubusercontent.com/19224038/85712629-cb6fef80-b6e8-11ea-8480-61096e696645.jpg)
+
+4. Restart the app that displays the autofill popup for the changes to take effect.
 
 You can manually add and remove applicationIds and webDomains from blocklists in the settings `Settings -> Form filling -> Autofill settings -> Filter`.
 
