@@ -34,15 +34,20 @@ In fact, you can create custom fields for automatic searches of an app or web si
 ## Application
 
 You must complete a **custom field** with the name `applicationId` and as value the application Id of the app.
-It is easy to see the application id when the autofill requests to connect. _It is indicated next to the "app" icon on a green background._
+
+It is easy to see the application id when the autofill requests to connect.
+_It is indicated next to the "app" icon on a green background._
 
 ![autofill_applicationId](https://user-images.githubusercontent.com/19224038/85716367-aa110280-b6ec-11ea-85cc-5bb1e11705b1.jpg)
 
 ## Website
 
 You must complete the field `URL` with the corresponding http or https link.
-Note: only the web domain is really important (it may be different if you are on a mobile version of the visited site) 
-It is easy to see the web domain when the autofill requests to connect. _It is indicated next to the "web" icon on a green background._
+
+_Note_: only the web domain is really important (it may be different if you are on a mobile version of the visited site) 
+
+It is easy to see the web domain when the autofill requests to connect.
+_It is indicated next to the "web" icon on a green background._
 
 ![autofill_webDomain](https://user-images.githubusercontent.com/19224038/85716375-ad0bf300-b6ec-11ea-9f28-f3f513ab56ff.jpg)
 
