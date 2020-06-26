@@ -57,7 +57,8 @@ It is possible to add an application ID or a web domain to the blocklist to prev
 
 1. Check that no database is open.
 2. Click on the Autofill "Sign-in with KeePassDX" popup.
-3. In the selection mode bar, press the blocking button at right.
+3. Close the biometric prompt if it opens automatically.
+4. In the selection mode bar, press the blocking button at right.
 
 ![Screenshot from 2020-06-25 13-27-37](https://user-images.githubusercontent.com/19224038/85712629-cb6fef80-b6e8-11ea-8480-61096e696645.jpg)
 
