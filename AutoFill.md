@@ -24,7 +24,10 @@ Press the small pop-up when it appears, you will then be asked to select an entr
 
 ![Screenshot from 2020-06-25 13-27-22](https://user-images.githubusercontent.com/19224038/85712396-95327000-b6e8-11ea-903a-5a2298b1595b.jpg)
 
-The service automatically fills in the user and password fields.
+The service automatically fills in the user and password fields if the automatic search is activated and an entry matches to the form, otherwise the user is asked to select an entry from those available.
+
+If no database is open during the launch of the autofill, the user will be asked to open a database that has already been opened.
+*It is not possible at the moment to open a new database in selection mode, it is recommended to open a database in normal mode before using the selection mode.*
 
 # Auto-search
 
