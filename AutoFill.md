@@ -71,6 +71,8 @@ You can manually add and remove applicationIds and webDomains from blocklists in
 
 **Important note: If the autofill is correctly integrated in the web browser which displays the form, it is possible to block only the current URL, but this feature does not work for web browsers that use the autofill compatibility mode (like Chrome).**
 
+The list of apps that use the autofill compatibility mode is available [here](https://github.com/Kunzisoft/KeePassDX/blob/master/app/src/main/res/xml/dataset_service.xml).
+
 This is due to a non-implementation of the autofill methods on the host browser app, so you must contact the developers of the corresponding browser to add this functionality.
 
 # Improvements
