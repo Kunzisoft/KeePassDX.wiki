@@ -71,7 +71,7 @@ It is possible to add an application ID or a web domain to the blocklist to prev
 
 4. Restart the app that displays the autofill popup for the changes to take effect.
 
-You can manually add and remove applicationIds and webDomains from blocklists in the settings `Settings -> Form filling -> Autofill settings -> Filter`.
+You can manually add and remove applicationIds and webDomains from blocklists in the settings `Settings → Form filling → Autofill settings → Filter`.
 
 **Important note: If the autofill is correctly integrated in the web browser which displays the form, it is possible to block only the current URL, but this feature does not work for web browsers that use the autofill compatibility mode (like Chrome).**
 
