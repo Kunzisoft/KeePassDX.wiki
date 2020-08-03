@@ -4,8 +4,8 @@ This automatic fill mode does not depend on the auto-fill services of the device
 ## Activation
 
 1. Activate "Magikeyboard" in the settings: 
-  * In the KeePassDX app settings `"Settings" -> "Form filling" -> "Device Keyboard Settings"`
-  * OR directly from the device settings, usually `"Settings"->"Language & Input" -> "Current Keyboard"`
+  * In the KeePassDX app settings `Settings → Form filling → Device Keyboard Settings`
+  * OR directly from the device settings, usually `Settings → Language & Input → Current Keyboard`
 
 [[images/magikeyboard/input_settings.jpg]]
 [[images/magikeyboard/keyboard_activation.jpg]]
@@ -57,7 +57,7 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 
 It is possible to use the sharing function in a web browser to automatically search for the web domain and populate the Magikeyboard.
 
-1. Activate the setting `Settings -> Form filling -> Magikeyboard settings -> Search shared info`
+1. Activate the setting `Settings → Form filling → Magikeyboard settings → Search shared info`
 
 2. From your web browser, click on the `Share` button and select the KeePassDX app
 
