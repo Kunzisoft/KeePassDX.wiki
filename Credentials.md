@@ -31,6 +31,10 @@ It is therefore recommended to use a file that contains unpredictable data.
 
 *Caution: A key file must not be modified because its hash would become different.*
 
+### Mistakes
+**A key file is not a database file! If you are trying to put your database file as a key file, your database will be unusable. 
+It's like locking a safe with a key and sending the locking key to the same safe...**
+
 # Remember credentials
 
 *What will happen to the entries saved in the database if the credentials are forgotten or lost?*
