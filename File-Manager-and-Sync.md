@@ -32,7 +32,7 @@ In order to have the most complete visibility of the file services that work wit
 
 It is not planned to integrate the cloud APIs directly in KeePassDX, because it would be necessary to integrate each client one-by-one (incidentally this could cause security breaches and is not necessarily compatible with the libre licensed code-base).
 
-KeePassDX uses the storage access framework of your file manager and its content provider provides a URI that is represented by the displayed Path.
+KeePassDX uses the [storage access framework](https://developer.android.com/training/data-storage/shared/documents-files) of your file manager and its content provider provides a URI that is represented by the displayed Path.
 The direct file tree will not be accessible to KeePassDX for security reasons. 
 This mode of operation allows interoperability with all properly designed file managers, without using write permissions.
 
