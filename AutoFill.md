@@ -121,7 +121,7 @@ Here is a non-exhaustive table of the compatibility of browsers with autofill:
 | **Chrome beta** | 86.0.4240.68 | Play Store | Compatibility | -
 | **Edge** | - | Play Store | Compatibility | -
 | **Vivaldi** | ? | ? | ? | -
-| **Samsung Browser** | - | Play Store / Device | No / Copatibility | Will not work well on older Samsung models but newer models knowingly prevent the use of autofill
+| **Samsung Browser** | - | Play Store / Device | No / Compatibility | Will not work well on older Samsung models but newer models knowingly prevent the use of autofill
 | **Bromite** | 86.0.4240.68 | bromite.org | No | Prevents the autofill compatibility service from accessing it and does not contain native autofill
 | **Chromium** | 86.0.4240.68 | - | No | Upstream bug for Chromium is https://bugs.chromium.org/p/chromium/issues/detail?id=1015381
 
