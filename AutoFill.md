@@ -110,7 +110,7 @@ It is recommended that you use native autofill compatible web browsers to optimi
 
 Here is a non-exhaustive table of the compatibility of browsers with autofill:
 
-| Browser | Version | Store | Autofill | Description
+| Browser | Tested Version | Store | Autofill | Description
 | --- | --- | --- | --- | ---
 | **Lightning** | 5.1.0 | F-Droid | Native | -
 | **FOSS Browser** | 7.2 | F-Droid | Native | -
