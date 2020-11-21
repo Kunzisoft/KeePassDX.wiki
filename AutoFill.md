@@ -2,7 +2,7 @@
 
 # Set-up
 
-You must select **KeePass from autofilling** in the *Autofill service* menu on your device.
+You must select **KeePassDX form autofilling** in the *Autofill service* menu on your device.
 
 1. A dialog box may ask you if you are sure to trust the app:
 
