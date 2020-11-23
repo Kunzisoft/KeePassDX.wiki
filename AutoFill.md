@@ -22,6 +22,10 @@ Alternatively, you can disable MIUI optimizations which block a lot of elements 
 *Batterie saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Autofill. In this case, set the parameter `Battery Saver` to `No restriction`. (Note that the app does not use the battery unnecessarily)
 
+# Form security
+
+Please note that the use of the Autofill service in third party forms cannot be secured by KeepassDX, make sure you trust the applications and the websites using it.
+
 # Usage
 
 Press the small pop-up when it appears, you will then be asked to select an entry (also to unlock a database if none is open)
