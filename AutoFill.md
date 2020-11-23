@@ -44,7 +44,7 @@ In fact, you can create custom fields for automatic searches of an app or web si
 
 ## Application
 
-You must complete a **custom field** with the name `ApplicationId` and as value the application Id of the app.
+You must complete a **custom field** with the name `AndroidApp` and as value the application Id of the app.
 
 It is easy to see the application id when the autofill requests to connect.
 _It is indicated next to the "app" icon on a green background._
@@ -53,7 +53,7 @@ _It is indicated next to the "app" icon on a green background._
 
 ## Website
 
-You must complete the field `URL` or `WebDomain` with the corresponding http or https link.
+You must complete the field `URL` with the corresponding http or https link.
 
 _Note_: only the web domain is really important (it may be different if you are on a mobile version of the visited site) 
 
