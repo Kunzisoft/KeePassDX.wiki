@@ -1,14 +1,41 @@
-Biometric recognition allows unlocking your database in a number of ways,
-by connecting your password to the biometric system set up on your device.
+**Advanced unlock** features allows unlocking your database in a number of ways, by connecting your password to the biometric system or by using your device credential.
 
 Depending on the devices, it is possible to unlock with:
-* Fingerprint
-* Face unlock
-* Other secure locking systems compatible with your device
+* Device credential _(soon since Android M)_:
+   * PIN
+   * Password
+   * Schema
+* Biometric:
+   * Fingerprint
+   * Face unlock
+   * Other secure biometric locking systems compatible with your device
 
 **Warning: Advanced unlocking does not exempt you from remembering the master password of your database. This is only a convenient way to open your database.**
 
-# How to set up biometric scanning for advanced unlocking?
+# How to set up advanced unlocking?
+
+Advanced unlocking requires that you have a secure device, which implies that you have already set the lock of your device with a PIN, Password or Scheme (an internal secure keystore must also be configurable).
+
+**Without having secured your device with a device credential, it is not possible to use advanced unlocking.**
+
+_For more information on device credential registration procedures, refer to your device manufacturer's manual._
+
+## Device credential unlocking
+
+Device credential unlocking is based on the device credential previously configured and makes it easier and faster to unlock your KeePass database.
+This is especially useful if you have entered a strong password to your database which is long and tedious to enter at each opening.
+
+To use it, simply activate `Setting -> Advanced unlocking -> Device credential unlocking` and follow the explanation from step **B**.
+
+## Biometric unlocking
+
+Biometric unlocking also requires that you have a secure device, in order to activate dual identification directly with the device's tools.
+
+Indeed, this allows you to use biometric unlocking only if your device has previously been unlocked by a credential only known by the device user (the principle of knowledge, possession and inheritance factors is therefore respected.) This is the recommended unlocking method.
+
+_Remember to lock your device when you are done using it and set a device timeout adapted to your use._
+
+To use biometric unlocking, activate `Setting -> Advanced unlocking -> Biometric unlocking` and follow the next step.
 
 ## A. Configure biometrics in the device
 *This procedure is based on version 10 of Android to register a fingerprint. If you want to register a facial print or if you have another version of Android, the procedure may be different, please refer to the manual of your device.*
@@ -39,40 +66,48 @@ Depending on the devices, it is possible to unlock with:
 
 5. Return to KeePassDX to link a database to the registered fingerprint
 
-## B. Link database credentials to biometric recognition
+## B. Link database credential to advanced unlock recognition
 
 1. Insert the credentials of the database (password, key file, ...)
-2. Open the biometric prompt by clicking the biometric button.
+2. Open the advanced unlock prompt by clicking the advanced unlock button. _(bolt or fingerprint icon, depending on your unlock method)_
 
 [[images/biometric/type_passord.jpg]]
 
-4. Use your biometric unlock method to store your database lock password securely.
+4. Use your advanced unlock method to store your database lock password securely.
 
 [[images/biometric/save_recognition.jpg]]
 
 **Note: the database must open by itself, if this is not the case, an error has occurred. Check if the credentials are correct and the error messages.**
 
-## C. Use biometric recognition to open the database
+## C. Use advanced unlock recognition to open the database
 
-1. Open the biometric prompt by clicking the biometric button when a database is linked to a fingerprint (The credentials check boxes should not be checked).
+1. Open the advanced unlock prompt by clicking the advanced unlock button when a database is linked to a device unlock method (The credentials check boxes should not be checked).
 
 [[images/biometric/open_database.jpg]]
 
-2. Scan your fingerprint to open the database.
+2. Use your device unlock to unlock your database (e.g. by scanning your fingerprint).
 
 [[images/biometric/open_recognition.jpg]]
 
-## D. _Optional_ Change preference to quickly open the biometric prompt
-It is possible to automate the opening of the biometric prompt in the parameters (to not repeat step C.1.) in: 
-  * *Settings → Advanced unlock → Auto open biometric prompt*
+## D. _Optional_ Quickly open the advanced unlock prompt
+It is possible to automate the opening of the prompt in the parameters (to not repeat step C.1.) with: 
+  * `Settings → Advanced unlock → Auto open advanced unlock prompt`
+
+## E. _Optional_ Temporary encrypted key memory
+A temporary memory can be used to store the encrypted content related to advanced unlocking. This allows advanced unlock content to be deleted after a specific period of time or after restarting the device.
+_Note: A notification will appear indicating the time remaining before the memory dump and to clear the memory manually. You can hide this notification in the settings of your device._
+ * `Settings → Advanced unlock → Temp advanced unlocking` to use the temporary memory
+ * `Settings → Advanced unlock → Advanced unlocking expiration` to define the timeout
+
+It is possible to delete the encrypted unlocking content of a database with the "crossed out key" icon.
 
 # Errors
 If the errror `User changed or deleted their auth credentials` is displayed, try to delete keys in _Settings → Advanced Unlock → Delete encryption keys_.
 
-If a keystore error is displayed, the keystore on your device is not accessible to store or retrieve a secure biometric key.
+If a keystore error is displayed or an error indicates `User not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
 The problem can happen if:
 * You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
 * The keystore operation failed. Your custom ROM or firmware may have disable key writing. Check in your device settings.
 * The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (_Settings → Advanced Unlock → Delete encryption keys_) or delete the keystore file (/data/misc/keystore/user_0/)
-* Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable biometric recognition.
+* Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable advanced unlock recognition.
