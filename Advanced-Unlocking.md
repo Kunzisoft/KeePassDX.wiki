@@ -95,7 +95,9 @@ It is possible to automate the opening of the prompt in the parameters (to not r
 
 ## E. _Optional_ Temporary encrypted key memory
 A temporary memory can be used to store the encrypted content related to advanced unlocking. This allows advanced unlock content to be deleted after a specific period of time or after restarting the device.
+
 _Note: A notification will appear indicating the time remaining before the memory dump and to clear the memory manually. You can hide this notification in the settings of your device._
+
  * `Settings → Advanced unlock → Temp advanced unlocking` to use the temporary memory
  * `Settings → Advanced unlock → Advanced unlocking expiration` to define the timeout
 
