@@ -104,12 +104,12 @@ _Note: A notification will appear indicating the time remaining before the memor
 It is possible to delete the encrypted unlocking content of a database with the "crossed out key" icon.
 
 # Errors
-If the errror `User changed or deleted their auth credentials` is displayed, try to delete keys in _Settings → Advanced Unlock → Delete encryption keys_.
+If the errror `User changed or deleted their auth credentials` is displayed, try to delete keys in `Settings → Advanced Unlock → Delete encryption keys`.
 
 If a keystore error is displayed or an error indicates `Key user not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
 The problem can happen if:
 * You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
 * The keystore operation failed. Your custom ROM or firmware may have disable key writing. Check in your device settings.
-* The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (_Settings → Advanced Unlock → Delete encryption keys_) or delete the keystore file (/data/misc/keystore/user_0/)
+* The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (`Settings → Advanced Unlock → Delete encryption keys`) or delete the keystore file (/data/misc/keystore/user_0/)
 * Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable advanced unlock recognition.
