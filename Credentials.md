@@ -35,6 +35,13 @@ It is therefore recommended to use a file that contains unpredictable data.
 **A keyfile is not a database file! If you are trying to put your database file as a keyfile, your database will be unusable. 
 It's like locking a safe with a key and sending the locking key to the same safe...**
 
+## Advanced unlocking
+
+Advanced unlocking is only a database opening aid and cannot be considered as a master unlocking system for KeePass files (in order to keep compatibility with all clients on the computer).
+
+Internally, this unlocking method uses strong password encryption using the phone's internal [keystore](https://developer.android.com/reference/java/security/KeyStore) and a [cipher](https://developer.android.com/reference/javax/crypto/Cipher) to link [biometric](https://developer.android.com/training/sign-in/biometric-auth) recognition and device unlocking in a secure way.
+The encrypted content can then be managed temporarily in a [volatile memory](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking#e-optional-temporary-encrypted-key-memory) or not depending on the needs of the user.
+
 # Remember credentials
 
 *What will happen to the entries saved in the database if the credentials are forgotten or lost?*
