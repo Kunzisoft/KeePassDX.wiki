@@ -1,11 +1,11 @@
 **Advanced unlock** features allows unlocking your database in a number of ways, by connecting your password to the biometric system or by using your device credential.
 
 Depending on the devices, it is possible to unlock with:
-* Device credential _(soon since Android M)_:
+* Device credential :
    * PIN
    * Password
    * Schema
-* Biometric:
+* Biometric :
    * Fingerprint
    * Face unlock
    * Other secure biometric locking systems compatible with your device
@@ -106,7 +106,7 @@ It is possible to delete the encrypted unlocking content of a database with the 
 # Errors
 If the errror `User changed or deleted their auth credentials` is displayed, try to delete keys in _Settings → Advanced Unlock → Delete encryption keys_.
 
-If a keystore error is displayed or an error indicates `User not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
+If a keystore error is displayed or an error indicates `Key user not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
 The problem can happen if:
 * You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
