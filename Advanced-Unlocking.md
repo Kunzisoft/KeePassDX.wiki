@@ -31,7 +31,11 @@ To use it, simply activate `Setting -> Advanced unlocking -> Device credential u
 
 Biometric unlocking also requires that you have a secure device, in order to activate dual identification directly with the device's tools.
 
-Indeed, this allows you to use biometric unlocking only if your device has previously been unlocked by a credential only known by the device user (the principle of knowledge, possession and inheritance factors is therefore respected.) This is the recommended unlocking method.
+Indeed, this allows you to use biometric unlocking only if your device has previously been unlocked by a credential only known by the device user (the principle of knowledge, possession and inheritance factors is therefore respected.)
+
+With the biometric unlocking mode, user authentication is requested from the KeyStore and is therefore less permissive than the device credential unlocking.
+
+**This is the recommended unlocking method.**
 
 _Remember to lock your device when you are done using it and set a device timeout adapted to your use._
 
