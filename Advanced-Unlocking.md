@@ -20,6 +20,8 @@ Advanced unlocking requires that you have a secure device, which implies that yo
 
 _For more information on device credential registration procedures, refer to your device manufacturer's manual._
 
+_Note: It is possible that your device also offers biometric unlocking if only the device unlocking mode activated; your system simply offers you this option in addition but this is not the case for other systems. It is recommended to use only biometric unlocking in this case, which allows the user to be authenticated after a standby._
+
 ## Device credential unlocking
 
 Device credential unlocking is based on the device credential previously configured and makes it easier and faster to unlock your KeePass database.
