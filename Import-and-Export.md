@@ -1,6 +1,6 @@
 It is possible to import and export KeePass database files to be compatible with KeePassDX.
 
-However, these operations must be done externally to the application because it does not yet have internal conversion tools. (Do not hesitate to help with its design)
+However, these operations must be done externally to the application because it does not yet have internal conversion tools. _(Do not hesitate to help with its design)_
 
 # Import
 
