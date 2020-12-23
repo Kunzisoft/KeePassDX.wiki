@@ -116,6 +116,6 @@ If a keystore error is displayed or an error indicates `Key user not authenticat
 The problem can happen if:
 * You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
-* The keystore operation failed. Your custom ROM or firmware may have disable key writing when authentication is needed. Check in your device settings or simply use device credential unlock.
+* The keystore operation failed. Your custom ROM or firmware may have disable key writing when authentication is needed. Check in your device settings or simply use device credential unlock. _(There is a high probability that this is a ROM bug, describe the problem to your ROM developer to understand why the Keystore cannot be used if [KeyGenParameterSpec.Builder.setUserAuthenticationRequired()](https://developer.android.com/reference/android/security/keystore/KeyGenParameterSpec.Builder#setUserAuthenticationRequired(boolean)) is set to `true`)_
 * The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (`Settings → Advanced Unlock → Delete encryption keys`) or delete the keystore file (/data/misc/keystore/user_0/)
 * Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable advanced unlock recognition.
