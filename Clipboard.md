@@ -25,7 +25,7 @@ The following clicks send the other entry fields to the clipboard.
 
 _WARNING: Some devices do not correctly delete the data from the clipboard, this issue is caused by the device's operating system, which can not be corrected from the KeePassDX app. In this case, the timeout defined in `Settings -> Form filling -> Clipboard timeout` cannot delete any element from the clipboard._
 
-**Samsung devices** have an operating system that replaces the clipboard by default to add a history. Unfortunately, it is therefore not possible to delete clipboard elements on these Samsung clipboard.
+Unfortunately, if your operating system has a clipboard containing a history, it may not be possible to delete items from this clipboard.
 
-**It is not recommended to use this method to copy passwords.**
+**It is not recommended to use this method to copy passwords, use the [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard) or [Autofill](https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill) instead.**
 
