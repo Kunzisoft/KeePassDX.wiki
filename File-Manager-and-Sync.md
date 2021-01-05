@@ -23,7 +23,7 @@ In order to have the most complete visibility of the file services that work wit
 | [Google Drive](https://play.google.com/store/apps/details?id=com.google.android.apps.docs) | Partially if integrated with default File app. Data loss can happen when file is updated from somewhere else | - | Easy to use | Closed source code, proprietary license | No
 | [Dropbox](https://play.google.com/store/apps/details?id=com.dropbox.android) | Succinctly, read and write with Android 10, only read with Android 8 (stops the file stream). Not integrated. Breaks the file link systematically ([issue](https://www.dropboxforum.com/t5/Discuss-Developer-API/why-using-Intent-ACTION-OPEN-DOCUMENT-does-not-list-the-Dropbox/td-p/209654)) | - | - | Closed source code, proprietary license | Yes 194.2.4
 | [OneDrive](https://play.google.com/store/apps/details?id=com.microsoft.skydrive) | - | ? | - | Closed source code, proprietary license | No
-| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Does not allow save of the database file, integrated with default File app | - | - | Closed source code, proprietary license | Yes (2.13.1)
+| [PCloud](https://play.google.com/store/apps/details?id=com.pcloud.pcloud) | Yes. In its latest version | ? | - | - | No
 | [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link after a file modification | ? | - | Closed source code, proprietary license | No
 
 *The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
