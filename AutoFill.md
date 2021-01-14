@@ -37,6 +37,16 @@ The service automatically fills in the user and password fields if the automatic
 If no database is open during the launch of the autofill, the user will be asked to open a database that has already been opened.
 *It is not possible at the moment to open a new database in selection mode, it is recommended to open a database in normal mode before using the selection mode.*
 
+## Inline suggestions
+
+It is possible to use inline suggestions from Android R.
+
+![autofill_inline_suggestions](https://user-images.githubusercontent.com/19224038/104601985-31b76200-567b-11eb-9956-8b482cdffa00.jpg)
+
+**_Note that this feature is only a visual aid, the popup may reappear from time to time if your system's autofill does not recognize suggestions correctly or is not fast enough (for example, after an entry selection)._**
+
+The option is enabled by default, you can disable it in `Settings → Form filling → Autofill settings → Inline suggestions` (If the option is not available, your device is simply not compatible.)
+
 # Auto-search
 
 It is possible to configure entries to automatically proposes the correct credentials.
@@ -71,7 +81,7 @@ It is possible to add an application ID or a web domain to the blocklist to prev
 3. Close the biometric prompt if it opens automatically.
 4. In the selection mode bar, press the blocking button at right.
 
-![Screenshot from 2020-06-25 13-27-37](https://user-images.githubusercontent.com/19224038/85712629-cb6fef80-b6e8-11ea-8480-61096e696645.jpg)
+![autofill_blocklist](https://user-images.githubusercontent.com/19224038/104602259-80fd9280-567b-11eb-8b00-f2d2f84c82a7.jpg)
 
 4. Restart the app that displays the autofill popup for the changes to take effect.
 
