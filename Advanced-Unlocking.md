@@ -14,7 +14,7 @@ Depending on the devices, it is possible to unlock with:
 
 # How to set up advanced unlocking?
 
-Advanced unlocking requires that you have a secure device, which implies that you have already set the lock of your device with a PIN, Password or Scheme (an internal secure keystore must also be configurable).
+Advanced unlocking requires that you have a secure device, which implies that you have already set the lock of your device with a PIN, Password or Scheme (an internal secure [keystore](https://developer.android.com/training/articles/keystore) must also be configurable).
 
 **Without having secured your device with a device credential, it is not possible to use advanced unlocking.**
 
