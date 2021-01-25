@@ -62,4 +62,4 @@ By making a simple click on the `OPEN EXISTING DATABASE` button, you make a requ
 By making a long click on the `OPEN EXISTING DATABASE` button, you are requesting an `ACTION_GET_CONTENT` intent.
 
 ## Native synchronization
-Native synchronization of KeePass files makes it possible to update the data of the same file opened and modified from two places at the same time. Unfortunately, this functionality is not yet implemented because it requires an in-depth study on the recording of concurrent data (but is planned). It is therefore recommended, at the moment, to close the database and reopen it if an external modification to the file has been made.
+Native synchronization of KeePass files makes it possible to update the data of the same file opened and modified from two places at the same time. Unfortunately, this functionality is not yet implemented because it requires an in-depth study on the recording of concurrent data (but is planned). It is therefore recommended, at the moment, to reload the database with the specified button if an external modification to the file has been made.
