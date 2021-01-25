@@ -8,7 +8,7 @@ You should see KeePassDX as a file editor and not a file manager. Links in the l
 
 KeePassDX communicates with a separate file manager, or cloud clients that can be online or offline, the goal is to encapsulate the components, in the philosophy of Open Source software with the best security possible.
 
-**Important note: in many cloud applications, you must select your database files from the cloud app and not from KeePassDX.**
+**Important note: in many cloud applications, you have to select your database files from the desired cloud application and not from KeePassDX because intent actions are not managed by these third-party applications.**
 
 In order to have the most complete visibility of the file services that work with KeePass, you can leave comments to indicate whether your file manager or your cloud client is fully working or not.
 
