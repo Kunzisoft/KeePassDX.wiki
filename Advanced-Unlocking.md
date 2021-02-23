@@ -79,7 +79,7 @@ To use biometric unlocking, activate `Setting -> Advanced unlocking -> Biometric
 
 [[images/biometric/type_passord.jpg]]
 
-4. Use your advanced unlock method to store your database lock password securely.
+3. Use your advanced unlock method to store your database lock password securely.
 
 [[images/biometric/save_recognition.jpg]]
 
