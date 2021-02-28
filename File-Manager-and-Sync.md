@@ -27,6 +27,8 @@ In order to have the most complete visibility of the file services that work wit
 | [Samsung "My Files"](https://play.google.com/store/apps/details?id=com.sec.android.app.myfiles) | Breaks the file link after a file modification | ? | - | Closed source code, proprietary license | No
 | [CX Explorer](https://play.google.com/store/apps/details?id=com.cxinventor.file.explorer) | Does not automatically recognize mime type ("Other" must be selected)  | No | Allows connection to common clouds and protocols (FTP, SFTP, WebDAV) | Closed source code, proprietary license | Yes (1.4.6)
 
+Issues : [#342](https://github.com/Kunzisoft/KeePassDX/issues/342), 
+
 *The creation of a file manager fully compatible with WebDAV and cloud clients is under study. Feel free to mention tools that would facilitate its construction, or file managers that keep KeePass links.*
 
 # Explanation
