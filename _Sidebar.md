@@ -1,1 +1,0 @@
-https://apkfab.com/lords-mobile-battle-of-the-empires-strategy-rpg/com.igg.android.lordsmobile
