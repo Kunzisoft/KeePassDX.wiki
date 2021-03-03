@@ -44,6 +44,8 @@ _Remember to lock your device when you are done using it and set a device timeou
 To use biometric unlocking, activate `Setting -> Advanced unlocking -> Biometric unlocking` and follow the next step.
 
 ## A. Configure biometrics in the device
+**If your fingerprint is already enrolled in your device, go directly to step B.**
+
 *This procedure is based on version 10 of Android to register a fingerprint. If you want to register a facial print or if you have another version of Android, the procedure may be different, please refer to the manual of your device.*
 
 1. Click on the biometric button when no fingerprint is saved on the device.
