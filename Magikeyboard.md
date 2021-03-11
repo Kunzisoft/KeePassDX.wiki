@@ -55,6 +55,20 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 
 ## Usage B
 
+You can enable an option that allows you to fill in the values of an entry in the Magikeyboard when you access this entry from your database.
+
+1. Activate the setting `Settings → Form filling → Magikeyboard settings → Entry selection`
+
+2. Open the desired entry, a notification appears indicating that the entry is available in the Magikeyboard.
+
+3. Open the page of the application or browser containing the form to be filled in.
+
+4. If your keyboard is the default one, change it to the Magikeyboard (with a long press on the space bar or another method indicated in point A 1.)
+
+5. The following steps are the same as Usage A from point 3.
+
+## Usage C
+
 It is possible to use the sharing function in a web browser to automatically search for the web domain and populate the Magikeyboard.
 
 1. Activate the setting `Settings → Form filling → Magikeyboard settings → Search shared info`
