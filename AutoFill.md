@@ -41,7 +41,8 @@ If no database is open during the launch of the autofill, the user will be asked
 
 It is possible to use inline suggestions from Android R.
 
-![autofill_inline_suggestions](https://user-images.githubusercontent.com/19224038/104601985-31b76200-567b-11eb-9956-8b482cdffa00.jpg)
+![Sign_In_Inline](https://user-images.githubusercontent.com/19224038/110775061-ca72f400-825e-11eb-814a-5ec641c78610.jpg)
+
 
 **_Note that this feature is only a visual aid, the popup may reappear from time to time if your system's autofill does not recognize suggestions correctly or is not fast enough (for example, after an entry selection)._**
 
@@ -81,7 +82,7 @@ It is possible to add an application ID or a web domain to the blocklist to prev
 3. Close the biometric prompt if it opens automatically.
 4. In the selection mode bar, press the blocking button at right.
 
-![autofill_blocklist](https://user-images.githubusercontent.com/19224038/104602259-80fd9280-567b-11eb-8b00-f2d2f84c82a7.jpg)
+![selection_mode](https://user-images.githubusercontent.com/19224038/110775368-2178c900-825f-11eb-8026-28440747eaa6.jpg)
 
 4. Restart the app that displays the autofill popup for the changes to take effect.
 
