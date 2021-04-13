@@ -1,8 +1,14 @@
+It is possible to import/export two types of data in KeePassDX : 
+* The data in a password database
+* The properties of the application parameters
+
+# Database
+
 It is possible to import and export KeePass database files to be compatible with KeePassDX.
 
 However, these operations must be done externally to the application because it does not yet have internal conversion tools. _(Do not hesitate to help with its design)_
 
-# Import
+## Database Import
 
 There are several ways to convert an external database file into a KeePass file with a .KDBX extension, but the best and easiest way is to **use a flat file that can be parsed more easily by the import tools**.
 
@@ -10,7 +16,7 @@ So, if you already have another password manager not compatible with KeePass, yo
 
 _Refer to your previous software manual for more information._
 
-## Import with computer
+### Import with computer
 
 This method is recommended if you own a computer, it allows you to import with a configurable setting all the data from your CSV with a KeePass application that you will be able to use every day on your office machine. :kangaroo: 
 
@@ -20,7 +26,7 @@ This method is recommended if you own a computer, it allows you to import with a
 
 3. Get your .KDBX file on your portable device to use it with KeePassDX
 
-## Import with browser
+### Import with browser
 
 This method allows you to use only the browser to convert files. Be careful though, some .CSV files are not compatible. :eagle: 
 
@@ -43,7 +49,7 @@ Now you can open it with your favourite Keepass app
 
 _(Thanks to [JavaCoder19](https://telegra.ph/CSV-to-KDBX-05-07))_
 
-## Hard way
+### Hard way
 
 This method is very complicated but works only with a phone with F-Droid tools. :rabbit: 
 
@@ -55,6 +61,21 @@ This method is very complicated but works only with a phone with F-Droid tools. 
 
 _(Thanks to [erwincatt](https://github.com/Kunzisoft/KeePassDX/issues/505#issuecomment-607368072))_
 
-# Export
+## Database Export
 
 The export must also be done with an external tool, [KeePass2](https://keepass.info/help/base/importexport.html), [KeePassXC](https://keepassxc.org/docs/KeePassXC_UserGuide.html#_exporting_databases) and [KeeWeb](https://app.keeweb.info/) all offer to convert your .KDBX file into a flat file.
+
+
+# App properties
+
+The properties of the application parameters can be exported to be reimported into a new instance of the application.
+
+_Note that a KeePassDX property file is compatible with each Free / Pro / Libre version._
+
+## Properties Export
+
+To export the properties to a configuration file, just click on `Settings -> App Settings -> Export app properties` and choose a location for the `.properties` file to export.
+
+## Properties Import
+
+To import the properties from a configuration file, just click on `Settings -> App Settings -> Import app properties` and select the `.properties` file to import.
