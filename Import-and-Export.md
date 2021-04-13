@@ -70,7 +70,7 @@ The export must also be done with an external tool, [KeePass2](https://keepass.i
 
 The properties of the application parameters can be exported to be reimported into a new instance of the application.
 
-_Note that a KeePassDX property file is compatible with each Free / Pro / Libre version._
+_Note : a KeePassDX property file is compatible with each Free / Pro / Libre version. No data or database metadata is exported with this method._
 
 ## Properties Export
 
