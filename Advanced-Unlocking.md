@@ -111,6 +111,18 @@ _Note: A notification will appear indicating the time remaining before the memor
 
 It is possible to delete the encrypted unlocking content of a database with the "crossed out key" icon.
 
+# Why not _Quick Unlock_?
+
+The _Quick Unlock_ feature of other KeePass applications and plugins leaves the database decrypted in RAM and reduces access to it by offering authentication with part of the master password.
+This feature will not be implemented because some users think that the database is encrypted while the _Quick Unlocking_ is active and never really close their database. Moreover it requires to check what are the last characters of the master password, which is not practical when a long master password is used and changed regularly.
+
+However, if the _Advanced Unlocking_ does not suit you and you want to reproduce the behavior of _Quick Unlock_ with KeePassDX, you can do so as follows _(WARNING: this method is not recommended for a long period of time and if you do not use your device in a secure environment )_ :
+* Get an Android launcher that allows you to set the opening of an application with a specific credential and set your new launcher so that KeePassDX will only open with a specific credential (maybe the one of your device, Fingerprint, ...).
+* In `Settings -> App settings -> Timeout`, uncheck the `Enable` button and click `OK`
+* Open your favorite database and put the application in the background.
+* The next time you open the application with your new launcher, you will be asked for a credential and you will have direct access to your database.
+_Note: If you don't want to use a new launcher and want a permanently open database, set at least your device to lock after a sleep and lock it regularly by pressing the power button on your device._
+
 # Errors
 If the errror `User changed or deleted their auth credentials` is displayed, try to delete keys in `Settings → Advanced Unlock → Delete encryption keys`.
 
