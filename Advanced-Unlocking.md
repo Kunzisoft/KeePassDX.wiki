@@ -122,7 +122,7 @@ However, if the _Advanced Unlocking_ does not suit you and you want to reproduce
 * Open your favorite database and put the application in the background.
 * The next time you open the application with your new launcher, you will be asked for a credential and you will have direct access to your database.
 
-_Note: If you don't want to use a new launcher and want a permanently open database, set your device to lock after a sleep and lock it regularly by pressing the power button on your device._
+_Note: We are thinking about implementing a global lock function in the application (with the choice of the credential used), this will allow to send a signal to close the open bases like in the classic quick unlock with more flexibility._
 
 _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198](https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198)_
 
