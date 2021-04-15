@@ -121,7 +121,8 @@ However, if the _Advanced Unlocking_ does not suit you and you want to reproduce
 * In `Settings -> App settings -> Timeout`, uncheck the `Enable` button and click `OK`
 * Open your favorite database and put the application in the background.
 * The next time you open the application with your new launcher, you will be asked for a credential and you will have direct access to your database.
-_Note: If you don't want to use a new launcher and want a permanently open database, set at least your device to lock after a sleep and lock it regularly by pressing the power button on your device._
+
+_Note: If you don't want to use a new launcher and want a permanently open database, set your device to lock after a sleep and lock it regularly by pressing the power button on your device._
 
 _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198](https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198)_
 
