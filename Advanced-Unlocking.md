@@ -114,6 +114,7 @@ It is possible to delete the encrypted unlocking content of a database with the 
 # Why not _Quick Unlock_?
 
 Unlike _Advanced Unlocking_ which can only be used if the database is closed and encrypted, the _Quick Unlock_ feature of other KeePass applications and plugins leaves the database decrypted in RAM and reduces access to it by offering authentication with part of the master password.
+
 This feature will not be implemented because some users think that the database is encrypted while the _Quick Unlocking_ is active and never really close their database. Moreover it requires to check what are the last characters of the master password, which is not practical when a long master password is used and changed regularly.
 
 To replace it, you can use the **Temporarily Advanced Unlocking** (with [_feature E._](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking/_edit#e-optional-temporary-encrypted-key-memory)) if you don't want to bind your password to _Advanced Unlock_ permanently.
