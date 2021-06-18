@@ -4,7 +4,7 @@ It is an Android app implementation of the KeePass password manager.
 KeePassDX was created to meet the security and usability needs of having a KeePass app on Android:
  * Easy secure password management and form filling tools.
  * Only libre software tools to strengthen the security of the app.
- * No closed APIs, or open APIs linked to closed tools
+ * No closed APIs, or open APIs linked to closed tools.
  * Native langage (Kotlin, Java, C) for a small app size, security and a better integration.
  * Android design, architecture and ergonomics.
 
