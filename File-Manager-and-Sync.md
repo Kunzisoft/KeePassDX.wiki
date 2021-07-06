@@ -55,7 +55,8 @@ Unfortunately, several file managers offer links with a limited duration or with
 _For a better understanding : it is like if an URL internet address changed (because the server changed its configuration [here the file manager]), you may have a bookmark on your browser [here the history link in KeePassDX], if the address pointed to is no longer the same, the content is simply not accessible anymore._
 
 *If the link is broken, re-open the file manager first, then select the .kdbx file from it. 
-KeePassDX will then launch automatically with the right configuration if the URI provided is the same.*
+KeePassDX will then launch automatically with the right configuration if the URI provided is the same.
+If the URI is not the same, the biometric recognition will have to be reconfigured, as it is linked to only one URI.* 
 
 ## Why disparate compatibility?
 
