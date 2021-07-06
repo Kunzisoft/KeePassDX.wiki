@@ -47,13 +47,15 @@ KeePassDX uses the [storage access framework](https://developer.android.com/trai
 The direct file tree will not be accessible to KeePassDX for security reasons. 
 This mode of operation allows interoperability with all properly designed file managers, without using write permissions.
 
-_To compare: it's like looking at a website, you have a URL that displays a page and you can only access the files on the page through that URL, you don't see the file tree on the server._
+_For a better understanding : it's like looking at a website, you have a URL that displays a page and you can only access the files on the page through that URL, you don't see the file tree on the server._
 _Here it is the same with URIs, and the advantage is that the file manager can be a gateway to retrieve the database file with any protocol (WebDav, FTP, direct path, whatever..)_
 
-Unfortunately, several file managers offer links with a limited duration or with break conditions. In this case, the link can be broken and KeePassDX shows the error `Access to the file revoked by the file manager` or `Could not find file. Try reopening it from you file browser`. You must therefore reselect the database file from your file manager. (You can ask the developers of your file manager app to modify this behavior.)
+Unfortunately, several file managers offer links with a limited duration or with break conditions. In this case, the URI link can be broken , the URI delivered by the third app that accesses the file does not provide a stream anymore or changes the metadata of this URI, and KeePassDX shows the error `Access to the file revoked by the file manager` or `Could not find file. Try reopening it from you file browser`. You must therefore reselect the database file from it's location in your file manager app. (KeePassDX cannot change this internally, You can ask the developers of your file manager app to modify this behavior.)
+
+_For a better understanding : it is like if an URL internet address changed (because the server changed its configuration [here the file manager]), you may have a bookmark on your browser [here the history link in KeePassDX], if the address pointed to is no longer the same, the content is simply not accessible anymore._
 
 *If the link is broken, re-open the file manager first, then select the .kdbx file from it. 
-KeePassDX will then launch automatically with the right configuration.*
+KeePassDX will then launch automatically with the right configuration if the URI provided is the same.*
 
 ## Why disparate compatibility?
 
