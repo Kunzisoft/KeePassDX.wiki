@@ -64,8 +64,13 @@ File managers content providers must be compatible with the standard intents [AC
 **These methods are standardized and provided in the official documentation of Android, so it is not the fault of KeePassDX if your preferred file manager does not use these methods.**
 
 When using Storage Access Framework, write permissions are no longer required.
-But beware of the links provided, if you select your file from the list of recent files, the file may be read-only because several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)) or the link is simply break.
-Note that opening a .kdb or .kdbx file from the KeePassDX "Open" button offers a better chance of keeping an active link (because it adds appropriate flags)
+But beware of the links provided, if you select your file from the list of recent files, the file may be read-only because several file managers ignore the file write request implicitly defined in the intent (flag [FLAG_GRANT_WRITE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent.html#FLAG_GRANT_WRITE_URI_PERMISSION)) or the link is simply broken and is no longer provided by the content provider of your file manager.
+
+By selecting your file from the file manager and not from the `OPEN EXISTING DATABASE` button of KeePassDX, the link will necessarily be of type `ACTION_GET_CONTENT` and it will not be possible to request a [persistence](https://developer.android.com/reference/android/content/ContentResolver#takePersistableUriPermission(android.net.Uri,%20int)) of the link which will be easily broken. So go through the KeePassDX open button to request a persistent link with an `ACTION_OPEN_DOCUMENT` intent.
+
+If your favorite file manager is not proposed with this method : 
+* your device is configured to offer only one default program for this intent
+* or either it is not compatible with your file manager app and you must ask the developer of this project to implement it
 
 Write permissions are only used for file managers that use the [ACTION_GET_CONTENT](https://developer.android.com/reference/android/content/Intent#ACTION_GET_CONTENT) intent in order to maintain compatibility with managers who cannot use the standard method.
 **Write permissions in KeePass are therefore not normally necessary if the manager has been created correctly.**
