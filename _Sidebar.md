@@ -1,1 +1,0 @@
-`https://github.com/Kunzisoft/KeePassDX.wiki.git`
