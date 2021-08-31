@@ -78,3 +78,5 @@ It is possible to use the sharing function in a web browser to automatically sea
 3. The following steps are the same as Usage A from point 3.
 
 **If you have configured an entry with a compatible URL linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.**
+
+_**Important : If you are experiencing search result problems with URL domains containing a TLD country code (ie www.example.com.au), or that you have different entries for different subdomains of the same domain, you can activate the search by subdomain in : `Settings → App settings → Subdomain search`**_
