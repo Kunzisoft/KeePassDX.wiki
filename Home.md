@@ -14,5 +14,6 @@ The app is constantly changing, feel free to adapt and update the help procedure
    * [Clipboard](https://github.com/Kunzisoft/KeePassDX/wiki/Clipboard)
    * [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard)
    * [AutoFill](https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill)
-* [Advanced unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking)
-* [One-time password (OTP)](https://github.com/Kunzisoft/KeePassDX/wiki/OTP)
+ * [Attachments](https://github.com/Kunzisoft/KeePassDX/wiki/Attachments)
+ * [Advanced unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking)
+ * [One-time password (OTP)](https://github.com/Kunzisoft/KeePassDX/wiki/OTP)
