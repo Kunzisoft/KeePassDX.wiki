@@ -80,6 +80,12 @@ If the selected file manager breaks the link, it is necessary to re-open the fil
 ## Why is the database file smaller after a save?
 The code for the database is constantly optimized (by ordering the nodes, managing the compression, and using the adapted version of the base). The filesize will be smaller, but all data will be present.
 
+## Why did the app lock before the timeout duration has elapsed?
+If `Settings → Form filling → Magikeyboard settings → Entry selection` and `Settings → Form filling → Magikeyboard settings → Timeout` are both enabled, the opening an entry will load it into magikeyboard and begin the magikeyboard timeout for clearing the entry.
+Once the magikeyboard timeout has elapsed, the database will be locked, which may happen sooner than the main app timeout set in `Settings -> App settings -> Timeout`.
+
+_The same behavior can occur if you use clipboard notifications, have clipboard timeout enabled and copy your first item from the notification._
+
 ## How can I secure KeePassDX and database access?
 There are various strategies which you could implement : 
 * It is possible to give a password database misleading name which would suggest it is something else like "notes.odt" or "image.png". You can instruct KeePassDX not to remember which database it opened last time. Open `Settings -> App -> App setting -> History` and deselect options `Remember database locations` and `Show recent files`. You will need to remember yourself which file is saved where to access your password database. And you will need to open it directly from KeePassDX.
