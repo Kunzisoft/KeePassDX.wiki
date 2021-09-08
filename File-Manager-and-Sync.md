@@ -14,7 +14,7 @@ In order to have the most complete visibility of the file services that work wit
 
 | File manager / cloud client app | Works | Intent action | Pros | Cons | Officially tested
 | --- | --- | --- | --- | --- | --- |
-| File (default app) | Fully | Open - Create | Integrated by default with multiple Android systems ([Lineage OS](https://lineageos.org/), [AOSP](https://source.android.com/), ...) | - | Yes
+| File (default app) | Fully | Open - Create | Integrated by default with multiple Android systems ([AOSP](https://source.android.com/)). In [Lineage OS](https://lineageos.org/) 18.1, the URI may be invalid for unknown reason. | - | Yes
 | [Material Files](https://f-droid.org/en/packages/me.zhanghai.android.files/) | Partially (only open action) | Open | Open source, connection to an FTP server | Does not integrate other cloud applications | Yes
 | [RCX](https://play.google.com/store/apps/details?id=io.github.x0b.rcx) | Partially. Works from the application itself | No | Easy to use, connections to a large amount of remote services (Clouds, HTTP, FTP, SFTP, WebDAV). Opened source code | Contains proprietary APIs | No
 | [Mixplorer](https://labs.xda-developers.com/store/app/com.mixplorer) | May lose the URI connection to the database file, in which case it must be reselected from MixPlorer app. | Open - Create | Easy to use, connections to a large amount of protocols and almost all cloud storage (Clouds, SAMBA, FTP, SFTP, WebDAV) | Closed source code, may prevent save depending on source | No
