@@ -19,7 +19,7 @@ Alternatively, you can disable MIUI optimizations which block a lot of elements 
  * Activate the developer mode in `Settings → About Phone` by tapping `Build number` seven times.
  * In `Settings → Additional Settings → Developer Options`, turn off `MIUI optimization` and restart the device.
 
-*Batterie saver*:
+*Battery saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Autofill. In this case, set the parameter `Battery Saver` to `No restriction`. (Note that the app does not use the battery unnecessarily)
 
 # Form security
