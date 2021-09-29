@@ -48,27 +48,40 @@ It is possible to use inline suggestions from Android R.
 
 The option is enabled by default, you can disable it in `Settings → Form filling → Autofill settings → Inline suggestions` (If the option is not available, your device is simply not compatible.)
 
-# Auto-search
+# Auto search
 
-It is possible to configure entries to automatically proposes the correct credentials.
-In fact, you can create custom fields for automatic searches of an app or web site because the parser looks in all entry fields and returns up to 6 credentials but it is advisable to respect the conventions below for better compatibility.
+It is possible to configure entries to automatically proposes the correct credentials, simply check that the setting `Settings -> Autofill settings -> Auto search` is enabled.
 
-## Application
+You can create any fields you want for automatic searches, as the parser examines all input fields, but returns up to a maximum of 10 credentials.
 
-You must complete a **custom field** with the name `AndroidApp` and as value the application Id of the app.
+_Note : If the list does not show the entry you are looking for in the list of 10 entries, just choose "select entry..." when the setting `Settings -> Autofill settings -> Manual selection` is enabled._
 
-It is easy to see the application id when the autofill requests to connect.
+## Auto save field for auto search
+
+The automatic search is facilitated by the integration of new fields (_AndroidApp_ and _URL_) when selecting your entries.
+
+But the addition of this new field implies a possible automatic save of your database. If you don't want this behavior when activating autofill, simply deactivate the settings: `Settings -> Autofill settings -> Save search info` and `Settings -> Autofill settings -> Ask to save data`.
+
+Then, it is possible to manually fill in the entry fields for the search, but it is advisable to respect the conventions below for better compatibility.
+
+## Manual save field for auto search
+
+### Application
+
+This field is a **custom field** with the name `AndroidApp` and as value the application Id of the app. You can add other `AndroidApp_[X]` fields by replacing the `[X]` with a number, this allows an entry to be associated with several applicationId.
+
+If you want to fill it in manually, it is easy to see the application id when the autofill requests to connect.
 _It is indicated next to the "app" icon on a green background._
 
 ![autofill_applicationId](https://user-images.githubusercontent.com/19224038/85716367-aa110280-b6ec-11ea-85cc-5bb1e11705b1.jpg)
 
-## Website
+### Website
 
-You must complete the field `URL` with the corresponding http or https link.
+This field is a standard filed `URL` with the corresponding http or https link. It is possible to add other URLs by adding `URL_[X]` custom fields by replacing the `[X]` with a number.
 
 _Note_: only the web domain is really important (it may be different if you are on a mobile version of the visited site) 
 
-It is easy to see the web domain when the autofill requests to connect.
+If you want to fill it in manually, it is easy to see the web domain when the autofill requests to connect.
 _It is indicated next to the "web" icon on a green background._
 
 ![autofill_webDomain](https://user-images.githubusercontent.com/19224038/85716375-ad0bf300-b6ec-11ea-9f28-f3f513ab56ff.jpg)
