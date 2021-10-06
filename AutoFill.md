@@ -116,7 +116,7 @@ There may be improvements or small bugs to fix, in this case, check if a corresp
 ## Why is the auto-fill not available for Android devices before Android 8.0?
 The [auto-fill](https://developer.android.com/guide/topics/text/autofill) service is built directly into the heart of the Android system, and was not present in versions before Android 8.0 (API level 26).
 
-## Why not using accessibility service?
+## Why not use the accessibility service?
 
 KeePassDX will not use the [accessibility service](https://developer.android.com/reference/android/accessibilityservice/AccessibilityService) for older devices. It is a service which is not made for this purpose, the accessibility service is present for people with disabilities. If we use this service for something else, it's like we have a ramp for the disabled, and we use it for biking. Sure, it works but people who need this service for something else are blocked. (Google documentation : https://support.google.com/googleplay/android-developer/answer/10964491)
 
