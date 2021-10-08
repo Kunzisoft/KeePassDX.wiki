@@ -60,7 +60,7 @@ _Note : If the list does not show the entry you are looking for in the list of 1
 
 The automatic search is facilitated by the integration of new fields (_AndroidApp_ and _URL_) when selecting your entries.
 
-But the addition of this new field implies a possible automatic save of your database. If you don't want this behavior when activating autofill, simply deactivate the settings: `Settings -> Autofill settings -> Save search info` and `Settings -> Autofill settings -> Ask to save data`.
+The addition of this new field implies a possible automatic save of your database. If you don't want this behavior when activating autofill, simply deactivate the settings: `Settings -> Autofill settings -> Save search info` and `Settings -> Autofill settings -> Ask to save data`.
 
 Then, it is possible to manually fill in the entry fields for the search, but it is advisable to respect the conventions below for better compatibility.
 
