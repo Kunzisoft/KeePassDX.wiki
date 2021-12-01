@@ -3,6 +3,8 @@ The use of templates facilitates the filling of forms by providing pre-formatted
 A template is an entry like any other contained in a special container group of type "Templates".
 There can be only one template group activated for a database but a template group can contain as many templates as desired.
 
+_**Warning: Do not create standard entries in the templates group, because KeePassDX will try to interpret them for creating new entries in other groups. The creation of standard entries that contain your personal information must be done in other groups that you have created in your database.**_
+
 # Activation
 
 The activation of templates is very simple, just open your database and activate the setting `Setting -> Database settings -> Templates usage`.
