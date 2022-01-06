@@ -26,7 +26,9 @@ The choice of the master password is important because it is the first bulwark a
 
 The keyfile should not be overlooked as it increases the level of security if you already use a password.
 
-A keyfile can be any file! A hash of the file is made in order to have a unique identifier.
+A keyfile can be any file but it is recommended to provide a file without extension or with .bin extension because some files can be interpreted by the Android system and manipulated so will not work! (See issue [#1188](https://github.com/Kunzisoft/KeePassDX/issues/1188))
+
+A hash of the file is made in order to have a unique identifier.
 It is therefore recommended to use a file that contains unpredictable data.
 
 *Caution: A keyfile must not be modified because its hash would become different.*
