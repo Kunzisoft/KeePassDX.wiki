@@ -9,7 +9,7 @@ KeePassDX was created to meet the security and usability needs of having a KeePa
  * Android design, architecture and ergonomics.
 
 ## What makes KeePassDX stand out from other password managers?
- * Your sensitive data is not stored on a private server or in a closed cloud. You have control of your passwords.
+ * Your data is stored in a single encrypted file that you manage, it is not stored on a private server or in a closed cloud. You have control of your passwords.
  * KeePass file standards are used to maintain compatibility and portability with different devices (computers and portable devices with different operating systems).
  * The code is open source, meaning you can check how the encryption algorithms are implemented.
  * The developers are attentive to your needs, and can even integrate the features you define.
