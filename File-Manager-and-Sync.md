@@ -49,6 +49,8 @@ _For a better understanding : it is like if an URL internet address changed (bec
 KeePassDX will then launch automatically with the right configuration if the URI provided is the same.
 If the URI is not the same, the biometric recognition will have to be reconfigured, as it is linked to only one URI.* 
 
+You can display the list of broken links by deactivating the setting : `Settings -> App settings -> Hide broken database links`
+
 ## Why disparate compatibility?
 
 File managers content providers must keep the links active with the flag [FLAG_GRANT_PERSISTABLE_URI_PERMISSION](https://developer.android.com/reference/android/content/Intent#FLAG_GRANT_PERSISTABLE_URI_PERMISSION) to be fully functional. 
