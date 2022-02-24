@@ -9,7 +9,9 @@ KeePassDX does not have an internal database file copy to synchronize data. This
 With this system, a database file can be : 
  - stored and used locally to the device.
  - stored on a medium external storage to the device (ie: [OTG](https://en.wikipedia.org/wiki/USB_On-The-Go)). If the device is lost, no data, even encrypted, can be recovered.
- - provided by any file manager (cloud app). The file can be local or remote depending on your needs and the file manager used.
+ - provided by any remote file manager (cloud app).
+
+The file can therefore be local or remote depending on your needs and the file manager used.
 
 # Native synchronization
 
