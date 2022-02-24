@@ -4,7 +4,7 @@ The **KeePassDX** app uses your device's external file managers and the [*storag
 
 You should see KeePassDX as a file editor and not a file manager. Links in the list of recent databases are only quick references to access historic links provides by the external file app used to open your database file.
 
-KeePassDX does not have an internal database file copy to synchronize data, compared to other KeePass applications that integrate the cloud APIs. This allows for greater scalability and configuration, no data is stored in the application when the database is closed.
+KeePassDX does not have an internal database file copy to synchronize data. This allows for greater scalability and configuration, no data is stored in the application when the database is closed.
 
 With this system, a database file can be : 
  - stored and used locally to the device.
