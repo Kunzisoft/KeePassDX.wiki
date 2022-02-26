@@ -1,5 +1,5 @@
 Created to securely copy the elements of an entry.
-This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps.**This is the safest way to copy an entry.**
+This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps. **This is the safest way to copy an entry.**
 
 ## Activation
 
@@ -24,7 +24,7 @@ Alternatively, you can disable MIUI optimizations which block a lot of elements 
 **Important note:**  
 It seems that some Xiaomi devices has changed the MIUI system to block the display of an application from a keyboard. Some users have used [App Ops](https://play.google.com/store/apps/details?id=rikka.appops) and turn on a closed "Unknown Ops" to bypass this behaviour.
 
-*Batterie saver*:
+*Battery saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Magikeyboard. In this case, set the parameter `Battery Saver` to `No restriction`. (Note that the app does not use the battery unnecessarily)
 
 ## Usage A
