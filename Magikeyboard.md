@@ -1,7 +1,7 @@
 Created to securely copy the elements of an entry.
 This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps. **This is the safest way to copy an entry.**
 
-## Activation
+# Activation
 
 1. Activate "Magikeyboard" in the settings: 
   * In the KeePassDX app settings `Settings → Form filling → Device Keyboard Settings`
@@ -26,6 +26,8 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 
 *Battery saver*:
  * Some systems restrict applications to save battery. This may affect the opening of the Magikeyboard. In this case, set the parameter `Battery Saver` to `No restriction`. (Note that the app does not use the battery unnecessarily)
+
+# Usage
 
 ## Usage A
 
@@ -79,4 +81,13 @@ It is possible to use the sharing function in a web browser to automatically sea
 
 **If you have configured an entry with a compatible URL linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.**
 
-_**Important : If you are experiencing search result problems with URL domains containing a TLD country code (ie www.example.com.au), or that you have different entries for different subdomains of the same domain, you can activate the search by subdomain in : `Settings → App settings → Subdomain search`**_
+# Tips
+
+## Subdomains
+
+_If you are experiencing search result problems with URL domains containing a TLD country code (ie www.example.com.au), or that you have different entries for different subdomains of the same domain, you can activate the search by subdomain in : `Settings → App settings → Subdomain search`_
+
+## OTP filling
+
+_With a simple click on the OTP button, the OTP is sent to the form as normal text.
+But by doing a long click, you will send the digits one by one to the form with tabs between each. This allows you to fill out OTP forms that have multiple fields (ie: Epic Games TOTP login)_
