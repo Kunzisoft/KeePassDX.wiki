@@ -109,7 +109,7 @@ _Note: A notification will appear indicating the time remaining before the memor
  * `Settings → Advanced unlock → Temp advanced unlocking` to use the temporary memory
  * `Settings → Advanced unlock → Advanced unlocking expiration` to define the timeout
 
-It is possible to delete the encrypted unlocking content of a database with the "crossed out key" icon.
+It is possible to delete the encrypted unlocking content of a database with the "_Delete advanced unlock key_" menu ("crossed out key" icon).
 
 # Why not _Quick Unlock_?
 
