@@ -98,17 +98,21 @@ KeePassDX allows its users to test new releases in advance on the Play Store bet
  - the **Play Store** only needs an APK to be generated and manually signed to be added, it usually takes a few hours to be available because it is deployed with [Fastlane](http://fastlane.tools/). The management of the APK and its data by the Google servers is obscure.
  - On **F-Droid**, to ensure the code is libre, it checks the [sources of the Git repository](https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/com.kunzisoft.keepass.libre.yml) directly (by checking the presence of new tags). Then an APK is built that the server signs during the compilation of the code and dependencies. Updating the project takes 1-5 days for F-Droid to analyze all available repositories, build sources and deploy the generated APK. So F-Droid is slower for deployment, but is run by volunteers and guaranteed to be a clean APK. :)
 
-## Why a Libre, Free and Pro version?
+## Why a Libre and Free version?
 All versions currently have the same usage features.
 
  * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided by F-Droid, it is guaranteed to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository. It is possible to unlock the themes with a procedure.
- * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google. It has the same features as other versions with alternative themes blocked.
- * [The Pro version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro), is for people who want everything, is the unlocked version of the Google Play Store. It has unlocked themes, the possibility to configure the Steam TOTP and will have content to facilitate the integration of entries for commonly used services. (It is currently available only to assist development.)
+ * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google.
 
-For the moment, there is no difference between the Libre, Free and Pro version of the code (except for access to the alternative themes and for Steam TOTP generation). Later, the pro version will offer content to easily fill in entries for the most used commercial services, (mainly sign-in icons and templates for proprietary companies) but no services in the background of the app.
-The Libre version will remain a version without any proprietary content and will not offer basic tools facilitating the recording of commonly used inputs.
+## What is KeePassDX Pro?
 
-It is possible to transfer the properties of a KeePassDX application to another version. (More info [here](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties))
+By contributing to the creation of the app, it is possible to unlock additional optional visual content called "Pro". KeePassDX Pro is the unlocked version of KeePassDX and has special unlocked themes. **It is available to assist development**, there is no functional difference between standard and Pro version.
+
+_The Steam TOTP algorithm is not a standardized protocol and is therefore not a standard feature. Manual selection of this algorithm can therefore only be unlocked after a contribution._
+
+The Pro version is accessible after having purchased "Contributor Pro" _(both applications must be installed on the same device)_ or after having received the procedure by email _(do not hesitate to ask for it)_.
+
+It is possible to transfer the properties of a KeePassDX application to another version (more info [here](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties))
 
 ## Why not give direct access to alternative themes?
 Instead of directly providing these optional visual styles, they are an incentive to contribute and replace advertising without depriving users of functionality in the free version.
