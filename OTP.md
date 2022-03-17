@@ -5,10 +5,6 @@ KeePassDX is compatible with the algorithms:
  * **HMAC-based one-time password (HOTP)**. Algorithm that generates a single token from a secret key and a counter. - standard [RFC 4226](https://tools.ietf.org/html/rfc4226)
  * **Time-based one-time password (TOTP)**. Algorithm that generates a token every x secondes from a secret key depending on the current time. - Standard [RFC 6238](https://tools.ietf.org/html/rfc6238) and steam.
 
-**It is strongly recommended to create a separate database for OTP credentials: if passwords and OTP credentials are stored in the same place, there is no longer any point in using a second identification factor.**
-
-_To compare, it's like putting two locks on the same door and putting the two keys on the same key ring, it makes it more complex but there is no gain in security. You might as well make one lock a little more secure._
-
 # 2FA Token Generator
 Thanks to the TOTP generation function, **it is possible to use theKeePassDX app as a token generator for external services using two-factor authentication (2FA)**.
 
