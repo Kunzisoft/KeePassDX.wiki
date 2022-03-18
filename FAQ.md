@@ -110,7 +110,7 @@ By contributing to the creation of the app, it is possible to unlock additional 
 
 _The Steam TOTP algorithm is not a standardized protocol and is therefore not a standard feature. Manual selection of this algorithm can therefore only be unlocked after a contribution._
 
-The Pro version is accessible after having purchased "Contributor Pro" _(both applications must be installed on the same device)_ or after having received the procedure by email _(do not hesitate to ask for it)_.
+The Pro version is accessible after having purchased "Contributor Pro" _(both applications must be installed on the same device)_ or after having received the procedure by email _(only for the Libre version, do not hesitate to ask for it)_.
 
 It is possible to transfer the properties of a KeePassDX application to another version (more info [here](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties))
 
