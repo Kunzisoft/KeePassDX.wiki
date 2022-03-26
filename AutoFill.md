@@ -151,8 +151,6 @@ Here is a non-exhaustive table of the compatibility of browsers with autofill:
 | **Lightning** | 5.1.0 | F-Droid | Native | -
 | **FOSS Browser** | 7.2 | F-Droid | Native | -
 | **Firefox** | 81.1.1 - 85.1.3 | Play Store | Native | A firefox bug causes the autofill popup to disappear, workaround not working all the time (https://github.com/Kunzisoft/KeePassDX/issues/725#issuecomment-704909385) Firefox Nightly don't have this bug.
-| **Brave** | 1.21.74 | Play Store | Native | -
-| **Brave Beta** | 1.22.55 | Play Store | Native | -
 | **DuckDuckGo** | 5.68.0 | F-Droid | Native | -
 | **Fennec** | 82.1.1 | F-Droid | Native | -
 | **Chrome** | 83.0.4103.106 | Play Store | Compatibility | Native autofill has been removed from Chrome at the expense of the Google auth connection since version 78.0.3904.96 (https://github.com/Kunzisoft/KeePassDX/issues/551#issuecomment-627224788). May not work all the time in compatibility mode
@@ -160,6 +158,8 @@ Here is a non-exhaustive table of the compatibility of browsers with autofill:
 | **Edge** | 45.09.2.5079 | Play Store | Compatibility | -
 | **Chromium** | 86.0.4240.68 | - | No | Upstream bug for Chromium is https://bugs.chromium.org/p/chromium/issues/detail?id=1015381
 | **Bromite** | 94.0.4606.109 | bromite.org | Yes | Has native Android auto-fill support since version 94.0.4606.109
+| **Brave** | 1.21.74 | Play Store | Compatibility | -
+| **Brave Beta** | 1.22.55 | Play Store | Compatibility | -
 | **Vivaldi** | 3.6.2178.47 | Play Store | No | Doesn't work at all, even with compatibility mode
 | **Samsung Browser** | 12.1.4.3 | Play Store / Device | No / Compatibility | Works on older Samsung models but newer models knowingly prevent the use of autofill
 
