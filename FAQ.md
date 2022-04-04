@@ -1,5 +1,5 @@
 ## Why KeePassDX?
-It is an Android app implementation of the KeePass password manager.
+Lightweight password manager for Android, KeePassDX allows editing encrypted data in a single file in KeePass format and fill in the forms in a secure way.
 
 KeePassDX was created to meet the security and usability needs of having a KeePass app on Android:
  * Easy secure password management and form filling tools.
@@ -104,18 +104,23 @@ All versions currently have the same usage features.
  * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided by F-Droid, it is guaranteed to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository. It is possible to unlock the themes with a procedure.
  * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google.
 
-## What is KeePassDX Pro?
+## What is KeePassDX Pro / Contributor Pro?
 
-By contributing to the creation of the app, it is possible to unlock additional optional visual content called "Pro". KeePassDX Pro is the unlocked version of KeePassDX and has special unlocked themes. **It is available to assist development**, there is no functional difference between standard and Pro version.
+**KeePassDX Pro** is the unlocked version of KeePassDX with unlocking cosmetic content and non-standard protocol features, but more importantly, **it is available to assist development**.
 
-_The Steam TOTP algorithm is not a standardized protocol and is therefore not a standard feature. Manual selection of this algorithm can therefore only be unlocked after a contribution._
+**The contributions are necessary because the project requires a lot of work and maintenance and few human resources are dedicated to it.**
 
-The Pro version is accessible after having purchased "Contributor Pro" _(both applications must be installed on the same device)_ or after having received the procedure by email _(only for the Libre version, do not hesitate to ask for it)_.
+The Pro version is accessible after having purchased **[Contributor Pro](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro&hl=en&gl=US)** app _(Both applications must be installed on the same device)_ or after another [contribution](https://www.keepassdx.com/#donation) _(You will receive by e-mail a procedure to unlock the Libre version of F-Droid)_.
 
 It is possible to transfer the properties of a KeePassDX application to another version (more info [here](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties))
 
-## Why not give direct access to alternative themes?
+## Why not give direct access to alternative themes or not standardized protocols?
+
 Instead of directly providing these optional visual styles, they are an incentive to contribute and replace advertising without depriving users of functionality in the free version.
+
+Non-standard protocols used in computing prevent interoperability with other applications. Proprietary and non-standard formats therefore do not respect the computing freedoms of free and open source software, and requires more integration work for no added value.
+
+_The Steam TOTP algorithm is not a standardized protocol and is therefore not a standard feature. Manual selection of this algorithm can therefore only be unlocked after a contribution._
 
 The procedure to unlock these themes in KeePass Libre is sent by e-mail manually so feel free to ask at [contact@kunzisoft.com](mailto:contact@kunzisoft.com) if you have made a contribution.
 
