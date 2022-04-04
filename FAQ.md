@@ -110,9 +110,9 @@ All versions currently have the same usage features.
 
 **The contributions are necessary because the project requires a lot of work and maintenance and few human resources are dedicated to it.**
 
-The Pro version is accessible after having purchased **[Contributor Pro](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro&hl=en&gl=US)** app _(Both applications must be installed on the same device)_ or after another [contribution](https://www.keepassdx.com/#donation) _(You will receive by e-mail a procedure to unlock the Libre version of F-Droid)_.
+The Pro version is accessible after having purchased **[Contributor Pro](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro&hl=en&gl=US)** app _(both applications must be installed on the same device)_ or after another [contribution](https://www.keepassdx.com/#donation) _(you will receive by e-mail a procedure to unlock the Libre version of F-Droid)_.
 
-It is possible to transfer the properties of a KeePassDX application to another version (more info [here](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties))
+_For former KeePassDX Pro users, it is possible to transfer the properties of a KeePassDX application to another version (more info [here](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties))_
 
 ## Why not give direct access to alternative themes or not standardized protocols?
 
