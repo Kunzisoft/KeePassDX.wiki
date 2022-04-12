@@ -1,5 +1,5 @@
 Created to securely copy the elements of an entry.
-This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps. **This is the safest way to copy an entry.**
+This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps. **This is the safest way to fill a form with an entry.**
 
 # Activation
 
