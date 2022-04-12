@@ -122,7 +122,7 @@ Unlike _Advanced Unlocking_ which can only be used if the database is closed and
 
 This feature will not be implemented because some users think that the database is encrypted while the _Quick Unlocking_ is active and never really close their database. Moreover it requires to check what are the last characters of the master password, which is not practical when a long master password is used and changed regularly.
 
-To replace it, you can use the **Temporarily Advanced Unlocking** (with [_feature E._](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking/_edit#e-optional-temporary-encrypted-key-memory)) if you don't want to bind your password to _Advanced Unlock_ permanently.
+To replace it, you can use the **Temporarily Advanced Unlocking** (with [_Temporary encrypted key memory._](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking#temporary-encrypted-key-memory)) if you don't want to bind your password to _Advanced Unlock_ permanently.
 
 And if you are still not satisfied with this method and absolutely want to reproduce the _Quick Unlock_ behavior with KeePassDX, you can use an Android launcher that has the ability to authenticate an application with specific credentials and leaving your database open. 
 This will allow quick access to already decrypted database content with overlay authentication. (CAUTION: this method is not recommended for a long period of time and if you are not using your device in a secure environment).
