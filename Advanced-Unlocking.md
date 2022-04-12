@@ -20,18 +20,9 @@ Advanced unlocking requires that you have a secure device, which implies that yo
 
 _For more information on device credential registration procedures, refer to your device manufacturer's manual._
 
-## Device credential unlocking
-
-Device credential unlocking is based on the device credential previously configured and makes it easier and faster to unlock your KeePass database.
-This is especially useful if you have entered a strong password to your database which is long and tedious to enter at each opening.
-
-_Note: Your device may also offer biometric unlocking if only device unlocking mode is enabled; your system simply offers this option in addition, but other systems do not. It is recommended to only use biometric unlock in this case, which requires user authentication from the KeyStore._
-
-To use it, simply activate `Setting -> Advanced unlocking -> Device credential unlocking` and follow the explanation from step **B**.
-
 ## Biometric unlocking
 
-Biometric unlocking also requires that you have a secure device, in order to activate dual identification directly with the device's tools.
+Biometric unlocking requires that you have a secure device, in order to activate dual identification directly with the device's tools.
 
 Indeed, this allows you to use biometric unlocking only if your device has previously been unlocked by a credential only known by the device user (the principle of knowledge, possession and inheritance factors is therefore respected.)
 
@@ -41,7 +32,14 @@ With the biometric unlocking mode, user authentication is requested from the Key
 
 _Remember to lock your device when you are done using it and set a device timeout adapted to your use._
 
-To use biometric unlocking, activate `Setting -> Advanced unlocking -> Biometric unlocking` and follow the next step.
+## Device credential unlocking
+
+Device credential unlocking is based on the device credential previously configured and makes it easier and faster to unlock your KeePass database.
+This is especially useful if you have entered a strong password to your database which is long and tedious to enter at each opening.
+
+_This method is however less secure than the fingerprint because it only uses the credentials of the device and does not require user authentication in the KeyStore for older versions of Android. It is recommended to use this method only if you use a second factor to open your database (keyfile, hardware key, ...)_
+
+_Note: Your device may also offer biometric unlocking if only device unlocking mode is enabled; your system simply offers this option in addition, but other systems do not. It is recommended to only use biometric unlock in this case, which requires user authentication from the KeyStore._
 
 ## A. Configure biometrics in the device
 **If your fingerprint is already enrolled in your device, go directly to step B.**
@@ -70,7 +68,7 @@ To use biometric unlocking, activate `Setting -> Advanced unlocking -> Biometric
 
 [[images/biometric/not_set_up.jpg]]
 
-2. Activate the desired type of advanced unlocking, it is recommended to use "Biometric unlocking" if it is compatible with your device. A window will tell you that this feature uses the KeyStore of the device, please check beforehand the security conditions of your device and of the operating system you use.
+2. Activate the desired type of advanced unlocking, it is recommended to use "Biometric unlocking" if it is compatible with your device. A window will tell you that this feature uses the KeyStore of the device, please check beforehand the security conditions of your device and the operating system you use.
 
 [[images/biometric/advanced_unlocking_settings.jpg]]
 
