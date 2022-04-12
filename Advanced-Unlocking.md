@@ -97,6 +97,7 @@ _Biometric :_
 ## C. Use advanced unlock recognition to open the database
 
 1. If the advanced unlocking prompt does not open automatically, open it by clicking the advanced unlock button when a database is linked to a device unlock method _(the credentials check boxes should not be checked)_.
+`Settings → Advanced unlock → Auto open advanced unlock prompt` allows to activate the automatic opening of the prompt.
 
 [[images/biometric/open_database.jpg]]
 
@@ -104,11 +105,8 @@ _Biometric :_
 
 [[images/biometric/open_recognition.jpg]]
 
-## D. _Optional_ Quickly open the advanced unlock prompt
-It is possible to automate the opening of the prompt in the parameters (to not repeat step C.1.) with: 
-  * `Settings → Advanced unlock → Auto open advanced unlock prompt`
+# Temporary encrypted key memory
 
-## E. _Optional_ Temporary encrypted key memory
 A temporary memory can be used to store the encrypted content related to advanced unlocking. This allows advanced unlock content to be deleted after a specific period of time or after restarting the device.
 
 _Note: A notification will appear indicating the time remaining before the memory dump and to clear the memory manually. You can hide this notification in the settings of your device._
