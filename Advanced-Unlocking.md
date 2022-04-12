@@ -48,52 +48,61 @@ To use biometric unlocking, activate `Setting -> Advanced unlocking -> Biometric
 
 *This procedure is based on version 10 of Android to register a fingerprint. If you want to register a facial print or if you have another version of Android, the procedure may be different, please refer to the manual of your device.*
 
-1. Click on the biometric button when no fingerprint is saved on the device.
-
-[[images/biometric/not_set_up.jpg]]
-
-2. Select "Fingerprint" from the menu.
+1. Configure a fingerprint or other locking system in your device settings
 
 [[images/biometric/fingerprint_setting.jpg]]
 
-3. Choose a screen lock
-
-[[images/biometric/fingerprint_setting_screen_lock.jpg]]
-[[images/biometric/fingerprint_setting_set_password.jpg]]
+2. Choose a screen lock for your device if it is not already set (PIN, Schema, Password, etc...)
 
 **Note: KeePassDX will not be able to operate biometric recognition if a screen lock is not defined.**
 
-4. Register your fingerprint
+3. Register your fingerprint
 
-[[images/biometric/fingerprint_setting_explanation.jpg]]
 [[images/biometric/fingerprint_setting_added.jpg]]
-
-[[images/biometric/fingerprint_setting_list.jpg]]
 
 *You should see the new fingerprint saved in your device*
 
-5. Return to KeePassDX to link a database to the registered fingerprint
+4. Return to KeePassDX to link a database to the registered fingerprint
 
 ## B. Link database credential to advanced unlock recognition
 
-1. Insert the credentials of the database (password, key file, ...)
-2. Open the advanced unlock prompt by clicking the advanced unlock button. _(bolt or fingerprint icon, depending on your unlock method)_
+1. Click on the application logo to go to the settings or `Settings → Advanced unlock`. If the button does not work, your device is simply not compatible with the advanced unlocking.
 
-[[images/biometric/type_passord.jpg]]
+[[images/biometric/not_set_up.jpg]]
 
-3. Use your advanced unlock method to store your database lock password securely.
+2. Activate the desired type of advanced unlocking, it is recommended to use "Biometric unlocking" if it is compatible with your device. A window will tell you that this feature uses the KeyStore of the device, please check beforehand the security conditions of your device and of the operating system you use.
+
+[[images/biometric/advanced_unlocking_settings.jpg]]
+
+3. Return to the main credentials screen of your database. _The icon should have changed and now represents the type of advanced unlocking you have chosen._
+
+_Device credential :_
+
+[[images/biometric/device_unlock.jpg]]
+
+_Biometric :_
+
+[[images/biometric/no_credential_stored.jpg]]
+
+4. Insert the credentials of the database (password, key file, ...). The description text changes telling you that it is possible to link these credentials to advanced unlocking.
+
+[[images/biometric/type_password.jpg]]
+
+2. Open the advanced unlock prompt by clicking the advanced unlock button.
 
 [[images/biometric/save_recognition.jpg]]
+
+3. Use your advanced unlock method to store your database lock password securely. The database should open and link the advanced unlocking if you have filled in the right credentials.
 
 **Note: the database must open by itself, if this is not the case, an error has occurred. Check if the credentials are correct and the error messages.**
 
 ## C. Use advanced unlock recognition to open the database
 
-1. Open the advanced unlock prompt by clicking the advanced unlock button when a database is linked to a device unlock method (The credentials check boxes should not be checked).
+1. If the advanced unlocking prompt does not open automatically, open it by clicking the advanced unlock button when a database is linked to a device unlock method _(the credentials check boxes should not be checked)_.
 
 [[images/biometric/open_database.jpg]]
 
-2. Use your device unlock to unlock your database (e.g. by scanning your fingerprint).
+2. Use your device unlock to unlock your database _(e.g. by scanning your fingerprint)_.
 
 [[images/biometric/open_recognition.jpg]]
 
