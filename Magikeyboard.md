@@ -7,7 +7,6 @@ This automatic fill mode does not depend on the auto-fill services of the device
   * In the KeePassDX app settings `Settings → Form filling → Device Keyboard Settings`
   * OR directly from the device settings, usually `Settings → Language & Input → Current Keyboard`
 
-[[images/magikeyboard/input_settings.jpg]]
 [[images/magikeyboard/keyboard_activation.jpg]]
 
 2. Activate special OS settings:
@@ -21,7 +20,9 @@ Alternatively, you can disable MIUI optimizations which block a lot of elements 
  * Activate the developer mode in `Settings → About Phone` by tapping `Build number` seven times.
  * In `Settings → Additional Settings → Developer Options`, turn off `MIUI optimization` and restart the device.
 
-**Important note:**  
+[[images/magikeyboard/miui_settings.jpg]]
+
+**Important note: **
 It seems that some Xiaomi devices has changed the MIUI system to block the display of an application from a keyboard. Some users have used [App Ops](https://play.google.com/store/apps/details?id=rikka.appops) and turn on a closed "Unknown Ops" to bypass this behaviour.
 
 *Battery saver*:
@@ -41,26 +42,36 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 
 * A. The **key button** if the displayed application **package name** matches the one you want in your database, typically in a dedicated app.
 
-[[images/magikeyboard/form_empty.jpg]]
-[[images/magikeyboard/entry_selection.jpg]]
+[[images/magikeyboard/key_button.jpg]]
+
+**Warning: if you use the button in a web browser, it will be the name of the browser package that will be used and not the URL of the page. For the URL, use method B.** 
 
 * B. The **sharing button in the web browser** to automatically search for the **web domain** (URL) of the form page.
 
-If a database is open, it will be used to select the entry to integrate into the Magikeyboard. Otherwise you will have to open a database.
- 
-_Note that a bookmarked database with a star will be automatically proposed to you, if you don't want this behavior, just delete the bookmark._
+[[images/magikeyboard/web_domain.jpg]]
 
-_The setting `Settings → Form filling → Magikeyboard settings → Select shared info` must be enabled, otherwise the information will be searched but not returned to the Magikeyboard._
+[[images/magikeyboard/share_with.jpg]]
+
+If a database is open, it will be used to select the entry to integrate into the Magikeyboard. Otherwise you will have to open a database.
 
 _If you have configured one entry with a compatible URL or package name linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.
 If there are no entries that match this information, an entry selection will be requested.
 And if there are multiple entries that match, an entry selection will be requested after a search to filter the results._
+ 
+It is possible to select an existing entry or to create a new one.
 
-_**Database learning : During this step, if the `Settings → Form filling → Magikeyboard settings → Save search info` option is enabled, the application will try to save the information in the entry so that the next search will propose this entry.**_
+[[images/magikeyboard/entry_selection.jpg]]
+
+_**Database learning : During this step, if the `Settings → Form filling → Magikeyboard settings → Save search info` option is enabled, the application will try to save the information in the entry selected so that the next search will propose this entry.**_
+
+[[images/magikeyboard/entry_creation.jpg]]
+
+_Note that a bookmarked database with a star will be automatically proposed to you, if you don't want this behavior, just delete the bookmark._
+
+_The setting `Settings → Form filling → Magikeyboard settings → Select shared info` must be enabled, otherwise the information will be searched but not returned to the Magikeyboard._
 
 3. Fill in your fields using the entry elements buttons.
 
-[[images/magikeyboard/fill_keyboard.jpg]]
 [[images/magikeyboard/fill_form.jpg]]
 
 _With the `Settings → Form filling → Magikeyboard settings → Auto key action` option enabled, the virtual tab key will be sent to automatically position the cursor on the next form field._
@@ -68,10 +79,6 @@ _With the `Settings → Form filling → Magikeyboard settings → Auto key acti
 4. Lock the database and remove the entry in Magikeyboard with the lock button.
 
 At this stage, the keyboard will be replaced by your previous keyboard if the setting `Settings → Form filling → Magikeyboard settings → (Switch Keyboard) Lock Database` is activated.
-
-[[images/magikeyboard/close_database.jpg]]
-
-[[images/magikeyboard/change_default_keyboard.jpg]]
 
 ## Entry selection from database
 
@@ -87,7 +94,13 @@ You can enable an option that allows you to fill in the values of an entry in th
 
 5. The following steps are the same as Usage A from point 3.
 
+# Legend
+
+[[images/magikeyboard/legend.jpg]]
+
 # Tips
+
+[[images/magikeyboard/form_filling_settings.jpg]]
 
 ## Switch
 
@@ -96,6 +109,10 @@ You can return to your previous keyboard at any time by pressing the keyboard bu
 ## Entry selection
 
 A click on the "key" icon will automatically search for the package name. A long click on this button will do a free entry selection.
+
+## Timeout
+
+It is possible to activate a specific timeout for the Magikeyboard in `Settings → Form filling → Magikeyboard settings → Timeout`, so if you go back to your standard keyboard, a short timeout will lock your database automatically.
 
 ## Subdomains
 
