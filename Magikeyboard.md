@@ -104,7 +104,7 @@ You can enable an option that allows you to fill in the values of an entry in th
 
 ## Switch
 
-You can return to your previous keyboard at any time by pressing the keyboard button. A long click on this button allows to select a keyboard.
+You can return to your previous keyboard at any time by pressing the "keyboard" button. A long click on this button allows to select a keyboard.
 
 ## Entry selection
 
