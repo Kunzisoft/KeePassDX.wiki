@@ -80,6 +80,9 @@ If the selected file manager breaks the link, it is necessary to re-open the fil
 ## Why is the database file smaller after a save?
 The code for the database is constantly optimized (by ordering the nodes, managing the compression, and using the adapted version of the base). The filesize will be smaller, but all data will be present.
 
+## Pressing the buttons has no effect, why that?
+KeePassDX has protections against TapJacking, so that other applications that use overlays cannot recover keystrokes and steal your passwords. Make sure you don't have any applications that override the KeePassDX UI. The "Smart pixels" setting can cause this behavior.
+
 ## Why did the app lock before the timeout duration has elapsed?
 If `Settings → Form filling → Magikeyboard settings → Entry selection` and `Settings → Form filling → Magikeyboard settings → Timeout` are both enabled, the opening an entry will load it into magikeyboard and begin the magikeyboard timeout for clearing the entry.
 Once the magikeyboard timeout has elapsed, the database will be locked, which may happen sooner than the main app timeout set in `Settings -> App settings -> Timeout`.
