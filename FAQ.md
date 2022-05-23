@@ -89,6 +89,9 @@ Once the magikeyboard timeout has elapsed, the database will be locked, which ma
 
 _The same behavior can occur if you use clipboard notifications, have clipboard timeout enabled and copy your first item from the notification._
 
+## Why doesn't the Samsung DeX mode work immediately?
+The Android framework will not allow the `DexModeReceiver` broadcast receiver to run unless KeePassDX is successfully launched once outside of DeX mode. After that, it will work inside Samsung DeX without any problem. 
+
 ## How can I secure KeePassDX and database access?
 There are various strategies which you could implement : 
 * It is possible to give a password database misleading name which would suggest it is something else like "notes.odt" or "image.png". You can instruct KeePassDX not to remember which database it opened last time. Open `Settings -> App -> App setting -> History` and deselect options `Remember database locations` and `Show recent files`. You will need to remember yourself which file is saved where to access your password database. And you will need to open it directly from KeePassDX.
