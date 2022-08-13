@@ -8,7 +8,7 @@ You must select **KeePassDX form autofilling** in the *Autofill service* menu on
 
 1. A dialog box may ask you if you are sure to trust the app:
 
-**KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
+[**KeePassDX is open source**](https://tracker.iplocation.net/jszi/), so you just need to check the points that matter to you in the source code and validate if you agree.
 
 2. Activate special OS settings:
 
