@@ -82,6 +82,7 @@ The code for the database is constantly optimized (by ordering the nodes, managi
 
 ## Pressing the buttons has no effect, why that?
 KeePassDX has protections against TapJacking, so that other applications that use overlays cannot recover keystrokes and steal your passwords. Make sure you don't have any applications that override the KeePassDX UI. The "Smart pixels" setting can cause this behavior.
+https://developer.android.com/reference/android/view/View#security
 
 ## Why did the app lock before the timeout duration has elapsed?
 If `Settings → Form filling → Magikeyboard settings → Entry selection` and `Settings → Form filling → Magikeyboard settings → Timeout` are both enabled, the opening an entry will load it into magikeyboard and begin the magikeyboard timeout for clearing the entry.
