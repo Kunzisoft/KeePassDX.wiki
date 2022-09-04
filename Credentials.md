@@ -36,13 +36,14 @@ It is therefore recommended to use a file that contains unpredictable data.
 
 *Caution: A keyfile must not be modified because its hash would become different.*
 
+### Mistakes
+
+**A keyfile is not a database file! If you are trying to put your database file as a keyfile, your database will be unusable. 
+It's like locking a safe with a key and sending the locking key to the same safe...**
+
 ## Hardware Key
 
 It is possible to use a physical key to require an external user action to unlock the database. For more information on this unlocking factor, you can consult the dedicated [page](https://github.com/Kunzisoft/KeePassDX/wiki/Hardware-Key).
-
-### Mistakes
-**A keyfile is not a database file! If you are trying to put your database file as a keyfile, your database will be unusable. 
-It's like locking a safe with a key and sending the locking key to the same safe...**
 
 ## Advanced unlocking
 
