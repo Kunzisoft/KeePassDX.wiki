@@ -1,14 +1,17 @@
 # N-factor authentication
 
-KeePassDX uses 2 types of factors identifier to unlock a database file:
+KeePassDX uses several types of factors identifier to unlock a database file:
  - master password
  - keyfile
+ - hardware key
 
 *The integration of authentication by [physical keys](https://github.com/Kunzisoft/KeePassDX/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Hardware+key%22) is under study.*
 
 These factors are all optional and can be combined with each other. The number of factors you use to open the database influences the global authentication that opens a database.
 
 * *If you are using a master password and a keyfile, you are therefore using 2-factor authentication.*
+
+* *If you are using a master password, a keyfile and a hardware key, you are therefore using 3-factor authentication.*
 
 * *If you are using a single master password, you are therefore using only one factor.*
 
@@ -32,6 +35,10 @@ A hash of the file is made in order to have a unique identifier.
 It is therefore recommended to use a file that contains unpredictable data.
 
 *Caution: A keyfile must not be modified because its hash would become different.*
+
+## Hardware Key
+
+It is possible to use a physical key to require an external user action to unlock the database. For more information on this unlocking factor, you can consult the dedicated [page](https://github.com/Kunzisoft/KeePassDX/wiki/Hardware-Key).
 
 ### Mistakes
 **A keyfile is not a database file! If you are trying to put your database file as a keyfile, your database will be unusable. 
