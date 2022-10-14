@@ -37,7 +37,7 @@ _Remember to lock your device when you are done using it and set a device timeou
 Device credential unlocking is based on the device credential previously configured and makes it easier and faster to unlock your KeePass database.
 This is especially useful if you have entered a strong password to your database which is long and tedious to enter at each opening.
 
-_This method is however less secure than the fingerprint because it only uses the credentials of the device and does not require user authentication in the KeyStore for older versions of Android. It is recommended to use this method only if you use a second factor to open your database (keyfile, hardware key, ...)_
+_This method is however less secure than the fingerprint because it only uses the credentials of the device (something you know copyable with a prying eye) and does not require user authentication in the KeyStore with certificate for older versions (7 and lower) of Android (https://github.com/Kunzisoft/KeePassDX/issues/1417#issuecomment-1277801072). It is recommended to use this method if you use a second factor to open your database (keyfile with OTG or unregistered location, hardware key, ...) to multiply the required keys and add extra security in case an attacker has access to your advanced unlocking method._
 
 _Note: Your device may also offer biometric unlocking if only device unlocking mode is enabled; your system simply offers this option in addition, but other systems do not. It is recommended to only use biometric unlock in this case, which requires user authentication from the KeyStore._
 
