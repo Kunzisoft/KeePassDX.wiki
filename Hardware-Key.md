@@ -34,11 +34,17 @@ The [NFC](https://en.wikipedia.org/wiki/Near-field_communication) connection has
 
 ## Usage
 
+### Yubikey - OnlyKey Configuration
+
+The configuration of the Hardware key's challenge-response with KeePassDX is done with the same protocol and in the same way as the KeePassXC one. A .kdbx file configured from KeePassXC will be able to open naturally with KeePassDX.
+
+https://notamax.be/yubikey-et-keepassxc/
+
+More info : https://docs.yubico.com/yesdk/users-manual/application-otp/challenge-response.html
+
 ### Driver
 
 It is recommended to use the [Key Driver](https://gitlab.com/kunzisoft/android-hardware-key-driver) application which contains drivers for the use of external physical keys. This application will be updated to handle other keys in the future.
-
-TODO
 
 ## Database unlocking video
 
