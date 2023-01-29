@@ -32,7 +32,7 @@ The [USB OTG](https://en.wikipedia.org/wiki/USB_On-The-Go) connection is a relia
 
 The [NFC](https://en.wikipedia.org/wiki/Near-field_communication) connection has the advantage of not requiring a physical connection and is therefore easier to use. However, your hardware key must be compatible and your Android device must support NFC reading and writing.
 
-## Usage
+## Configuration
 
 ### Yubikey - OnlyKey Configuration
 
