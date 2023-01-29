@@ -46,6 +46,24 @@ More info : https://docs.yubico.com/yesdk/users-manual/application-otp/challenge
 
 It is recommended to use the [Key Driver](https://gitlab.com/kunzisoft/android-hardware-key-driver) application which contains drivers for the use of external physical keys. This application will be updated to handle other keys in the future.
 
+## Usage
+
+Note that the hardware key functionality allows : 
+ - to open a database with a physical key
+ - to create a database with a physical key
+ - to change the credentials of an existent database
+ - to merge two different databases
+
+### Save 
+
+If your database is configured to save the file after each modification, the user action on the hardware key will be requested each time. This is normal, since a new challenge-response is then generated for each save.
+
+**If you don't like this behavior, you can deactivate the automatic database backup in the settings, but don't forget to save your file before closing the database, which we remind you, can be automatic.**
+
+### Merge
+
+When merging two database files, and both databases are locked by a physical key, the credentials of the database to be merged will first be requested, and then a save of the database will be performed (if the setting is enabled) which will request a second physical key action.
+
 ## Database unlocking video
 
 https://www.youtube.com/embed/ahHPOFDq_BU
