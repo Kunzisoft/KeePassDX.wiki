@@ -36,6 +36,8 @@ It is therefore recommended to use a file that contains unpredictable data.
 
 *Caution: A keyfile must not be modified because its hash would become different.*
 
+The key file behaves like a normal file and follows the same rules for reading ([by file provider](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync#file-manager-application)) as a database file for KeePassDX. So you can use any file manager you want. For example, to put your key file in a secure place, you can use [Anemo](https://f-droid.org/packages/exe.bbllw8.anemo/).
+
 ### Mistakes
 
 **A keyfile is not a database file! If you are trying to put your database file as a keyfile, your database will be unusable. 
