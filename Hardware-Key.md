@@ -8,7 +8,7 @@ A physical key provides a new means of unlocking that requires physical action b
 
 There are few types of hardware key protocols used to unlock local database files encrypted with KeePassDX: 
  - **hmac-secret FIDO2 extension** : Protocol defined by the [FIDO alliance](https://fidoalliance.org/) but not yet standardised for KeePass files. Implemented in almost all physical keys, including [SoloKeys](https://solokeys.com/) which are open source.
- - **HMAC-SHA1 challenge-response** : Protocol defined by [Yubico](https://www.yubico.com/), currently used in the implementation of [KeePassXC](https://keepassxc.org/) and the [KeeChallenge plugin](https://richardbenjaminrush.com/keechallenge/) for [KeePass 2](https://keepass.info/plugins.html#keechl). This is the recommended way if you have a [Yubikey](https://www.yubico.com/fr/works-with-yubikey/catalog/keepass/).
+ - **HMAC-SHA1 challenge-response** : Protocol defined by [Yubico](https://www.yubico.com/), currently used in the implementation of [KeePassXC](https://keepassxc.org/). This is the recommended way if you have a [Yubikey](https://www.yubico.com/fr/works-with-yubikey/catalog/keepass/).
  - **OATH HOTP standard** : Protocol defined in KeePass 2 [OtpKeyProv plugin](https://keepass.info/plugins.html#otpkeyprov). Uses a separate OTP key system that requires an external file that is updated each time the database is changed. Will not be implemented in KeePassDX as it is cumbersome to use.
 
 # SoloKey
@@ -23,6 +23,7 @@ Will theoretically be compatible with all physical keys but may require addition
 ## HMAC-SHA1 challenge-response
 
 The protocol provides an unlock key for the database when a response is provided by the hardware key after a challenge. Its ease of use makes it easy to unlock a database but also to create a backup with a recovery key or other hardware key.
+_Note : the [KeeChallenge plugin](https://richardbenjaminrush.com/keechallenge/) for [KeePass 2](https://keepass.info/plugins.html#keechl) uses  an extra file not compatible with the KeePassXC implementation (https://keepassxc.org/docs/#faq-yubikey-no-extra-file)_
 
 ### OTG
 
