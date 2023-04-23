@@ -127,8 +127,6 @@ To replace it, you can use the **Temporarily Advanced Unlocking** (with [_Tempor
 And if you are still not satisfied with this method and absolutely want to reproduce the _Quick Unlock_ behavior with KeePassDX, you can use an Android launcher that has the ability to authenticate an application with specific credentials and leaving your database open. 
 This will allow quick access to already decrypted database content with overlay authentication. (CAUTION: this method is not recommended for a long period of time and if you are not using your device in a secure environment).
 
-_Note: We are thinking about implementing a global lock function in the application (with the choice of the credential used), this will allow to send a signal to close the open bases like in the classic quick unlock with more flexibility._
-
 _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198](https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198)_
 
 # Errors
