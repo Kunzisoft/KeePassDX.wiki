@@ -99,7 +99,7 @@ There are various strategies which you could implement :
 * You can hide the applications name and icon or simply add a credential to prevent its access using a **custom android launcher**.
 
 ## Can I use a Yubikey to unlock my database?
-**Yes**, It is currently possible to unlock a database using your Yubikey but this feature is still in Beta, so you need to subscribe to the application's test program on the Play Store to benefit from this feature.
+**Yes**, It is currently possible to unlock a database using your Yubikey. This feature is supported starting from version `3.5.0`.
 
 ## Why do I have bugs in the beta version?
 KeePassDX allows its users to test new releases in advance on the Play Store beta channel. This beta channel is used to test new KeePassDX features that will be implemented later in production. It is not recommended to use your normal database on this channel. Even if the code is audited at each release, there may be unexpected bugs (and that's why this channel exists). All the feedbacks of bugs of this channel are obviously taken into account and corrected for a future release of the final version.
