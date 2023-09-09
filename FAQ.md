@@ -48,6 +48,9 @@ Hopefully you made a [backup](https://github.com/Kunzisoft/KeePassDX/wiki/Backup
 
 Make sure that you copy the file over secure means, like your own trusted USB disk or connecting the phone directly to the computer. Assess if the other phone or computer is a secure environment to open your password database on.
 
+## Why does my database open slower on my phone with KeePassDX than on my PC?
+Your phone may be much less powerful than your PC, so when you set a decryption time of one second on your PC, it may take much longer on your phone. The solution is to lower the unlock time by lowering the KDF in the database security settings.
+
 ## Can I use KeePassDX to share accounts?
 **Yes**, but it's important to note a few details to ensure security.
 
