@@ -93,6 +93,9 @@ Once the magikeyboard timeout has elapsed, the database will be locked, which ma
 
 _The same behavior can occur if you use clipboard notifications, have clipboard timeout enabled and copy your first item from the notification._
 
+## Why can't I press the buttons on the application, it's like it's frozen?
+KeePassDX is protected against [TapJacking](https://developer.android.com/topic/security/risks/tapjacking), so if an app covers KeePassDX but leaves transparency, you think you're pressing buttons when you're not. You need to deactivate the app causing the overlay in your device settings "Display over other apps".
+
 ## Why doesn't the Samsung DeX mode work immediately?
 The Android framework will not allow the `DexModeReceiver` broadcast receiver to run unless KeePassDX is successfully launched once outside of DeX mode. After that, it will work inside Samsung DeX without any problem. 
 
