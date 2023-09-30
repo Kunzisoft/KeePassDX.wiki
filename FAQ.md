@@ -43,6 +43,9 @@ Hopefully you made a [backup](https://github.com/Kunzisoft/KeePassDX/wiki/Backup
 ## Can I recover my passwords on another device if I lose my main device?
 **Yes**, but you **must save the .kdb or .kdbx file from your database to external storage first** (like a hard-drive or to a secure cloud). It is recommended to backup your data after each modification in case you lose your Android device. That way you can retrieve the data and import it into a new installation of KeePass DX on your new Android device.
 
+## The edit button is not present, why can't I edit an entry?
+You've probably opened your database in *read-only mode*. You can change the opening mode on the password selection page with the pencil icon. _It's also possible that your file manager provides a read-only file URI, in which case please refer to the documentation for the file manager you're using._
+
 ## Can I open KeePassDX database on another phone or on the computer?
 **Yes**, you will need to copy the password database file to another phone or to a computer, install a [KeePass compatible program](https://keepass.info/download.html) on your computer or new device and then you will be ready to open the database.
 
