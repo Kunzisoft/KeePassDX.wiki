@@ -40,6 +40,7 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 ## Entry selection from Magikeyboard
 
 1. In your form, change the default keyboard with MagiKeyboard
+  * By clicking on the keyboard button on the bottom right of your screen
   * By long-pressing the space bar (if your default keyboard permits it)
   * Or in another way: (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
 
@@ -92,7 +93,7 @@ With this method it is possible to automatically populate the keyboard when you 
 
 3. Open the page of the application or browser containing the form to be filled in.
 
-4. If your keyboard is the default one, change it to the Magikeyboard (with a long press on the space bar or another method depending on your keyboard).
+4. If your keyboard is the default one, change it to the Magikeyboard (with the keyboard button at bottom right off the screen, with a long press on the space bar or another method depending on your keyboard).
 
 5. Use the entry elements buttons to fill out the form
 
