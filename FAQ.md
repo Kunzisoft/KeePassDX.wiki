@@ -123,6 +123,9 @@ All versions currently have the same usage features.
  * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided by F-Droid, it is guaranteed to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository. It is possible to unlock the themes with a procedure.
  * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google.
 
+## Why two KeePassDX versions on IzzyDroid?
+IzzyDroid retrieves the _Free_ compiled version in addition to the _Libre_ version, which may be ahead of schedule. You can migrate data from one version to the other using the [backup procedure](https://github.com/Kunzisoft/KeePassDX/wiki/Backup).
+
 ## What is KeePassDX Pro / Contributor Pro?
 
 **KeePassDX Pro** is the unlocked version of KeePassDX with unlocking cosmetic content and non-standard protocol features, but more importantly, **it is available to assist development**.
