@@ -51,6 +51,9 @@ You've probably opened your database in *read-only mode*. You can change the ope
 
 Make sure that you copy the file over secure means, like your own trusted USB disk or connecting the phone directly to the computer. Assess if the other phone or computer is a secure environment to open your password database on.
 
+## What is the best possible security configuration for my database?
+It's always a question of balancing security and usability. We therefore recommend that you increase your encryption settings sparingly, so that you can open your database quickly, depending on your device. If you want the best security, put all the numbers to the maximum but you will not be able to open your database either because it will take way too long.
+
 ## Why does my database open slower on my phone with KeePassDX than on my PC?
 Your phone may be much less powerful than your PC, so when you set a decryption time of one second on your PC, it may take much longer on your phone. The solution is to lower the unlock time by lowering the KDF in the database security settings.
 
