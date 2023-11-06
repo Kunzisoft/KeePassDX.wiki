@@ -118,13 +118,15 @@ KeePassDX allows its users to test new releases in advance on the Play Store bet
 
 ## Why are updates not available at the same time on all stores?
  - the **Play Store** only needs an APK to be generated and manually signed to be added, it usually takes a few hours to be available because it is deployed with [Fastlane](http://fastlane.tools/). The management of the APK and its data by the Google servers is obscure.
- - On **F-Droid**, to ensure the code is libre, it checks the [sources of the Git repository](https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/com.kunzisoft.keepass.libre.yml) directly (by checking the presence of new tags). Then an APK is built that the server signs during the compilation of the code and dependencies. Updating the project takes 1-5 days for F-Droid to analyze all available repositories, build sources and deploy the generated APK. So F-Droid is slower for deployment, but is run by volunteers and guaranteed to be a clean APK. :)
+ - On **F-Droid**, to ensure the code is libre, it checks the [sources of the Git repository](https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/com.kunzisoft.keepass.libre.yml) directly (by checking the presence of new tags). Then an APK is built that the server signs during the compilation of the code and dependencies. Updating the project takes 1-5 days for F-Droid to analyze all available repositories, build sources and deploy the generated APK. So F-Droid is slower for deployment, but is run by volunteers and guaranteed to be a clean APK. :) _Unfortunately, since an [F-Droid update](https://github.com/Kunzisoft/KeePassDX/issues/1644), the repos cannot be automatically built and causes a version delay. It is recommended to use [Obtainium](https://github.com/ImranR98/Obtainium) if you want the latest Libre version from Github._
 
 ## Why a Libre and Free version?
 All versions currently have the same usage features.
 
- * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided by F-Droid, it is guaranteed to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository. It is possible to unlock the themes with a procedure.
  * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google.
+ * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository by F-Droid. It is possible to unlock the themes with a procedure.
+
+In both cases, this versions are available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
 
 ## Why two KeePassDX versions on IzzyDroid?
 IzzyDroid retrieves the _Free_ compiled version in addition to the _Libre_ version, which may be ahead of schedule. You can migrate data from one version to the other using the [backup procedure](https://github.com/Kunzisoft/KeePassDX/wiki/Backup).
