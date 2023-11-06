@@ -97,7 +97,7 @@ https://developer.android.com/reference/android/view/View#security
 If `Settings → Form filling → Magikeyboard settings → Entry selection` and `Settings → Form filling → Magikeyboard settings → Timeout` are both enabled, the opening an entry will load it into magikeyboard and begin the magikeyboard timeout for clearing the entry.
 Once the magikeyboard timeout has elapsed, the database will be locked, which may happen sooner than the main app timeout set in `Settings -> App settings -> Timeout`.
 
-_The same behavior can occur if you use clipboard notifications, have clipboard timeout enabled and copy your first item from the notification._
+The same behavior can occur if you use clipboard notifications, have clipboard timeout enabled and copy your first item from the notification. You can disable this timeout in `Settings → Form filling → Clipboard timeout`.
 
 ## Why can't I press the buttons on KeePassDX, it's like it's frozen?
 KeePassDX is protected against [TapJacking](https://developer.android.com/topic/security/risks/tapjacking), so if an app covers KeePassDX but leaves transparency, you think you're pressing buttons when you're not. You need to deactivate the app causing the overlay in your device settings "Display over other apps".
