@@ -50,21 +50,21 @@ KeePassDX communicates with a separate file manager, or cloud clients that can b
 
 Unfortunately, several file managers offer links with a limited duration or with break conditions. In this case, the URI link can be broken , the URI delivered by the third app that accesses the file does not provide a stream anymore or changes the metadata of this URI, and KeePassDX shows the error `Access to the file revoked by the file manager` or `Could not find file. Try reopening it from you file browser`. You must therefore reselect the database file from it's location in your file manager app. (KeePassDX cannot change this internally, You can ask the developers of your file manager app to modify this behavior.)
 
-Note: on certain devices, [automatic shortcuts](https://github.com/Kunzisoft/KeePassDX/issues/1591#issuecomment-1794292857) with the application icon but with the path of an inaccessible file as parameter cause this problem. You should launch the application from its original launcher or from its location and not from a device shortcut. If you want to make a shortcut to open a database more easily, simply click on the star in the list of files but open the application from its default launcher.
-
 _For a better understanding : it is like if an URL internet address changed (because the server changed its configuration [here the file manager]), you may have a bookmark on your browser [here the history link in KeePassDX], if the address pointed to is no longer the same, the content is simply not accessible anymore._
 
 ### Solution and workaround
 
-Moving the database .kdbx file to a new location would cause a revocation, simply reselect the file from its new location.
+* Moving the database .kdbx file to a new location would cause a revocation, simply reselect the file from its new location.
 
-If the link is broken for another reason, re-open the file manager first, then select the .kdbx file from it. 
+* If the link is broken for another reason, re-open the file manager first, then select the .kdbx file from it. 
 KeePassDX will then launch automatically with the right configuration if the URI provided is the same.
 If the URI is not the same, the biometric recognition will have to be reconfigured, as it is linked to only one URI.
 
-You can display the list of broken links by deactivating the setting : `Settings -> App settings -> Hide broken database links`
+* You can display the list of broken links by deactivating the setting : `Settings -> App settings -> Hide broken database links`
 
-It is also possible that the file manager used does not have permanent access rights to the file. Try giving all files permission to the application called "external storage" with package name _com.android.externalstorage_. To do this :
+* Note: on certain devices, [automatic shortcuts](https://github.com/Kunzisoft/KeePassDX/issues/1591#issuecomment-1794292857) with the application icon but with the path of an inaccessible file as parameter cause this problem. You should launch the application from its original launcher or from its location and not from a device shortcut. If you want to make a shortcut to open a database more easily, simply click on the star in the list of files but open the application from its default launcher.
+
+* It is also possible that the file manager used does not have permanent access rights to the file. Try giving all files permission to the application called "external storage" with package name _com.android.externalstorage_. To do this :
 
     * Open the settings
     * Scroll down and press the "Apps" button
