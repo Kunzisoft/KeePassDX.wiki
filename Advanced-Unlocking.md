@@ -86,7 +86,7 @@ _Biometric :_
 
 [[images/biometric/type_password.jpg]]
 
-5. Open the device unlock prompt by clicking the device unlock button in the bottom left corner.
+5. Open the device unlock prompt by clicking the **device unlock link** button in the bottom left corner.
 
 [[images/biometric/save_recognition.jpg]]
 
