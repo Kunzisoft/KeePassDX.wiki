@@ -130,7 +130,7 @@ This will allow quick access to already decrypted database content with overlay 
 _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198](https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198)_
 
 # Errors
-If the errror `User changed or deleted their auth credentials` is displayed, try to delete keys in `Settings → Device unlocking → Delete encryption keys`.
+If the errror `User changed or deleted their auth credentials` or `Invalid key blob (internal Keystore code -33)` is displayed, try to delete keys in `Settings → Device unlocking → Delete encryption keys`.
 
 If a keystore error is displayed or an error indicates `Key user not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
 The problem can happen if:
