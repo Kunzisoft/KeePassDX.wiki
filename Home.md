@@ -8,7 +8,7 @@ The app is constantly changing, feel free to adapt and update the help procedure
  * [FAQ](https://github.com/Kunzisoft/KeePassDX/wiki/FAQ)
  * Unlocking
    * [Credentials](https://github.com/Kunzisoft/KeePassDX/wiki/Credentials)
-   * [Advanced unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking)
+   * [Device unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Device-Unlocking)
    * [Hardware Key](https://github.com/Kunzisoft/KeePassDX/wiki/Hardware-Key)
  * [Import / Export](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export)
  * [Backup](https://github.com/Kunzisoft/KeePassDX/wiki/Backup)
