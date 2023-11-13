@@ -6,7 +6,10 @@ The app is constantly changing, feel free to adapt and update the help procedure
 
 ## Glossary
  * [FAQ](https://github.com/Kunzisoft/KeePassDX/wiki/FAQ)
- * [Credentials](https://github.com/Kunzisoft/KeePassDX/wiki/Credentials)
+ * Unlocking
+   * [Credentials](https://github.com/Kunzisoft/KeePassDX/wiki/Credentials)
+   * [Advanced unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking)
+   * [Hardware Key](https://github.com/Kunzisoft/KeePassDX/wiki/Hardware-Key)
  * [Import / Export](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export)
  * [Backup](https://github.com/Kunzisoft/KeePassDX/wiki/Backup)
  * [File Manager / Sync](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync)
@@ -16,6 +19,4 @@ The app is constantly changing, feel free to adapt and update the help procedure
    * [AutoFill](https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill)
  * [Attachments](https://github.com/Kunzisoft/KeePassDX/wiki/Attachments)
  * [Templates](https://github.com/Kunzisoft/KeePassDX/wiki/Templates)
- * [Hardware Key](https://github.com/Kunzisoft/KeePassDX/wiki/Hardware-Key)
- * [Advanced unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking)
  * [One-time password (OTP)](https://github.com/Kunzisoft/KeePassDX/wiki/OTP)
