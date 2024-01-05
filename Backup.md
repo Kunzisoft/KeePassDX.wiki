@@ -11,7 +11,7 @@ Others backups can contain sensitive data, so it is important to know which elem
 
 ## Manual backup
 
-You can perform a manual bakcup of the application properties using the property import/export system ([Import/Export app properties](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties)).
+You can perform a manual backup of the application properties using the property import/export system ([Import/Export app properties](https://github.com/Kunzisoft/KeePassDX/wiki/Import-and-Export#app-properties)).
 
 ## Google Backup
 
