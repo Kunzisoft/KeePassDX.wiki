@@ -152,4 +152,4 @@ _The Steam TOTP algorithm is not a standardized protocol and is therefore not a 
 The procedure to unlock these themes in KeePass Libre is sent by e-mail manually so feel free to ask at [contact@kunzisoft.com](mailto:contact@kunzisoft.com) if you have made a contribution.
 
 ## Can I suggest features and report bugs for the app?
-**Yes**, do so on GitHub: [https://github.com/Kunzisoft/KeePassDX/issues](https://github.com/Kunzisoft/KeePassDX/issues)
+**Yes**, do so on GitHub: [https://github.com/Kunzisoft/KeePassDX/issues](https://github.com/Kunzisoft/KeePassDX/issues). You can take screenshots or videos by activating the screenshot mode in `Settings -> App Settings -> Screenshot mode`
