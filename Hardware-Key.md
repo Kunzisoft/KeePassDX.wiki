@@ -39,6 +39,7 @@ The [NFC](https://en.wikipedia.org/wiki/Near-field_communication) connection has
 
 The configuration of the Hardware key's challenge-response with KeePassDX is done with the same protocol and in the same way as the KeePassXC one. A .kdbx file configured from KeePassXC will be able to open naturally with KeePassDX.
 
+https://www.youtube.com/watch?v=r6Qe9Z-kOH0
 https://notamax.be/yubikey-et-keepassxc/
 
 More info : https://docs.yubico.com/yesdk/users-manual/application-otp/challenge-response.html
