@@ -65,7 +65,7 @@ _Note that a bookmarked database with a star will be automatically proposed to y
 
 * If you have configured one entry with a compatible URL or package name linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.
 * If no entry matches this information, an entry selection will be requested.
-* If there are multiple entries that match, an entry selection will be requested after a search to filter the results._
+* If there are multiple entries that match, an entry selection will be requested after a search to filter the results.
  
 [[images/magikeyboard/entry_selection.jpg]]
 
