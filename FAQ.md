@@ -128,8 +128,8 @@ All versions currently have the same usage features.
 
 In both cases, this versions are available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
 
-## Why two KeePassDX versions on IzzyDroid?
-IzzyDroid retrieves the _Free_ compiled version in addition to the _Libre_ version, which may be ahead of schedule. You can migrate data from one version to the other using the [backup procedure](https://github.com/Kunzisoft/KeePassDX/wiki/Backup).
+## Why two KeePassDX versions on IzzyOnDroid?
+IzzyOnDroid retrieves the _Free_ compiled version in addition to the _Libre_ version, which may be ahead of schedule. You can migrate data from one version to the other using the [backup procedure](https://github.com/Kunzisoft/KeePassDX/wiki/Backup).
 
 ## What is KeePassDX Pro / Contributor Pro?
 
