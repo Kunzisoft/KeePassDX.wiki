@@ -10,7 +10,7 @@ This automatic fill mode does not depend on the auto-fill services of the device
 
 [[images/magikeyboard/keyboard_activation.jpg]]
 
-_Check that the setting `Settings → Form filling → Magikeyboard settings → Select shared info` is enabled in version 3.4.2 and bellow, otherwise the information will be searched but not returned to the Magikeyboard. This parameter has been removed as of version 3.4.3._
+_Check that the setting `Settings → Form filling → Magikeyboard settings → Select shared info` is enabled in version 3.4.2 and below, otherwise the information will be searched but not returned to the Magikeyboard. This parameter has been removed as of version 3.4.3._
 
 _**Database learning** : If the `Settings → Form filling → Magikeyboard settings → Save search info` option is enabled, the app will try to save the information in the entry selected so that the next search will propose this entry._
 
