@@ -65,6 +65,8 @@ As a reference see [OWASP's general recommendations](https://cheatsheetseries.ow
  - Vibrate : Allows vibration at events, rarely used
  - Dynamic receiver not exported : Manages internal events by broadcasts
 
+For more info see [Android App Permissions](https://android.izzysoft.de/applists/perms) list by IzzyOnDroid.
+
 ## Why does my database open slower on my phone with KeePassDX than on my PC?
 Your phone may be much less powerful than your PC, so when you set a decryption time of one second on your PC, it may take much longer on your phone. The solution is to lower the unlock time by lowering the KDF in the database security settings.
 
