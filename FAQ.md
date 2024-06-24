@@ -55,6 +55,16 @@ Make sure that you copy the file over secure means, like your own trusted USB di
 It's always a question of balancing security and usability. We therefore recommend that you increase your encryption settings sparingly, so that you can open your database quickly, depending on your device. If you want the best security, put all the numbers to the maximum but you will not be able to open your database either because it will take way too long.
 As a reference see [OWASP's general recommendations](https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html#argon2id).
 
+## What are the permissions used in KeePassDX?
+ - Foreground service : Processes database actions in device RAM, displays notifications
+ - Post notifications : Displays notifications
+ - Query all packages : Used to open apps directly from the *AndroidApp* field
+ - Schedule exact alarm : Manages timers for database closing
+ - Use biometric : Enables biometric/fingerprint recognition
+ - Use fingerprint : Enables fingerprint recognition for old devices
+ - Vibrate : Allows vibration at events, rarely used
+ - Dynamic receiver not exported : Manages internal events by broadcasts
+
 ## Why does my database open slower on my phone with KeePassDX than on my PC?
 Your phone may be much less powerful than your PC, so when you set a decryption time of one second on your PC, it may take much longer on your phone. The solution is to lower the unlock time by lowering the KDF in the database security settings.
 
