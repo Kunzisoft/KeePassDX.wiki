@@ -18,10 +18,10 @@ KeePassDX was created to meet the security and usability needs of having a KeePa
 ## Can I open my database without my master key (master password and/or keyfile)?
 **No, you can not open a database file without the master password (and/or) the associated keyfile.**
 
-Be sure to remember your master password and save the keyfile in a safe place. To prevent this from happening, you could use some of the methods for remembering passphrases described in the [Create and maintain secure passwords guide (securityinabox.org)](https://securityinabox.org/en/passwords/passwords-and-2fa/).
+Be sure to remember your master password and save the keyfile in a safe place. To prevent this from happening, you could use some of the methods for remembering passphrases with mnemotechnical means.
 
 ## Can I open my database easily other than with a password?
-**Yes**, there is an alternative [fingerprint/device credential opening option](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking) for Android devices that support this feature, so no one can access the app without scanning your fingerprint or enter your master key.
+**Yes**, there is an alternative [fingerprint/device credential opening option](https://github.com/Kunzisoft/KeePassDX/wiki/Device-Unlocking) for Android devices that support this feature, so no one can access the app without scanning your fingerprint or enter your master key.
 
 **You must always know your master password, the advanced unlocking is only a faster unlocking tool.**
 
