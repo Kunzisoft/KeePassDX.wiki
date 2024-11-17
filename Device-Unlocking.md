@@ -113,6 +113,8 @@ _Note: A notification will appear indicating the time remaining before the memor
 
 It is possible to delete the encrypted unlocking content of a database with the "_Delete device unlock key_" menu ("crossed out key" icon).
 
+_Warning : From version 4.1.0 onwards, the temp advanced unlocking timer is reset each time the database is opened._
+
 # Why not _Quick Unlock_?
 
 Unlike _Device Unlocking_ which can only be used if the database is closed and encrypted, the _Quick Unlock_ feature of other KeePass applications and plugins leaves the database decrypted in RAM and reduces access to it by offering authentication with part of the master password.
