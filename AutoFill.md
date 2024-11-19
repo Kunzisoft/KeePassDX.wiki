@@ -158,6 +158,7 @@ Here is a non-exhaustive table of the compatibility of browsers with autofill:
 | **DuckDuckGo** | 5.68.0 | F-Droid | Native | -
 | **Fennec** | 82.1.1 | F-Droid | Native | -
 | **Chrome** | 83.0.4103.106 | Play Store | Compatibility | Native autofill has been removed from Chrome at the expense of the Google auth connection since version 78.0.3904.96 (https://github.com/Kunzisoft/KeePassDX/issues/551#issuecomment-627224788). May not work all the time in compatibility mode
+| **Chrome** | from 131 | Play Store | Native | Native autofill has been readded to Chrome https://android-developers.googleblog.com/2024/10/chrome-3p-autofill-services.html?m=1
 | **Chrome beta** | 86.0.4240.68 | Play Store | Compatibility | -
 | **Edge** | 45.09.2.5079 | Play Store | Compatibility | -
 | **Chromium** | 86.0.4240.68 | - | No | Upstream bug for Chromium is https://bugs.chromium.org/p/chromium/issues/detail?id=1015381
