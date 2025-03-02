@@ -61,6 +61,19 @@ This method is very complicated but works only with a phone with F-Droid tools. 
 
 _(Thanks to [erwincatt](https://github.com/Kunzisoft/KeePassDX/issues/505#issuecomment-607368072))_
 
+### self hosted keeweb offline locally on device
+
+```
+git clone --depth=1 --branch gh-pages https://github.com/keeweb/keeweb.git
+cd keeweb
+python3 -m http.server 8080
+```
+
+Then visit localhost:8080 on your browser
+
+ps:requires git and python installed on termux
+
+
 ## Database Export
 
 The export must also be done with an external tool, [KeePass2](https://keepass.info/help/base/importexport.html), [KeePassXC](https://keepassxc.org/docs/KeePassXC_UserGuide.html#_exporting_databases) and [KeeWeb](https://app.keeweb.info/) all offer to convert your .KDBX file into a flat file.
