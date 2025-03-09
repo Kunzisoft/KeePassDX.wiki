@@ -39,10 +39,10 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 
 ## Entry selection from Magikeyboard
 
-1. In your form, change the default keyboard with MagiKeyboard
-  * By clicking on the keyboard button on the bottom right of your screen
-  * By long-pressing the space bar (if your default keyboard permits it)
-  * Or in another way: (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
+1. In your form, change the default keyboard to MagiKeyboard via
+  * clicking on the keyboard button on the bottom right of your screen; or
+  * long-pressing the space bar (if your default keyboard permits it); or
+  * in another way: (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
 
 [[images/magikeyboard/keyboard_selection.jpg]]
 
