@@ -57,6 +57,8 @@ As a reference see [OWASP's general recommendations](https://cheatsheetseries.ow
 
 ## What are the permissions used in KeePassDX?
  - Foreground service : Processes database actions in device RAM, displays notifications
+   * dataSync : To manage the database save and synchronization service
+   * specialUse : To manage the Magikeyboard, clipboard and Advanced unlock
  - Post notifications : Displays notifications
  - Query all packages : Used to open apps directly from the *AndroidApp* field
  - Schedule exact alarm : Manages timers for database closing
