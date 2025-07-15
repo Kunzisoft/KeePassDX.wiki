@@ -102,20 +102,20 @@ Installing ADB on your computer is relatively straightforward, but the exact ste
 
 The easiest way is to download the standalone platform-tools package.
 
-  * Go to the official Android Developers website: [https://developer.android.com/tools/releases/platform-tools](https://developer.android.com/tools/releases/platform-tools) and **download the "SDK Platform-Tools for Windows" ZIP file**.
+  1. Go to the official Android Developers website: [https://developer.android.com/tools/releases/platform-tools](https://developer.android.com/tools/releases/platform-tools) and **download the "SDK Platform-Tools for Windows" ZIP file**.
 
-  * Create a new folder in a convenient location (e.g., `C:\platform-tools` or `C:\Users\YourUser\platform-tools`) and extract the contents of the downloaded ZIP file into this new folder. You should see `adb.exe`, `fastboot.exe`, and other files inside.
+  2. Create a new folder in a convenient location (e.g., `C:\platform-tools` or `C:\Users\YourUser\platform-tools`) and extract the contents of the downloaded ZIP file into this new folder. You should see `adb.exe`, `fastboot.exe`, and other files inside.
 
-  * Navigate to the `platform-tools` folder you just created using File Explorer. In the address bar of File Explorer, type `cmd` and press Enter. This will open a Command Prompt window directly in that folder. Alternatively, you can type `powershell` and press Enter to open PowerShell.
+  3. Navigate to the `platform-tools` folder you just created using File Explorer. In the address bar of File Explorer, type `cmd` and press Enter. This will open a Command Prompt window directly in that folder. Alternatively, you can type `powershell` and press Enter to open PowerShell.
 
-  * Connect your Android device to your computer via USB. In the Command Prompt/PowerShell window, type:
+  4. Connect your Android device to your computer via USB. In the Command Prompt/PowerShell window, type:
 ```bash
 adb devices
 ```
-  * On your phone, you might see a pop-up asking to "Allow USB debugging." Tap "Always allow from this computer" and then "OK."
-  * Run `adb devices` again. You should now see your device listed with a serial number. If it says "unauthorized," ensure you've allowed USB debugging on your device.
+  5. On your phone, you might see a pop-up asking to "Allow USB debugging." Tap "Always allow from this computer" and then "OK."
+  6. Run `adb devices` again. You should now see your device listed with a serial number. If it says "unauthorized," ensure you've allowed USB debugging on your device.
 
-  * **Optional: Add ADB to your System PATH (for advanced users):**
+  7. **Optional: Add ADB to your System PATH (for advanced users):**
     This allows you to run `adb` commands from any directory in Command Prompt/PowerShell, not just from within the `platform-tools` folder.
 
       * Search for "Environment Variables" in Windows Search and select "Edit the system environment variables."
@@ -129,17 +129,19 @@ adb devices
 
 Homebrew is a popular package manager for macOS that makes installing command-line tools very easy.
 
- * Open Terminal (Applications \> Utilities \> Terminal) and paste the following command, then press Enter:
+ 1. Open Terminal (Applications \> Utilities \> Terminal) and paste the following command, then press Enter:
 ```bash
 /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
 ```
 _and follow the on-screen instructions._
- * Once Homebrew is installed, in Terminal, type:
+
+ 2. Once Homebrew is installed, in Terminal, type:
         ```bash
         brew install --cask android-platform-tools
         ```
 _and follow the on-screen instructions._
- * Connect your Android device to your computer via USB and type in terminal :
+
+ 3. Connect your Android device to your computer via USB and type in terminal :
 ```bash
 adb devices
 ```
@@ -150,8 +152,8 @@ adb devices
 
 Most Linux distributions include ADB/Fastboot in their official repositories, making installation very simple.
 
+ 1. Open Terminal and type:
   #### Debian/Ubuntu-based distributions
-
 ```bash
 sudo apt update
 sudo apt install android-sdk-platform-tools-core
@@ -165,17 +167,16 @@ sudo dnf install android-tools
 ```
 
   #### Arch Linux (and derivatives like Manjaro)
-
 ```bash
 sudo pacman -S android-tools
 ```
 
- * Connect your Android device to your computer via USB and type in terminal:
+ 2. Connect your Android device to your computer via USB and type in terminal:
 ```bash
 adb devices
 ```
- * On your phone, allow USB debugging when prompted.
- * Run `adb devices` again. Your device should appear.
+ 3. On your phone, allow USB debugging when prompted.
+ 4. Run `adb devices` again. Your device should appear.
 
 ### Troubleshooting
 
