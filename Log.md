@@ -153,8 +153,8 @@ _and follow the on-screen instructions._
 ```bash
 adb devices
 ```
- * On your phone, allow USB debugging when prompted.
- * Run `adb devices` again. Your device should appear.
+ 4. On your phone, allow USB debugging when prompted.
+ 5. Run `adb devices` again. Your device should appear.
 
 ### Linux
 
