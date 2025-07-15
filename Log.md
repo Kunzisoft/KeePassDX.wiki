@@ -11,13 +11,13 @@ To understand a behavior, reproduce it and see which piece of code isn't working
 
 This guide will walk you through **setting up your environment** and using ADB's logcat command **to filter and capture logs** specifically from KeePassDX.
 
-_Please note that the procedure below is for non-rooted phones. For a rooted phone, just use a simple method such as [logging applications](#Log_applications). Logging applications can also provide a filter interface so you don't have to write commands from the PC, but still require ADB if the device is unrooted._
+_Please note that the procedure below is for non-rooted phones. For a rooted phone, just use a simple method such as [logging applications](#log-applications). Logging applications can also provide a filter interface so you don't have to write commands from the PC, but still require ADB if the device is unrooted._
 
 _KeePassDX can also be debugged directly from your local [Android Studio IDE](https://developer.android.com/studio). However, this requires knowledge of Android development and the correct version of Android Studio._
 
 ## Requirements
 
-If you haven't already, **install ADB on your computer**. You can follow the [instructions provided below](#ADB) or find detailed guides for your operating system (Windows, macOS, Linux) on the [Android Developer website](https://developer.android.com/tools/adb). Verify ADB installation by opening your computer's command line/terminal and type `adb devices`. If ADB is installed correctly, you should see output indicating no devices or a list of connected devices.
+If you haven't already, **install ADB on your computer**. You can follow the [instructions provided below](#adb) or find detailed guides for your operating system (Windows, macOS, Linux) on the [Android Developer website](https://developer.android.com/tools/adb). Verify ADB installation by opening your computer's command line/terminal and type `adb devices`. If ADB is installed correctly, you should see output indicating no devices or a list of connected devices.
 
 ### Android Phone Setup:
 
