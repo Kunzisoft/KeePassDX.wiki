@@ -1,1 +1,0 @@
-## Entry selection from Magikeyboard
