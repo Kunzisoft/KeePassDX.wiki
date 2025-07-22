@@ -101,6 +101,9 @@ If the selected file manager breaks the link, it is necessary to re-open the fil
 ## Does this app display attachments?
 **Yes**, you can upload and download your attached files, there is even an internal image file viewer. But your attached files should not be very large. For large files, use alternative open source data encryption solutions (virtual encrypted disks). 
 
+## What is my database version?
+KeePassDX can handle KeePass database versions 1 to 4 with .kdb and .kdbx extension. Depending on the data it contains, the version of your database is automatically changed to make it compatible with as many KeePass applications as possible. To find out your version, **open your database and click the burger button**; you should see the version at the very top, for example "v2 - KDBX4.0".
+
 ## Why is the database file smaller after a save?
 The code for the database is constantly optimized (by ordering the nodes, managing the compression, and using the adapted version of the base). The filesize will be smaller, but all data will be present.
 
