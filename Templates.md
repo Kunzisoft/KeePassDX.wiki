@@ -11,6 +11,8 @@ The activation of templates is very simple, just open your database and activate
 If you did not have any template group present in the root of your database, a new group containing default templates will be created.
 If you had a template group at the root, it will be reused for template generation.
 
+_**Warning: Since version 4.1.0, the templates folder is hidden by default, if you want to enable it, change the toggle in `Settings -> Appearance -> Hide templates`.**_
+
 The setting `Setting -> Database settings -> Template group` allows you to select the group that contains the templates, you can switch with the one you want whenever you want.
 
 # Usage
