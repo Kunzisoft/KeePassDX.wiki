@@ -3,11 +3,18 @@
 KeePassDX is **open source**, and even though it undergoes extensive testing, **bugs and errors** can still occur.
 As each environment is different, with devices that have different overlays and databases, the **help of the community is crucial** to eradicating these bugs.
 
-To understand a behavior, reproduce it and see which piece of code isn't working properly, it's necessary to analyze logs that trace the application's behavior. These logs allows us to contextualize errors and identify them so we can **analyze and resolve them more quickly when you open an issue**.
+To understand a behavior, reproduce it and see which piece of code isn't working properly, it's necessary to visually associate the issue with screenshots and analyze logs that trace the application's behavior. These logs allows us to contextualize errors and identify them so we can **analyze and resolve them more quickly when you open an issue**.
 
 **No sensitive data is included in the logs**, only metadata.
 
-# How to extract Logs
+# How to take a screenshot or a video?
+
+Creating a screenshot or video of your issue will make it much easier to debug the problem you're facing. To take a screenshot, simply enable screenshot mode in `Settings - App settings - Screenshot mode.`
+Then take a screenshot, usually using the _power_ and _volume down_ buttons. A video can be taken from the system menu; refer to your system manual for more details.
+
+_**Warning: This mode should only be used temporarily on non-sensitive data, as it also allows other, not always friendly, external applications to take screenshots.**_
+
+# How to extract Logs?
 
 This guide will walk you through **setting up your environment** and using ADB's logcat command **to filter and capture logs** specifically from KeePassDX.
 
