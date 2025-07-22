@@ -92,3 +92,5 @@ To export the properties to a configuration file, just click on `Settings -> App
 ## Properties Import
 
 To import the properties from a configuration file, just click on `Settings -> App Settings -> Import app properties` and select the `.properties` file to import.
+
+_**Caution:** After reimporting the properties, you must reselect the autofill service in the system by repeating the [wiki procedure](). You will need to restart your browser and KeePassDX._
