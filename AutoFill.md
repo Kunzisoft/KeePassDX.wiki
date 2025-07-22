@@ -4,13 +4,17 @@ The Autofill service is managed by the system and has limitations. KeePassDX onl
 
 # Set-up
 
-You must select **KeePassDX form autofilling** in the *Autofill service* menu on your device.
+1. Activate KeePassDX Autofill:
+ * Click on `Settings → Form filling → Set default autofill service`
 
-1. A dialog box may ask you if you are sure to trust the app:
+2. Select **KeePassDX form autofilling** in the *Autofill service* menu on your device.
+_Once selected, the `Set default autofill service` toggle is now on, it switches back to off if another Credential provider / Autofill service in the system is selected._
+
+3. A dialog box may ask you if you are sure to trust the app:
 
 **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
-2. Activate special OS settings:
+4. Activate special OS settings:
 
 Activating settings in your system may be necessary to use Autofill, otherwise you will not be able to open the app from the key button.
 
