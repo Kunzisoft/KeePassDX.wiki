@@ -141,7 +141,7 @@ KeePassDX allows its users to test new releases in advance on the Play Store bet
 ## Why a Libre and Free version?
 All versions currently have the same usage features.
 
- * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google.
+ * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google. This build contains small additions of elements that are not open source or related to the open source philosophy but which facilitate the integration of few services (OTP Steam, list of privileged Web Apps for Passkeys).
  * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository by F-Droid. It is possible to unlock the themes with a procedure.
 
 In both cases, this versions are available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
