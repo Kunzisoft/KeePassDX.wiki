@@ -14,9 +14,10 @@ The app is constantly changing, feel free to adapt and update the help procedure
  * [Backup](https://github.com/Kunzisoft/KeePassDX/wiki/Backup)
  * [File Manager / Sync](https://github.com/Kunzisoft/KeePassDX/wiki/File-Manager-and-Sync)
  * Form filling
-   * [Clipboard](https://github.com/Kunzisoft/KeePassDX/wiki/Clipboard)
+   * [Passkeys](https://github.com/Kunzisoft/KeePassDX/wiki/Passkeys)
    * [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard)
    * [AutoFill](https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill)
+   * [Clipboard](https://github.com/Kunzisoft/KeePassDX/wiki/Clipboard)
  * [Attachments](https://github.com/Kunzisoft/KeePassDX/wiki/Attachments)
  * [Templates](https://github.com/Kunzisoft/KeePassDX/wiki/Templates)
  * [One-time password (OTP)](https://github.com/Kunzisoft/KeePassDX/wiki/OTP)
