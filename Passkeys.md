@@ -59,6 +59,8 @@ Of course, the service you want to connect to must offer Passkey creation and us
 # Errors
 
 * `Origin is not being returned as the calling app did notmatch the privileged allowlist` indicates that you are attempting to use an unrecognized browser in privileged applications. Therefore, it cannot provide a correct web origin.
+
 _This can happen if, for example, you try to use the Chrome browser, which is not open source, with KeePassDX Libre._
 If you trust the browser application to delegate Passkeys authentication tasks, then you can add it as a privileged custom application in `Setting → Form filling → Passkeys settings → Privileged apps`.
+
 * `Out of time` simply indicates that the time for creating or using the Passkey has expired. You must therefore repeat the procedure by closing and reopening the dialog box.
