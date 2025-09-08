@@ -11,7 +11,7 @@ This authentication method should be preferred against password filling because 
 
 # Set-up
 
-**_The feature that manages passkeys is only available on Android version 14 (API 34) and above, so make sure you have a device with a compatible ROM._**
+**_The service that manages passkeys is only available on Android version 14 (API 34) and above, so make sure you have a device with a compatible ROM._**
 
 1. Activate KeePassDX Credential Provider / Autofill:
 * Click on `Settings → Form filling → Credential provider service`
