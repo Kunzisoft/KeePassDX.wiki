@@ -1,4 +1,4 @@
-# [text](url)**Autofill service can fill out the views in other apps** with credentials provided by KeePassDX.
+# **Autofill service can fill out the views in other apps** with credentials provided by KeePassDX.
 
 The Autofill service is managed by the system and has limitations. KeePassDX only sends visuals and content that will be displayed and filled by this Android service (as a popup or in the keyboard if it is compatible).
 
@@ -14,7 +14,12 @@ _Once selected, the `Set default autofill service` or `Credential provider servi
 
 **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
-4. Activate special OS settings:
+4. Activate Browser Autofill:
+
+For Chrome and its derivatives: 
+ * `Chrome → Settings → Autofill services → Autofill using another service`
+
+5. Activate special OS settings:
 
 Activating settings in your system may be necessary to use Autofill, otherwise you will not be able to open the app from the key button.
 
