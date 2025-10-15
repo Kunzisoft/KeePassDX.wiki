@@ -24,6 +24,8 @@ _Once selected, the `Credential provider service` toggle is now on, it switches 
 
 **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
+**Note: If no passkey window appears, check that your web browser is compatible and up to date. Otherwise, try restarting the Credential Provider Service by disabling and re-enabling the toggle.**
+
 ## Create a Passkey entry
 
 KeePassDX makes it easy to create Passkey credentials by saving them in an entry in your database.
