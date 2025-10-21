@@ -64,7 +64,7 @@ _Local use is the easiest way and allows you to retrieve Passkeys from the servi
   * If **there is only one passkey entry in your database**, the authentication is made automatically
   * If **there are multiple passkeys entries in your database**, simply select the one you want to use manually.
 
-### Remote Use
+### Cross Device Authentication
 
 _You can also use your Passkeys from your phone to log in to a service from another device by bluetooth without going through the internet. This is very convenient for easily connecting to a web service on a PC, for example._
 
