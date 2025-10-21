@@ -60,7 +60,7 @@ Of course, the service you want to connect to must offer Passkey creation and us
   * If **there is only one passkey entry in your database**, the authentication is made automatically
   * If **there are multiple passkeys entries in your database**, simply select the one you want to use manually.
 
-# Errors
+# Possible Errors
 
 * `Origin is not being returned as the calling app did notmatch the privileged allowlist` indicates that you are attempting to use an unrecognized browser in privileged applications. Therefore, it cannot provide a correct web origin.
 
@@ -68,3 +68,8 @@ _This can happen if, for example, you try to use the Chrome browser, which is no
 If you trust the browser application to delegate Passkeys authentication tasks, then you can add it as a privileged custom application in `Setting → Form filling → Passkeys settings → Privileged apps`.
 
 * `Out of time` simply indicates that the time for creating or using the Passkey has expired. You must therefore repeat the procedure by closing and reopening the dialog box.
+
+* A dialog box displaying the message `Signature missing` appears if the calling app is not recognized. This dialog box shows the package name and signature of the application attempting to use the key, this usually happens if a key has been registered in another program.
+In order to meet minimum security requirements, KeePassDX verifies that a passkey is being requested for use by a recognized application. 
+If it is a web browser that has not yet been used for this purpose, cancel the operation and manually select the browser you trust in “Settings - Form filling - Passkeys settings - Privileged apps.”
+If the package name and signature match an application that you want to trust to access the passkey, simply press OK. The app signature will be added to the Passkey entry _(if the database is open for writing)_ and the passkey will be issued.
