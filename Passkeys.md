@@ -45,6 +45,10 @@ Of course, the service you want to connect to must offer Passkey creation and us
 
 ## Use a Passkey entry
 
+### Local use
+
+_Local use is the easiest way and allows you to retrieve Passkeys from the service on the device where KeePassDX is installed._
+
 1. Click the Passkey login button for your service.
 
   * If your **database is already open and there is only one passkey entry** for this service, then the connection is established without any further action.
@@ -59,6 +63,31 @@ Of course, the service you want to connect to must offer Passkey creation and us
 
   * If **there is only one passkey entry in your database**, the authentication is made automatically
   * If **there are multiple passkeys entries in your database**, simply select the one you want to use manually.
+
+### Remote Use
+
+_You can also use your Passkeys from your phone to log in to a service from another device by bluetooth without going through the internet. This is very convenient for easily connecting to a web service on a PC, for example._
+
+_**Please note: There are still limitations to this method, which depends on the Credential Provider API of your phone and the remote device. If the two are not compatible, the procedure will fail. Refer to the documentation for your second device for more information.**_
+
+1. On your other device (here on a Windows web browser), click the Passkey login button.
+
+<img width="800" alt="Image" src="https://github.com/user-attachments/assets/73297c17-d463-45f4-9f81-ccf70f0abc7c" />
+
+2. Choose Android device (the first option).
+3. A dialog box will ask you to activate Bluetooth. Activate it if it is not already activated, and a QR code will be displayed.
+
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/3b2045d7-1330-43f9-9d78-b3df2b43eb7b" />
+
+4. Scan from your Android device containing KeePassDX with your QR code reader app. A link will redirect you to KeePassDX to select the Passkey entry to use.
+
+5. Voilà! The selected entry will allow you to connect to your second device.
+
+6. After the device trust has been established, it will appear the next time you try to log in with a passkey. I.e. on https://webauthn.io use the option Authenticate.
+
+<img width="500" alt="Image" src="https://github.com/user-attachments/assets/be1614e4-4fd0-486d-843f-80b762c2d175" />
+
+_Thanks @alensiljak_, [tested](https://github.com/Kunzisoft/KeePassDX/issues/1421#issuecomment-3424039332) with Windows and Android Samsung on the [passkeys.io](https://passkeys.io) website. 
 
 # Possible Errors
 
@@ -76,7 +105,7 @@ A dialog box displaying the message `Signature missing` appears if the calling a
 In order to meet minimum security requirements, KeePassDX verifies that a passkey is being requested for use by a recognized application.
 
  * If it is a web browser that has not yet been used for this purpose, cancel the operation and manually select the browser you trust in `Settings - Form filling - Passkeys settings - Privileged apps.`
- * If the package name and signature match an application that you want to trust to access the passkey, simply press OK. The app signature will be added to the Passkey entry _(if the database is open for writing)_ and the passkey will be issued._
+ * If the package name and signature match an application that you want to trust to access the passkey, simply press OK. The app signature will be added to the Passkey entry _(if the database is open for writing)_ and the passkey will be issued.
 
 ## Out of time
 
