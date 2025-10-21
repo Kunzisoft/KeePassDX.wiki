@@ -87,7 +87,7 @@ _**Please note: There are still limitations to this method, which depends on the
 
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/be1614e4-4fd0-486d-843f-80b762c2d175" />
 
-_Thanks @alensiljak_, [tested](https://github.com/Kunzisoft/KeePassDX/issues/1421#issuecomment-3424039332) with Windows and Android Samsung on the [passkeys.io](https://passkeys.io) website. 
+_Thanks @alensiljak_, [tested](https://github.com/Kunzisoft/KeePassDX/issues/1421#issuecomment-3424039332) with Windows and Android 16 on a Samsung phone, using the [passkeys.io](https://passkeys.io) website. 
 
 # Errors
 
