@@ -89,7 +89,7 @@ _**Please note: There are still limitations to this method, which depends on the
 
 _Thanks @alensiljak_, [tested](https://github.com/Kunzisoft/KeePassDX/issues/1421#issuecomment-3424039332) with Windows and Android Samsung on the [passkeys.io](https://passkeys.io) website. 
 
-# Possible Errors
+# Errors
 
 ## Privileged Apps
 
