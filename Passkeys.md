@@ -79,11 +79,13 @@ _**Please note: There are still limitations to this method, which depends on the
 
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/3b2045d7-1330-43f9-9d78-b3df2b43eb7b" />
 
-4. Scan from your Android device containing KeePassDX with your QR code reader app. A link will redirect you to KeePassDX to select the Passkey entry to use.
+4. Connect the devices (establish device trust) in the dialog on the phone.
 
-5. Voilà! The selected entry will allow you to connect to your second device.
+5. Scan from your Android device containing KeePassDX with your QR code reader app. A link will redirect you to KeePassDX to select the Passkey entry to use.
 
-6. After the device trust has been established, it will appear the next time you try to log in with a passkey. I.e. on https://webauthn.io use the option Authenticate.
+6. Voilà! The selected entry will allow you to connect to your second device.
+
+7. After the device trust has been established, the phone will appear the next time you try to log in with a passkey. I.e. on https://webauthn.io use the option Authenticate.
 
 <img width="500" alt="Image" src="https://github.com/user-attachments/assets/be1614e4-4fd0-486d-843f-80b762c2d175" />
 
