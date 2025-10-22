@@ -11,7 +11,7 @@ This authentication method should be preferred against password filling because 
 
 # Set-up
 
-**_The service that manages passkeys is only available on Android version 14 (API 34) and above, so make sure you have a device with a compatible ROM._**
+_The service that manages passkeys is **only available on Android version 14 (API 34) and above**, so make sure you have a device with a compatible ROM._
 
 1. Activate KeePassDX Credential Provider / Autofill:
 * Click on `Settings → Form filling → Credential provider service`
@@ -24,9 +24,53 @@ _Once selected, the `Credential provider service` toggle is now on, it switches 
 
 **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
-**Note: If no passkey window appears, check that your web browser is compatible and up to date. Otherwise, try restarting the Credential Provider Service by disabling and re-enabling the toggle.**
+_**Note: If no passkey window appears, check that your web browser is compatible and up to date. Otherwise, try restarting the Credential Provider Service by disabling and re-enabling the toggle.**_
 
-## Create a Passkey entry
+## Settings
+
+### Close Database
+
+Allows the **database to be closed automatically** when a Passkey entry is selected manually or automatically for use.
+
+Does not close the database when a Passkey entry is created.
+
+### Privileged apps
+
+A list automatically created dynamically that allows you **to select trusted browsers** to use as the relying party Passkey link mapper.
+
+A **privileged application** is an application that links an Android application to a website via its relying party. For example, Chrome or Firefox are privileged applications that validate each Passkey URL `https://[relyingParty]`.
+
+The privileged application also **automatically links between an Android application package and its website** by checking the file `https://[relyingParty]/.well-known/assetlinks.json`.
+
+If an Android application is used to connect with a Passkey, KeePassDX needs to know its package name and signature for security reasons, which must be present in the corresponding entry. An entry created with KeePassDX will have its own parameters in custom fields (ie : `AndroidApp` and `AndroidApp Signature`), but this may not be the case if you created your Passkey with another KeePass client (see [Error Signature Missing](#Signature-missing) section).
+
+An Android app used on its own, which does not have a website, does not need a privileged application, but these are rare cases for common services.
+
+_Note : A preferred application is added to the list when an application installed on the system is capable of handling an https URL link._
+
+### Auto Select
+
+You can enable this option **to fill in an entry more quickly** only if the Passkey server allows it (for example, this option works with [https://webauthn.io/](https://webauthn.io/) but not with [https://www.passkeys.io/](https://www.passkeys.io/))
+
+This allows you to **skip the step** of selecting the KeePassDX Credential Provider or validating the passkey if it is unique in the database.
+
+### Backup Eligibility
+
+The Backup Eligibility (BE) parameter allows to tell the passkey protocol that the public key credential source is **allowed to be backed up**. This variable is used by default only when creating a Passkey entry and has no effect once the Passkey has been created.
+
+This is an important variable because some servers return an error when you use a passkey created from another Passkey client (see [Error server rejection](#Server-rejection)).
+
+_Note: The corresponding value per entry should not be manually modified because it must remain consistent with the server value, which cannot be changed._
+
+### Backup State
+
+The Backup State (BS) parameter allows to tell the passkey protocol that a passkey entry, created with Backup Eligibility activated, **has been backed up externally**. In the case of KeePass, this means that you are using a **copy of the database on another Passkey client or on a different device**.
+
+This value is used by default when creating an entry but only takes effect if Backup Eligibility is enabled.
+
+It is possible to dynamically change its value for a specific entry by changing the custom field “Passkey Backup State” to 0 or 1.
+
+# Create a Passkey entry
 
 KeePassDX makes it easy to create Passkey credentials by saving them in an entry in your database.
 Of course, the service you want to connect to must offer Passkey creation and usage.
@@ -43,7 +87,17 @@ Of course, the service you want to connect to must offer Passkey creation and us
 
 6. Press the confirmed button, your passkey for this service has been created.
 
-## Use a Passkey entry
+## Passkey Entry
+
+A Passkey entry is an entry like any other in KeePass, but with customized fields that may differ slightly from other KeePass clients.
+
+The custom fields used follow the KeePassXC nomenclature with names beginning with `KPEX_PASSKEY_`, but the display is labeled for better visibility by the user.
+
+KeePassDX adds two additional fields if Passkeys are also used to authenticate to applications:
+ - `AndroidApp` which is also used by autofill to identify an Android application package
+ - `AndroidApp Signature` which contains the signature of the corresponding `AndroidApp` package name.
+
+# Use a Passkey entry
 
 ### Local use
 
@@ -109,6 +163,14 @@ In order to meet minimum security requirements, KeePassDX verifies that a passke
 
  * If it is a web browser that has not yet been used for this purpose, cancel the operation and manually select the browser you trust in `Settings - Form filling - Passkeys settings - Privileged apps.`
  * If the package name and signature match an application that you want to trust to access the passkey, simply press OK. The app signature will be added to the Passkey entry _(if the database is open for writing)_ and the passkey will be issued.
+
+## Server rejection
+
+In some cases, the server will reject the Passkey you are trying to use for authentication. This happens if you used **another Passkey client to create your keys** but the Backup Eligibility variable was disabled.
+
+There are two solutions in this case:
+- Simply create a new Passkey entry for this service. This is the recommended method.
+- Add the protected custom field `KPEX_PASSKEY_FLAG_BE` with a value of `0` to the Passkey entry if the field label `Passkey Backup Eligibility` is not present. This solution is not recommended, as it manually changes a value on the assumption that the server will accept a backup (i.e., the use of a passkey on another client) simply because the variable has the same value.
 
 ## Out of time
 
