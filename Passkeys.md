@@ -1,4 +1,4 @@
-# What is Passkeys?
+# What is Passkeys ?
 
 **Passkeys** are a passwordless sign-in method using cryptographic key pairs stored on your devices to log into websites and apps more securely and easily.
 KeePassDX allows you to create and use Passkeys since version 4.2.0, it allows you to use this authentication system securely completely offline.
@@ -166,7 +166,7 @@ In order to meet minimum security requirements, KeePassDX verifies that a passke
 
 ## Server rejection
 
-In some cases, the server will reject the Passkey you are trying to use for authentication. This happens if you used **another Passkey client to create your keys** but the Backup Eligibility variable was disabled.
+In some cases, the server will reject the Passkey you are trying to use for authentication. This happens if you used **another Passkey client to create your keys** but the [Backup Eligibility](#Backup-Eligibility) variable was disabled.
 
 There are two solutions in this case:
 - Simply create a new Passkey entry for this service. This is the recommended method.
