@@ -16,17 +16,17 @@ _The service that manages passkeys is **only available on Android version 14 (AP
 1. Activate KeePassDX Credential Provider / Autofill:
 * Click on `Settings → Form filling → Credential provider service`
 
-<img width="400" alt="activate service" src=https://github.com/user-attachments/assets/aab3cf74-a29d-41ee-881c-366be068662c />
+<img width="400" alt="activate service" src="https://github.com/user-attachments/assets/aab3cf74-a29d-41ee-881c-366be068662c" />
 
 2. Select **KeePassDX** in the `Passwords, Preferred service for passwords, passkeys & autofill` menu on your device.
 
-<img width="400" alt="preffered service" src=https://github.com/user-attachments/assets/830e24f8-e873-466e-9530-120d61a7cbe8 />
+<img width="400" alt="preffered service" src="https://github.com/user-attachments/assets/830e24f8-e873-466e-9530-120d61a7cbe8" />
 
 _Once selected, the `Credential provider service` toggle is now on, it switches back to off if another Credential provider / Autofill service in the system is selected._
 
 3. A dialog box may ask you if you are sure to trust the app:
 
-<img width="400" alt="trust new service" src=https://github.com/user-attachments/assets/c3c7e3f9-7fa3-4511-9404-355837ab60be />
+<img width="400" alt="trust new service" src="https://github.com/user-attachments/assets/c3c7e3f9-7fa3-4511-9404-355837ab60be" />
 
 **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
@@ -35,7 +35,7 @@ You will usually configure this behavior in your browser settings `Browser : Set
 
 5. For users using the _Libre_ build of KeePassDX, you will need to select the browser from the list of [privileged apps](#Privileged-apps) in `Settings → Form filling → Passkeys settings → Privileged apps`
 
-<img width="select privileged app" alt="Image" src=https://github.com/user-attachments/assets/695b46bc-ee8b-4e59-b170-47eaefd4a1c2 />
+<img width="select privileged app" alt="Image" src="https://github.com/user-attachments/assets/695b46bc-ee8b-4e59-b170-47eaefd4a1c2" />
 
 ## Settings
 
@@ -98,11 +98,11 @@ Of course, the service you want to connect to must offer Passkey creation and us
 
 5. Verify that the **title** is correct and press the validate button. **Note: It is not recommended to modify the other fields as they contain information that will enable the cryptographic passkey challenges to be performed correctly.**
 
-<img width="400" alt="passkey entry creation" src=https://github.com/user-attachments/assets/b6726168-58c5-4a5f-8298-cbf23879a480 />
+<img width="400" alt="passkey entry creation" src="https://github.com/user-attachments/assets/b6726168-58c5-4a5f-8298-cbf23879a480" />
 
 6. Press the confirmed button, your passkey for this service has been created.
 
-<img width="400" alt="success passkey creation" src=https://github.com/user-attachments/assets/f2a1b67b-8b46-4058-aa53-a4f3d0583e95 />
+<img width="400" alt="success passkey creation" src="https://github.com/user-attachments/assets/f2a1b67b-8b46-4058-aa53-a4f3d0583e95" />
 
 ## Passkey Entry
 
@@ -122,7 +122,7 @@ _Local use is the easiest way and allows you to retrieve Passkeys from the servi
 
 1. Click the Passkey login button for your service.
 
-<img width="400" alt="login passkey" src=https://github.com/user-attachments/assets/cce6b26c-436f-42fb-8489-4e339ab1e28f />
+<img width="400" alt="login passkey" src="https://github.com/user-attachments/assets/cce6b26c-436f-42fb-8489-4e339ab1e28f" />
 
   * If your **database is already open and there is only one passkey entry** for this service, then the connection is established without any further action.
   * If your **database is already open and there are multiple passkeys entries** for this service, one of the keys will be chosen at random in the main button. However, you can select the one you want by clicking `Sign-in options`.
@@ -137,7 +137,7 @@ _Local use is the easiest way and allows you to retrieve Passkeys from the servi
   * If **there is only one passkey entry in your database**, the authentication is made automatically
   * If **there are multiple passkeys entries in your database**, simply select the one you want to use manually.
 
-<img width="400" alt="logged in" https://github.com/user-attachments/assets/b6c4f243-ba45-4c02-8074-0571a9464fd2 />
+<img width="400" alt="logged in" src="https://github.com/user-attachments/assets/b6c4f243-ba45-4c02-8074-0571a9464fd2" />
 
 ### Cross Device Authentication
 
@@ -203,7 +203,7 @@ If the passkey has been saved by another client or on another device with BE dis
 ### Bad signature
 
 If you have registered your browser signature in the entry:
-- Enable the browser in the list of privileged apps
+- Enable the browser in the list of [privileged apps](Privileged-Apps)
 - Remove the `AndroidApp` and `AndroidApp Signature` fields in the entry
 
 ## Out of time
