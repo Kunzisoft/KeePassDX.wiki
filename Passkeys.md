@@ -20,7 +20,7 @@ _The service that manages passkeys is **only available on Android version 14 (AP
 
 2. Select **KeePassDX** in the `Passwords, Preferred service for passwords, passkeys & autofill` menu on your device.
 
-<img width="400" alt="preffered service" src=https://github.com/user-attachments/assets/830e24f8-e873-466e-9530-120d61a7cbe8)
+<img width="400" alt="preffered service" src=https://github.com/user-attachments/assets/830e24f8-e873-466e-9530-120d61a7cbe8 />
 
 _Once selected, the `Credential provider service` toggle is now on, it switches back to off if another Credential provider / Autofill service in the system is selected._
 
