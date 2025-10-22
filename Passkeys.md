@@ -26,6 +26,11 @@ _Once selected, the `Credential provider service` toggle is now on, it switches 
 
 _**Note: If no passkey window appears, check that your web browser is compatible and up to date. Otherwise, try restarting the Credential Provider Service by disabling and re-enabling the toggle.**_
 
+4. Since you will be using Passkeys to log in to websites, you must choose a compatible web browser that you trust and configure it to use an external Passkey service.
+You will usually configure this behavior in your browser settings `Browser : Settings → Autofill → Use other services`.
+
+5. For users using the _Libre_ build of KeePassDX, you will need to select the browser from the list of [privileged apps](#Privileged-apps) in `Settings → Form filling → Passkeys settings → Privileged apps`
+
 ## Settings
 
 ### Close Database
@@ -46,7 +51,7 @@ If an Android application is used to connect with a Passkey, KeePassDX needs to 
 
 An Android app used on its own, which does not have a website, does not need a privileged application, but these are rare cases for common services.
 
-_Note : A preferred application is added to the list when an application installed on the system is capable of handling an https URL link._
+_Note : A privileged application is added to the list when an application installed on the system is capable of handling an https URL link._
 
 ### Auto Select
 
