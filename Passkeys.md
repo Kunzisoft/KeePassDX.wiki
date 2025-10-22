@@ -30,8 +30,6 @@ _Once selected, the `Credential provider service` toggle is now on, it switches 
 
 **KeePassDX is open source**, so you just need to check the points that matter to you in the source code and validate if you agree.
 
-_**Note: If no passkey window appears, check that your web browser is compatible and up to date. Otherwise, try restarting the Credential Provider Service by disabling and re-enabling the toggle.**_
-
 4. Since you will be using Passkeys to log in to websites, you must choose a compatible web browser that you trust and configure it to use an external Passkey service.
 You will usually configure this behavior in your browser settings `Browser : Settings → Autofill → Use other services`.
 
@@ -170,6 +168,10 @@ _**Please note: There are still limitations to this method, which depends on the
 _Thanks @alensiljak_, [tested](https://github.com/Kunzisoft/KeePassDX/issues/1421#issuecomment-3424039332) with Windows and Android 16 on a Samsung phone, using the [passkeys.io](https://passkeys.io) website. 
 
 # Errors
+
+## No dialog appears
+
+If no passkey window appears, check that your **Android ROM and web browser is compatible and up to date**. Otherwise, try restarting the Credential Provider Service by **disabling and re-enabling the toggle**.
 
 ## Privileged Apps
 
