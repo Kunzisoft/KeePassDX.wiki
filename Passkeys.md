@@ -203,7 +203,7 @@ If the passkey has been saved by another client or on another device with BE dis
 ### Bad signature
 
 If you have registered your browser signature in the entry:
-- Enable the browser in the list of [privileged apps](Privileged-Apps)
+- Enable the browser in the list of [privileged apps](#Privileged-Apps)
 - Remove the `AndroidApp` and `AndroidApp Signature` fields in the entry
 
 ## Out of time
