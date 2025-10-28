@@ -39,6 +39,18 @@ Please note that the use of the Autofill service in third party forms cannot be 
 
 # Usage
 
+## Inline suggestions
+
+Instead of a pop-up, an inline suggestion card is displayed directly in your keyboard. It works the same way as a popup but always stays in the same place on the keyboard and does not move around the form. This feature is available since Android R.
+
+![Sign_In_Inline](https://user-images.githubusercontent.com/19224038/110775061-ca72f400-825e-11eb-814a-5ec641c78610.jpg)
+
+**_Note that this feature is only a visual aid, the popup may reappear from time to time if your system's autofill does not recognize suggestions correctly or is not fast enough (for example, after an entry selection)._**
+
+The option is enabled by default, you can disable it in `Settings → Form filling → Autofill settings → Inline suggestions` (If the option is not available, your device is simply not compatible.)
+
+## Popup
+
 Press the small pop-up when it appears, you will then be asked to select an entry (also to unlock a database if none is open)
 
 ![Screenshot from 2020-06-25 13-27-22](https://user-images.githubusercontent.com/19224038/85712396-95327000-b6e8-11ea-903a-5a2298b1595b.jpg)
@@ -47,17 +59,6 @@ The service automatically fills in the user and password fields if the automatic
 
 If no database is open during the launch of the autofill, the user will be asked to open a database that has already been opened.
 *It is not possible at the moment to open a new database in selection mode, it is recommended to open a database in normal mode before using the selection mode.*
-
-## Inline suggestions
-
-It is possible to use inline suggestions from Android R.
-
-![Sign_In_Inline](https://user-images.githubusercontent.com/19224038/110775061-ca72f400-825e-11eb-814a-5ec641c78610.jpg)
-
-
-**_Note that this feature is only a visual aid, the popup may reappear from time to time if your system's autofill does not recognize suggestions correctly or is not fast enough (for example, after an entry selection)._**
-
-The option is enabled by default, you can disable it in `Settings → Form filling → Autofill settings → Inline suggestions` (If the option is not available, your device is simply not compatible.)
 
 # Auto search
 
