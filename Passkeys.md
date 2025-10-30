@@ -203,7 +203,7 @@ This can happen if you used **another Passkey client to create your keys** but t
 
 If the passkey has been saved by another client or on another device with BE disabled, there are two solutions:
 - **Simply create a new Passkey entry for this service**. This is the recommended method.
-- Add the protected custom field `KPEX_PASSKEY_FLAG_BE` with a value of `0` to the Passkey entry if the field label `Passkey Backup Eligibility` is not present. **This solution is not recommended**, as it manually changes a value on the assumption that the server will accept a backup (i.e., the use of a passkey on another client) simply because the variable has the same value but does not actually verify the client used.
+- Add the unprotected custom field `KPEX_PASSKEY_FLAG_BE` with a value of `0` to the Passkey entry if the field label `Passkey Backup Eligibility` is not present. If that doesn't work try adding a `KPEX_PASSKEY_FLAG_BS` field with a value of `0` if the field label `Passkey Backup State` is not present. **This solution is not recommended**, as it manually changes a value on the assumption that the server will accept a backup (i.e., the use of a passkey on another client) simply because the variable has the same value but does not actually verify the client used.
 
 ### Bad signature
 
