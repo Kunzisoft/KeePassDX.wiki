@@ -142,16 +142,21 @@ KeePassDX only works locally and uses a symmetric key system that must be very s
 
 In this case, **you cannot use biometrics**. Try to unlock with the device credential or simply disabling this feature.
 
-## Invalid key blob
+## `User changed or deleted their auth credentials`
 
-If the errror `User changed or deleted their auth credentials` or `Invalid key blob (internal Keystore code -33)` is displayed, try to delete keys in `Settings → Device unlocking → Delete encryption keys`.
+If the errror `User changed or deleted their auth credentials` or `Invalid key blob (internal Keystore code -33)` is displayed, try to delete keys in :
+`Settings → Device unlocking → Delete encryption keys`.
+
+## `Key user not authenticated`
 
 If a keystore error is displayed or an error indicates `Key user not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
 The problem can happen if:
 * You have just registered or modified a fingerprint and a device restart is required.
 * Your device does not have a security system turned on when it is unlocked after sleeping. (PIN / pattern / etc.)
 * The keystore operation failed. Your custom ROM or firmware may have disable key writing when authentication is needed. Check in your device settings or simply use device credential unlock. _(There is a high probability that this is a ROM bug, describe the problem to your ROM developer to understand why the Keystore cannot be used if [KeyGenParameterSpec.Builder.setUserAuthenticationRequired()](https://developer.android.com/reference/android/security/keystore/KeyGenParameterSpec.Builder#setUserAuthenticationRequired(boolean)) is set to `true`)_
-* The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (`Settings → Device unlocking → Delete encryption keys`) or delete the keystore file (/data/misc/keystore/user_0/)
+* The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app in : 
+`Settings → Device unlocking → Delete encryption keys`
+ or delete the keystore file _/data/misc/keystore/user_0/_
 * Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable device unlock recognition.
 
 ## Freezes or `Too many operations`
