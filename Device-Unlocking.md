@@ -129,6 +129,21 @@ This will allow quick access to already decrypted database content with overlay 
 _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198](https://github.com/Kunzisoft/KeePassDX/issues/102#issuecomment-636650198)_
 
 # Errors
+
+## Not implemented (internal keystore)
+
+If you see the message `Not implemented (internal keystore code -100)`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
+
+https://developer.android.com/privacy-and-security/keystore#HardwareSecurityModule
+
+In most cases, this is due to poor implementation of the biometric API by the OS, where a certificate to access this secure space is incorrect, causing the ROM to lose this functionality.
+
+KeePassDX only works locally and uses a symmetric key system that must be very strongly protected. If other applications do not use this level of security or are simply services with asymmetric key exchange APIs in server exchange, the biometric recognition can work for these other apps but the technical prerequisites are not the same.
+
+In this case, **you cannot use biometrics**. Try to unlock with the device credential or simply disabling this feature.
+
+## Invalid key blob
+
 If the errror `User changed or deleted their auth credentials` or `Invalid key blob (internal Keystore code -33)` is displayed, try to delete keys in `Settings → Device unlocking → Delete encryption keys`.
 
 If a keystore error is displayed or an error indicates `Key user not authenticated`, the keystore on your device may not accessible to store or retrieve a secure key.
@@ -138,5 +153,7 @@ The problem can happen if:
 * The keystore operation failed. Your custom ROM or firmware may have disable key writing when authentication is needed. Check in your device settings or simply use device credential unlock. _(There is a high probability that this is a ROM bug, describe the problem to your ROM developer to understand why the Keystore cannot be used if [KeyGenParameterSpec.Builder.setUserAuthenticationRequired()](https://developer.android.com/reference/android/security/keystore/KeyGenParameterSpec.Builder#setUserAuthenticationRequired(boolean)) is set to `true`)_
 * The keystore has invalidates or corrupted keys. In this case, it may be necessary to delete the current keys from the app. (`Settings → Device unlocking → Delete encryption keys`) or delete the keystore file (/data/misc/keystore/user_0/)
 * Your device completely blocks access to its keystore. In this case, there is nothing to do, simply disable device unlock recognition.
+
+## Freezes or `Too many operations`
 
 If an error indicates `Too many operations` or the app freezes with device unlock enabled, your device has a non-standard behavior for the keys in its keystore. It is therefore recommended not to use device unlocking. Issue for more information : [https://github.com/Kunzisoft/KeePassDX/issues/1269#issuecomment-1075449893](https://github.com/Kunzisoft/KeePassDX/issues/1269#issuecomment-1075449893)
