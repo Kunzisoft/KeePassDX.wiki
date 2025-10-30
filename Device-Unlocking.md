@@ -138,7 +138,7 @@ https://developer.android.com/privacy-and-security/keystore#HardwareSecurityModu
 
 In most cases, this is due to poor implementation of the biometric API by the OS, where a certificate to access this secure space is incorrect, causing the ROM to lose this functionality.
 
-KeePassDX only works locally and uses a symmetric key system that must be very strongly protected. If other applications do not use this level of security or are simply services with asymmetric key exchange APIs in server exchange, the biometric recognition can work for these other apps but the technical prerequisites are not the same.
+KeePassDX only works locally and uses a symmetric key system that must be very strongly protected. If other applications do not use this level of security or are simply services with asymmetric key APIs in server exchange, the biometric recognition can work for these other apps but the technical prerequisites are not the same.
 
 In this case, **you cannot use biometrics**. Try to unlock with the device credential or simply disabling this feature.
 
