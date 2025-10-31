@@ -130,6 +130,8 @@ _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/iss
 
 # Errors
 
+KeePassDX only works **locally and uses a symmetric key system that must be very strongly protected** (Level 3 with Keystore in Strongbox hardware chip). If other applications do not use this level of security or are simply services with asymmetric key APIs in server exchange, the **biometric recognition can work for these other apps but not with KeePassDX** because the technical prerequisites are not the same.
+
 ## Not implemented (internal keystore)
 
 If you see the message `Not implemented (internal keystore code -100)`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
@@ -138,9 +140,7 @@ https://developer.android.com/privacy-and-security/keystore#HardwareSecurityModu
 
 In most cases, this is due to poor implementation of the biometric API by the OS, where a certificate to access this secure space is incorrect, causing the ROM to lose this functionality.
 
-KeePassDX only works locally and uses a symmetric key system that must be very strongly protected. If other applications do not use this level of security or are simply services with asymmetric key APIs in server exchange, the biometric recognition can work for these other apps but the technical prerequisites are not the same.
-
-In this case, **you cannot use biometrics**. Try to unlock with the device credential or simply disabling this feature.
+It is also possible that your system's biometric API may malfunction and cause this error. Please **restart your device to complete your OS update**. If the same error is still displayed after this, **you cannot use biometrics**. Try to unlock with the device credential or simply disabling this feature.
 
 ## `User changed or deleted their auth credentials`
 
