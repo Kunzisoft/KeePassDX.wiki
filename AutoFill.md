@@ -186,9 +186,9 @@ _Note that several browsers derived from Chromium code will not be compatible wi
 
 If no form is detected and no autofill view shown, there may be several reasons: 
 * The KeePassDX Autofill service is enabled in the system but not initialized. Following a structural update _(such as version 4.2.0 which adds Passkey)_, the autofill service may no longer be recognized. **Simply disable the KeePassDX Autofill toggle and re-enable it even if it's already selected.**:
-* Select `None` in `Android settings -> preferred autofill service`
-* Go back
-* Select `KeePassDX` in `Android settings -> preferred autofill service`
+  - Select `None` in `Android settings -> preferred autofill service`
+  - Go back
+  - Select `KeePassDX` in `Android settings -> preferred autofill service`
 
 * Chrome and its derivatives (Brave, etc...) require you to enable the `Setting -> Autofill services -> Autofill using another service directly from the browser` from a specific version, otherwise the compatibility service will be used and may not be compatible with your browser or operating system.
 
