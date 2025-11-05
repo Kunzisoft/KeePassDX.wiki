@@ -192,6 +192,8 @@ If no form is detected and no autofill view shown, there may be several reasons:
 
 * Chrome and its derivatives (Brave, etc...) require you to enable the `Setting -> Autofill services -> Autofill using another service directly from the browser` from a specific version, otherwise the compatibility service will be used and may not be compatible with your browser or operating system.
 
+* If the problem persists, go to chrome://flags in Chrome 141 (or brave://flags) and enable: #autofill-update-context-for-web-contents.
+
 ## Autofill OTP Token
 
 A study was done on the recognition of OTP token forms for automatic filling. Unfortunately, it is not possible to efficiently recognize the field to be filled in and autofill is therefore not possible. To overcome this problem, OTP tokens are now available directly in the entry list and can be copied from there. (issue https://github.com/Kunzisoft/KeePassDX/issues/553#issuecomment-912936390)
