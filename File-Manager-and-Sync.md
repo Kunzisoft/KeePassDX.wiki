@@ -103,6 +103,27 @@ In addition, there are applications that synchronize files on a continuous basis
 
 # File Manager application
 
+## Open document action
+
+By default, KeePassDX will attempt to keep a **URI active for as long as possible** in order to maintain access to a file depending on the file manager used.
+To do this, **briefly press the `Open existing vault` button** to open your device's "files" app using the open document action.
+
+_This method is less compatible with cloud applications that, for the majority, do not correctly handle persistent URIs and may not be offered visually depending on your operating system._
+
+<img width="400" alt="File manager ACTION_OPEN_DOCUMENT" src="https://github.com/user-attachments/assets/c2576f53-3e5a-450d-8ad8-110d72409a83" />
+
+## Get content action
+
+If you want to **maximize openness compatibility with a cloud app**, you can explicitly ask KeePassDX to open a file using the get content action by **long pressing the `Open existing vault` button**.
+
+_With this method, the file's URI will explicitly become invalid after a certain amount of time, and you will need to select it again from its location._
+
+<img width="400" alt="File manager ACTION_GET_CONTENT" src="https://github.com/user-attachments/assets/91ef938a-14fc-42de-b37f-74ef7efc9857" />
+
+## Compatibility
+
+_The table below shows the behaviors displayed for an opening with the default document opening action._
+
 | File manager / cloud client app | Works | Pros | Cons | Officially tested
 | - | - | - | - | - |
 | Files (`DocumentsUI`) | Integrated by default with almost all systems (but is sometimes hidden to users). Keeps track of the last visited folder. _Note: Full integration applies to local files, and only to cloud files provided by compatible apps (i.e. GDrive, see below)._ <br/><br/>`content://com.android.externalstorage.documents/` | [Open source](https://android.googlesource.com/platform/packages/apps/DocumentsUI/+/refs/heads/master) in AOSP code | - | Yes
