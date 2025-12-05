@@ -1,0 +1,70 @@
+To add a new layer of security and comply with WebAuthn specifications, KeePassDX has added **User Verification (UV)** since version 4.3.0.
+
+User Verification is a behavior that allows KeePassDX to **verify that you are the user requesting a sensitive action at the time of that action**.
+
+Among other things, it protects quick access to sensitive data from being read without your consent and allows you to perform an authentication ceremony on an external service in a compliant manner.
+
+# User Verification
+
+User Verification can appear in two different ways on your device to allow you to use your database in all cases.
+
+## Database password prefix
+
+If no screen lock is set on your device, you can use the prefix of your database password to perform User Verification. Simply enter the first 4 digits of your password.
+
+_This eliminates the need to retype a very long password or use a complex workflow with a hardware key or key file._
+
+## Device Credential
+
+If you have set up a screen lock on your device, then the method used to unlock your device will also be used for User Verification.
+
+_For example, if you used a Schema, then the UV will be done with the Schema._
+
+### Credential Unlocking difference
+
+The **Device Credential used with User Verification should not be confused with Device Unlocking**, which allows you to unlock your database.
+
+Even though the two dialogs may look similar, they perform two very different technical actions.
+* **Device Unlocking** uses your **device's Keystore to link your master password** to decrypt your database.
+* **Device Credential** in User Verification does not perform any encryption.
+
+_Note: Device Credential may work while Device Unlock may not, depending on the technical implementations of your device's OS._
+
+# Login ceremony
+
+## Passkey
+
+User Verification secures webAuthn login ceremonies to external services and protects quick access to sensitive data. The implementation was carried out in accordance with the [official documentation](https://www.w3.org/TR/webauthn-3/#user-verification) and allows each [requirement](https://www.w3.org/TR/webauthn-3/#enum-userVerificationRequirement) to be managed.
+
+The user is verified if the database is closed at the start of the ceremony because it is explicitly performed during authentication.
+When the database is open at the start of the ceremony:
+* If the Relying Party (RP) request is `discouraged`, no User Verification (UV) is performed.
+* If the RP request is `preferred`, by default KeePassDX does not perform UV, KeePassDX return the `false` flag.
+_This behavior can be changed using a setting that allows the user to force UV (only for `preferred`). Useful if the RP's condition is to add additional authentication when the flag is `false`._
+* If the RP request is `required`, UV is mandatory and therefore always required during the ceremony.
+
+## Autofill
+
+// TODO
+
+## Magikeyboard
+
+// TODO
+
+## Clipboard
+
+// TODO
+
+# Protected Field
+
+To protect an input field from quick viewing, the UV is added to each sensitive field, including password fields, credit card fields, OTP fields, and customized fields tagged as protected.
+A UV is also performed when a user requests an existing Passkey entry edition.
+
+# Limitation
+
+**User Verification only allows the application to verify you for quick access to data, but it does not prevent the deletion of that data.**
+Technically, your database is still open and the data is in memory, so **it is imperative that you lock your database after you have finished your tasks** to encrypt your data.
+
+_Quick unlocking of other applications works technically in the same way, where the database is already open and the data is already decrypted in RAM. The only difference is that KeePassDX does this for each specific action, and there is no confusion about whether a database is already decrypted._
+
+_Although this feature is subject to debate and creates a duality between user experience and standards, a discussion thread has been opened on the subject. https://github.com/Kunzisoft/KeePassDX/issues/2283_
