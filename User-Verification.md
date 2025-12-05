@@ -12,6 +12,8 @@ User Verification can appear in two different ways on your device to allow you t
 
 If no screen lock is set on your device, you can use the prefix of your database password to perform User Verification. Simply enter the first 4 digits of your password.
 
+![Screenshot from 2025-12-05 12-29-51](https://github.com/user-attachments/assets/8ce2b12e-ddd6-49e9-904a-d6afb72477f0)
+
 _This eliminates the need to retype a very long password or use a complex workflow with a hardware key or key file._
 
 ## Device Credential
