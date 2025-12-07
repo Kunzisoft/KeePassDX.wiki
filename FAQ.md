@@ -139,21 +139,27 @@ KeePassDX allows its users to test new releases in advance on the Play Store bet
  - On **F-Droid**, to ensure the code is libre, it checks the [sources of the Git repository](https://gitlab.com/fdroid/fdroiddata/-/blob/master/metadata/com.kunzisoft.keepass.libre.yml) directly (by checking the presence of new tags). Then an APK is built that the server signs during the compilation of the code and dependencies. Updating the project takes 1-5 days for F-Droid to analyze all available repositories, build sources and deploy the generated APK. So F-Droid is slower for deployment, but is run by volunteers and guaranteed to be a clean APK. :) _Unfortunately, since an [F-Droid update](https://github.com/Kunzisoft/KeePassDX/issues/1644), the repos cannot be automatically built and causes a version delay. It is recommended to use [Obtainium](https://github.com/ImranR98/Obtainium) if you want the latest Libre version from Github._
 
 ## Why a Libre and Free version?
-All versions currently have the same usage features.
 
- * [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google. This build contains small additions of elements that are not open source or related to the open source philosophy but which facilitate the integration of few services (OTP Steam, list of privileged Web Apps for Passkeys).
- * [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided to have no proprietary code, and is not linked to any closed services. The app is automatically signed and compiled from the GitHub repository by F-Droid. It is possible to unlock the themes with a procedure.
+All versions currently have the same usage features but with two different purpoes.
 
-In both cases, this versions are available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
+KeePassDX is a FLOSS application that provides two builds depending on individual needs, allowing for greater flexibility in adoption, with the underlying desire to maintain freedom and give users choice in all cases.
+
+- [The Free version](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.free), for everyday use, is the basic version at the Google Play Store. It is compiled and signed by the developers, and sent to the Play Store to be cataloged by Google. This build contains small additions of elements that are not entirely consistent with the ethics of libre software but with open source code which facilitate the integration of few services :
+   * OTP Steam, that does not comply with OTP standards.
+   * List of privileged Web Apps for Passkeys, that determines a white-list pre-established by Google, even though it is not necessarily the user's choice.
+- [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided to have no proprietary code, is not linked to any closed services and which best satisfies the philosophy of libre software for user freedom. The app is signed and compiled automatically by F-Droid server from the source code. It is possible to unlock the themes with a procedure.
+
+In both cases, this versions are also available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
 
 ## Why two KeePassDX versions on IzzyOnDroid?
+
 IzzyOnDroid retrieves the _Free_ compiled version in addition to the _Libre_ version, which may be ahead of schedule. You can migrate data from one version to the other using the [backup procedure](https://github.com/Kunzisoft/KeePassDX/wiki/Backup).
 
 ## What is KeePassDX Pro / Contributor Pro?
 
-**KeePassDX Pro** is the unlocked version of KeePassDX with unlocking cosmetic content and non-standard protocol features, but more importantly, **it is available to assist development**.
+**KeePassDX Pro** is the unlocked version of KeePassDX with unlocking cosmetic content, but more importantly, **it is available to assist development**.
 
-**The contributions are necessary because the project requires a lot of work and maintenance and few human resources are dedicated to it.**
+**The contributions are necessary because the project requires a lot of work and maintenance and few human resources are dedicated to it.** This allows us to keep the project active, respond to bugs, develop new features, and avoid imposing intrusive economic models that are unwanted by users. There is absolutely no advertising in the application.
 
 The Pro version is accessible after having purchased **[Contributor Pro](https://play.google.com/store/apps/details?id=com.kunzisoft.keepass.pro&hl=en&gl=US)** app _(both applications must be installed on the same device)_ or after another [contribution](https://www.keepassdx.com/#donation) _(you will receive by e-mail a procedure to unlock the Libre version of F-Droid)_.
 
