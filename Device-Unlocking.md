@@ -132,7 +132,7 @@ _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/iss
 
 KeePassDX only works **locally and uses a symmetric key system that must be very strongly protected** (Level 3 with Keystore in Strongbox hardware chip). If other applications do not use this level of security or are simply services with asymmetric key APIs in server exchange, the **biometric recognition can work for these other apps but not with KeePassDX** because the technical prerequisites are not the same.
 
-## Not implemented (internal keystore)
+## `Not implemented` (internal keystore)
 
 If you see the message `Not implemented (internal keystore code -100)`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
 
