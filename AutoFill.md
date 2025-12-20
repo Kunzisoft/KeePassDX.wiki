@@ -201,6 +201,12 @@ A study was done on the recognition of OTP token forms for automatic filling. Un
 ### Recognized OTP Forms
 
 _From version 4.3.0_
+In order to maximize recognition of non-standard forms for OTP, KeePassDX uses several techniques:
+* **Autofill hints** Input fields with an `autocomplete` attribute are widely recognized and are intended for autofill.
+* **HTML Attributes** Recognize keywords in input attributes, simply consists of checking whether the ‘id’ or ‘name’ fields contain otp keywords.
+
+The problem also stems from multiple input fields where each input contains only a single character, recognition becomes very complicated.
+Here is a table showing the forms that have been tested. Feel free to provide HTML in an issue to debug the form for your preferred service.
 
 | URL | Form | Means | Recognized | Verification date
 | --- | --- | --- | --- | ---
