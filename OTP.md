@@ -67,5 +67,4 @@ Steam unfortunately does not use the standardized TOTP algorithms, but instead a
 
 # Autofill
 The autofill of OTP tokens is very complicated and cannot be generalized because most forms do not use a standardized format and different metadata, so it is not possible to identify the fields to be filled in.
-To overcome this problem, the most efficient solution is to copy the OTP token directly from the list of entries in KeePassDX (make sure the `Settings - Appearance - Show OTP Token` is activated)
-Associated issue: https://github.com/Kunzisoft/KeePassDX/issues/553#issuecomment-912936390
+More info https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill#autofill-otp-token
