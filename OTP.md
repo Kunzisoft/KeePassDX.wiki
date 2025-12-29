@@ -68,3 +68,6 @@ Steam unfortunately does not use the standardized TOTP algorithms, but instead a
 # Autofill
 The autofill of OTP tokens is very complicated and cannot be generalized because most forms do not use a standardized format and different metadata, so it is not possible to identify the fields to be filled in.
 More info https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill#autofill-otp-token
+
+# Notification
+To easily copy an OTP token, you can enable `Settings - Form filling - OTP notification` to open a notification from entries populated with autofill or magikeyboard.  
