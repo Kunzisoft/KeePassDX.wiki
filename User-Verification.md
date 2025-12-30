@@ -45,17 +45,13 @@ When the database is open at the start of the ceremony:
 _This behavior can be changed using a setting that allows the user to force UV (only for `preferred`). Useful if the RP's condition is to add additional authentication when the flag is `false`._
 * If the RP request is `required`, UV is mandatory and therefore always required during the ceremony.
 
-## Autofill
-
-// TODO
-
-## Magikeyboard
-
-// TODO
-
 ## Clipboard
 
-// TODO
+The [clipboard copy](https://github.com/Kunzisoft/KeePassDX/wiki/Clipboard) is a **dangerous** feature if it contains sensitive data such as passwords or protected fields. To ensure that it is indeed the user who is copying this sensitive data, a User Verification check is performed before placing the data in the clipboard shared with other applications on the device.
+
+_Note that if a protected field is displayed after a UV, the copy can be performed directly._
+
+In all cases, it is recommended to use [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard) and Autofill(https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill), which are more secure.
 
 # Protected Field
 
