@@ -194,6 +194,10 @@ In order to meet minimum security requirements, KeePassDX verifies that a passke
  * If it is a web browser that has not yet been used for this purpose, cancel the operation and manually select the browser you trust in `Settings - Form filling - Passkeys settings - Privileged apps.`
  * If the package name and signature match an application that you want to trust to access the passkey, simply press OK. The app signature will be added to the Passkey entry _(if the database is open for writing)_ and the passkey will be issued.
 
+## User not verified
+
+If the message `User verification is not allowed for this opened database` appears, it means that you have opened your database with User Verification mode disabled and that the service is requesting it. Simply close your database and restart the service authentication which will force your database to open in User Verification mode.
+
 ## Server rejection
 
 In some cases, the server will reject the Passkey you are trying to use for authentication.
