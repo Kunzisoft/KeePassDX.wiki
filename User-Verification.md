@@ -41,7 +41,9 @@ _This eliminates the need to retype a very long password or use a complex workfl
 
 If you have set up a screen lock on your device, then the method used to unlock your device will also be used for User Verification.
 
-_For example, if you used a Schema, then the UV will be done with the Schema._
+_For example, if you used a Pattern, then the UV will be done with the Pattern._
+
+It is possible to disable the use of device credentials in order to use exclusively the database password prefix with `Settings - App Settings - User Verification Credential`
 
 ### Credential Unlocking difference
 
