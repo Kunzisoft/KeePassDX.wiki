@@ -69,7 +69,7 @@ A Passkey ceremony will always open a closed database in User Verification mode.
 
 When the database is open at the start of the ceremony and UV mode is enabled:
 * If the Relying Party (RP) request is `discouraged`, no User Verification (UV) is performed and authentication is carried out.
-* If the RP request is `preferred`, KeePassDX will perform an UV depending on `Form filling - Passkeys settings - Preferred User Verification` setting that allows the user to force UV for `preferred`, KeePassDX returns the `false` or `true` flag accordingly. _If flag is `false`, the server may request additional verification such as 2FA and slow down the user's authentication. The setting is therefore useful in this case._
+* If the RP request is `preferred`, KeePassDX will perform an UV depending on `Form filling - Passkeys settings - Preferred User Verification` setting that allows the user to force UV for `preferred`, KeePassDX returns the `false` or `true` flag accordingly. _**If flag is `false`, the server may request additional verification such as 2FA and slow down the user's authentication. The setting is therefore useful in this case.**_
 * If the RP request is `required`, UV is mandatory and therefore always required during the ceremony.
 
 If a database is already open and User Verification mode is disabled: 
