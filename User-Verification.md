@@ -83,4 +83,5 @@ Technically, your database is still open and the data is in memory, so **it is i
 
 _Quick unlocking of other applications works technically in the same way, where the database is already open and the data is already decrypted in RAM. The only difference is that KeePassDX does this for each specific action, and there is no confusion about whether a database is already decrypted._
 
-_Although this feature is subject to debate and creates a duality between user experience and standards, a discussion thread has been opened on the subject. https://github.com/Kunzisoft/KeePassDX/issues/2283_
+_Although this feature is subject to debate and creates a duality between user experience and standards, a discussion thread has been opened on the subject.
+https://github.com/Kunzisoft/KeePassDX/issues/2283_
