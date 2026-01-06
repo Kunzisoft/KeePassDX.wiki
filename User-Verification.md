@@ -4,7 +4,28 @@ User Verification is a behavior that allows KeePassDX to **verify that you are t
 
 Among other things, it protects quick access to sensitive data from being read without your consent and allows you to perform an authentication ceremony on an external service in a compliant manner.
 
-# User Verification
+# User Verification mode
+
+The UV was added to comply with the new Web Authentication methods, which allow users to connect to third-party services without having to directly view their credentials. It also prevents careless mistakes if your device falls into the wrong hands for a short period of time.
+
+However, you may not want to use these verification because simply want to reorganize your database or visually show your passwords so you can access them frequently.
+**In this case, simply open your database with User Verification mode disabled, simply click on the verified user icon on the opening page of your database.** _(Available since version 4.3.1)_
+
+Please note that the methods for connecting to third-party services with autofill and magikeyboard have been greatly improved, and it is much less necessary to view or copy a password in order to use it.
+If your database remains open with UV mode disabled and the connection to a third-party service requires UV, you will not be able to connect.
+
+It is possible to change the default value of the UV mode with `Settings - App settings - User verification mode`
+
+## Protected Field
+
+To protect an input field from quick viewing, the UV is added to each sensitive field, including password fields, credit card fields, OTP fields, and customized fields tagged as protected.
+A UV is also performed when a user requests an existing Passkey entry edition.
+
+## Settings
+
+The UV is also added to the database settings, which prevents other users from opportunistically changing the encryption or master password.
+
+# User Verification dialogs
 
 User Verification can appear in two different ways on your device to allow you to use your database in all cases.
 
@@ -52,11 +73,6 @@ The [clipboard copy](https://github.com/Kunzisoft/KeePassDX/wiki/Clipboard) is a
 _Note that if a protected field is displayed after a UV, the copy can be performed directly._
 
 In all cases, it is recommended to use [Magikeyboard](https://github.com/Kunzisoft/KeePassDX/wiki/Magikeyboard) and Autofill(https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill), which are more secure.
-
-# Protected Field
-
-To protect an input field from quick viewing, the UV is added to each sensitive field, including password fields, credit card fields, OTP fields, and customized fields tagged as protected.
-A UV is also performed when a user requests an existing Passkey entry edition.
 
 # Limitation
 
