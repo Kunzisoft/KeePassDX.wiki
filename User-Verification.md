@@ -67,7 +67,7 @@ User Verification secures webAuthn login ceremonies to external services and pro
 
 The user is verified if the database is closed at the start of the ceremony because it is explicitly performed during authentication.
 
-A Passkey ceremony will always open a closed database in User Verification mode.
+A Passkey ceremony will always open a closed database in User Verification mode enabled.
 
 When the database is open at the start of the ceremony and UV mode is enabled:
 * If the Relying Party (RP) request is `discouraged`, no User Verification (UV) is performed and authentication is carried out.
