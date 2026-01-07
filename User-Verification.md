@@ -74,7 +74,7 @@ When the database is open at the start of the ceremony and UV mode is enabled:
 
 If a database is already open and User Verification mode is disabled: 
 * If the Relying Party (RP) request is `discouraged`, no User Verification (UV) is performed and authentication is carried out.
-* If the RP request is `preferred`, KeePassDX directly returns the `false` flag with the consequences described above.
+* If the RP request is `preferred`, KeePassDX will perform an UV or an error indicating that the database is not open in User Verification mode depending on `Form filling - Passkeys settings - Preferred User Verification` setting. 
 * If the RP request is `required`, an error indicating that the database is not open in User Verification mode appears. You must then close the database and restart the authentication process with User Verification mode enabled.
 
 ## Clipboard
