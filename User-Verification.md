@@ -11,6 +11,10 @@ The UV was added to comply with the new Web Authentication methods, which allow 
 However, you may not want to use these verification because simply want to reorganize your database or visually show your passwords so you can access them frequently.
 **In this case, simply open your database with User Verification mode disabled, simply click on the verified user icon on the opening page of your database.** _(Available since version 4.3.1)_
 
+![UV_enabled](https://github.com/user-attachments/assets/d9eb0dd8-1120-44e8-a61f-664e144fc42a)
+![UV_disabled](https://github.com/user-attachments/assets/cb16370f-d5c9-4481-af4d-0b04f2846e01)
+
+
 User Verification mode is defined when a database is opened and cannot be changed until that database is closed.
 
 Please note that the methods for connecting to third-party services with autofill and magikeyboard have been greatly improved, and it is much less necessary to view or copy a password in order to use it.
