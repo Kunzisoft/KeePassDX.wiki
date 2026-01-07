@@ -2,11 +2,9 @@ To add a new layer of security and comply with WebAuthn specifications, KeePassD
 
 User Verification is a behavior that allows KeePassDX to **verify that you are the user requesting a sensitive action at the time of that action**.
 
-Among other things, it protects quick access to sensitive data from being read without your consent and allows you to perform an authentication ceremony on an external service in a compliant manner.
+The UV was added to comply with the new Web Authentication methods to perform an authentication ceremony, which allow users to connect to third-party services without having to directly view their credentials. It also prevents careless mistakes if your device falls into the wrong hands for a short period of time.
 
 # User Verification mode
-
-The UV was added to comply with the new Web Authentication methods, which allow users to connect to third-party services without having to directly view their credentials. It also prevents careless mistakes if your device falls into the wrong hands for a short period of time.
 
 However, you may not want to use these verification because simply want to reorganize your database or visually show your passwords so you can access them frequently.
 **In this case, simply open your database with User Verification mode disabled, simply click on the verified user icon on the opening page of your database.** _(Available since version 4.3.1)_
