@@ -1,4 +1,4 @@
-# **Autofill service can fill out the views in other apps** with credentials provided by KeePassDX.
+**Autofill service can fill out the views in other apps** with credentials provided by KeePassDX.
 
 The Autofill service is managed by the system and has limitations. KeePassDX only sends visuals and content that will be displayed and filled by this Android service (as a popup or in the keyboard if it is compatible).
 
