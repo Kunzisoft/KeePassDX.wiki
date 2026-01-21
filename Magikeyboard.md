@@ -1,6 +1,6 @@
-The **Magikeyboard** is an Android keyboard specially designed to fill in forms securely with the elements of a database entry.
+The **Magikeyboard** is an Android keyboard specially designed to fill in forms securely with the elements of a database entry, it types all the characters of your password, or any of your entry field, for you with a single keystroke, which is extremely convenient and does not suffer from form recognition issues.
 
-This automatic fill mode does not depend on the auto-fill services of the device, and does not share its info with other apps. **This is the safest way to fill a form with an entry.**
+This fill mode does not depend on the autofill services of the device, and does not share its information with other applications such as the clipboard. **This is the safest way to fill a form with an entry.**
 
 # Activation
 
@@ -37,41 +37,68 @@ It seems that some Xiaomi devices has changed the MIUI system to block the displ
 
 # Usage
 
-## Entry selection from Magikeyboard
+There are two main methods for populating the Magikeyboard: using the **ceremony** from a form or **manually selecting an entry** from the database.
+
+## Magikeyboard ceremony
+
+### From the key
+
+This is the simplest method for entering information into your form, but it requires you to pay close attention to the information that will be searched for to find the correct entry.
 
 1. In your form, change the default keyboard to MagiKeyboard via
   * clicking on the keyboard button on the bottom right of your screen; or
   * long-pressing the space bar (if your default keyboard permits it); or
   * in another way: (**[Keyboard switcher](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/)** on [F-Droid](https://f-droid.org/en/packages/com.kunzisoft.keyboard.switcher/) or [Play Store](https://play.google.com/store/apps/details?id=com.kunzisoft.keyboard.switcher))
 
+  _Installing **Keyboard Switcher** is recommended because the application allows you to [automatically switch](#keyboard-switcher) to Magikeyboard in several practical cases._
+
 [[images/magikeyboard/keyboard_selection.jpg]]
 
-2. Select your entry with : 
+The keyboard will display a green box, which can be defined by a search context:
+- An **Application ID**, which is defined by a 9 points icon
+- A **URL**, which is defined by a world map icon
 
-* A. The **key button** if the displayed application **package name** matches the one you want in your database, typically in a dedicated app.
+**Warning: If you are in a native application, then you can continue to the next step but if you use the button in a web browser, the search context will be the name of the browser package defined by the Application Id and not the URL of the page. To searching the URL, use [Entry selection from URL sharing](#from-url-sharing) method.** 
+
+2. Select your entry with the **key button** if the displayed **search context** matches the one you want in your database.
 
 [[images/magikeyboard/key_button.jpg]]
 
-**Warning: if you use the button in a web browser, it will be the name of the browser package that will be used and not the URL of the page. For the URL, use method B.** 
+### From URL sharing
 
-* B. The **sharing button in the web browser** to automatically search for the **web domain** (URL) of the form page.
+This method is particularly useful if you are using a web browser and the URL is not recognized by Magikeyboard, this is easily visible if the icon in the green box is not a world map.
+
+_Please note: If you have shared the Autofill context with `Settings → Autofill settings → Share to Magikeyboard` then the URL may be better recognized and sharing from the browser is not necessary. Use the previous method to ensure that your keyboard is populated with the correct entry._
 
 [[images/magikeyboard/web_domain.jpg]]
 
+1. Press the **sharing button of your web browser** to automatically search for the **web domain** (URL) of the form page.
+
 [[images/magikeyboard/share_with.jpg]]
 
-If a database is open, it will be used to select the entry to integrate into the Magikeyboard, otherwise you will have to open a database.
+2. Select the **KeePassDX app icon**
+
+## Populate entry in Magikeyboard
+
+3. If a database is already open, it will be used to select the entry to integrate into the Magikeyboard, otherwise you will have to open a database.
+
 _Note that a bookmarked database with a star will be automatically proposed to you, if you don't want this behavior, just delete the bookmark._
 
-* If you have configured one entry with a compatible URL or package name linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.
-* If no entry matches this information, an entry selection will be requested.
-* If there are multiple entries that match, an entry selection will be requested after a search to filter the results.
- 
-[[images/magikeyboard/entry_selection.jpg]]
+* If no entry matches the search context, an entry selection will be requested.
 
 It is possible to select an existing entry or to create a new one.
 
+[[images/magikeyboard/entry_selection.jpg]]
+
 [[images/magikeyboard/entry_creation.jpg]]
+
+* If you have configured one entry with a compatible URL or package name linked to the search, KeePassDX will directly propose the entry in the Magikeyboard.
+
+[[images/magikeyboard/entry_single.jpg]]
+
+* If there are multiple entries that match, Several entries will be suggested in the Magikeyboard. _By default, the first entry will be selected and highlighted. Feel free to scroll and choose the entry that suits you before pressing the keys to fill in the form._
+
+[[images/magikeyboard/entry_multiple.jpg]]
 
 3. Fill in your fields using the entry elements buttons.
 
@@ -91,9 +118,15 @@ With this method it is possible to automatically populate the keyboard when you 
 
 2. Open the desired entry, a notification appears indicating that the entry is available in the Magikeyboard.
 
+_Note: If the Keyboard Switcher app is installed, you can click on the notification to switch keyboards._
+
+[[images/magikeyboard/entry_notification.jpg]]
+
 3. Open the page of the application or browser containing the form to be filled in.
 
 4. If your keyboard is the default one, change it to the Magikeyboard (with the keyboard button at bottom right off the screen, with a long press on the space bar or another method depending on your keyboard).
+
+_Note: If the Keyboard Switcher app is installed and Auto Magikeyboard switch setting is enabled, an auto switch request is performed._
 
 5. Use the entry elements buttons to fill out the form
 
@@ -102,6 +135,14 @@ With this method it is possible to automatically populate the keyboard when you 
 [[images/magikeyboard/legend.jpg]]
 
 # Tips
+
+## Keyboard Switcher
+
+The [Keyboard Switcher](https://gitlab.com/kunzisoft/Android-KeyboardSwitcher/-/tree/master) application allows you to easily switch keyboards and automatically call the keyboard switching method in several cases: 
+ - When an entry is populated in the Magikeyboard and the `Settings → Form filling → Magikeyboard settings → Auto Magikeyboard switch` setting is enabled
+ - When you click on the notification indicating that an entry is available in Magikeyboard
+
+ **If you also unlock the security permission using the [auto switch procedure](https://gitlab.com/kunzisoft/Android-KeyboardSwitcher/-/blob/master/ReadMe.md#auto-switch) in the Readme file, you will switch automatically without having to manually select the keyboard in the dialog box.**
 
 ## Switch
 
