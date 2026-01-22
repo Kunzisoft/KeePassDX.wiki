@@ -140,7 +140,7 @@ KeePassDX allows its users to test new releases in advance on the Play Store bet
 
 ## Why a Libre and Free version?
 
-All versions currently have the same usage features but with two different purpoes.
+All versions currently have the same usage features but with two different purposes.
 
 KeePassDX is a FLOSS application that provides two builds depending on individual needs, allowing for greater flexibility in adoption, with the underlying desire to maintain freedom and give users choice in all cases.
 
