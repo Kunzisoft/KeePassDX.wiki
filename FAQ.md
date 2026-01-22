@@ -149,7 +149,7 @@ KeePassDX is a FLOSS application that provides two builds depending on individua
    * List of privileged Web Apps for Passkeys, that determines a white-list pre-established by Google, even though it is not necessarily the user's choice.
 - [The Libre version](https://www.f-droid.org/en/packages/com.kunzisoft.keepass.libre/) is the version provided to have no proprietary code, is not linked to any closed services and which best satisfies the philosophy of libre software for user freedom. The app is signed and compiled automatically by F-Droid server from the source code. It is possible to unlock the themes with a procedure.
 
-In both cases, this versions are also available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
+In both cases, these versions are also available on [Github](https://github.com/Kunzisoft/KeePassDX/releases) and signed by the creator of the app _(since version 4.0.3)_.
 
 ## Why two KeePassDX versions on IzzyOnDroid?
 
