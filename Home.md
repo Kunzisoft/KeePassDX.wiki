@@ -1,9 +1,3 @@
-
-![1000000084](https://github.com/user-attachments/assets/5237fb41-4cb3-4663-b94b-1d4a395d0d3c)
-![1000000083](https://github.com/user-attachments/assets/5ceeac72-1713-43ee-aa81-71b9ebfbbde8)
-![1000000082](https://github.com/user-attachments/assets/8a7d092f-790e-472d-b044-81276b980a22)
-![1000000041](https://github.com/user-attachments/assets/b3478225-696a-47ca-b1a5-507524f6fe51)
-![1000000057](https://github.com/user-attachments/assets/bd689b9e-9d8d-40ea-8536-19215c1ebb0a)
 # Welcome to the KeePassDX wiki.
 
 Here you will find info on installation and use of KeePassDX.

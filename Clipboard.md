@@ -1,9 +1,8 @@
- Using the clipboard on your device to copy data from an entry may be convenient, but it is also dangerous.
+Using the clipboard on your device to copy data from an entry may be convenient, but it is also dangerous.
 
-The clipboard is shared by all apps, It is therefore recommended to use this functionality for non-sensitive data. KeePassDX will try to delete the clipboard elements at the end of the time limit but some devices do not allow to delete any data stored in the clipboard.ll` onore onesti * 
-`
+The clipboard is shared by all apps, It is therefore recommended to use this functionality for non-sensitive data. KeePassDX will try to delete the clipboard elements at the end of the time limit but some devices do not allow to delete any data stored in the clipboard.
 
-#Trust
+## Trust
 
 When the application is started for the first time, sensitive data such as passwords and hidden fields are not accessible in the clipboard.
 These fields have a gray copy icon which asks the user if he trusts his clipboard or not. (It is not recommended to trust your clipboard because most are not secure but easy to use.)
