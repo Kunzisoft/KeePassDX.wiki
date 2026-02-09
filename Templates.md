@@ -49,7 +49,7 @@ Here is a non-exhaustive list of formats and options that can be used. Feel free
 
 ```
 n : natural number
-s : string
+c : charcacter
 * : 0 or more
 + : 1 or more
 / : or
@@ -65,9 +65,10 @@ type
 options
    generator:[true/false] -> allows to generate a password with the generator (WARNING : only works if the name of the field is [Password] because of the format restrictions of the basic plugin)
    lines:[many/n+] -> max number of lines (WARNING : only a visual restriction for the text box)
-   default:[s*] -> default string in the field
+   default:[c*] -> default string in the field
 example
    text {generator:true}
+   text {default:newton}
 ```
 
 #### List
@@ -78,8 +79,8 @@ To create a drop-down list to select an item
 type
    list
 options
-   items:[s*(|s*)+] -> builds a list of strings
-   default:[s*] -> selects by default an item from the list
+   items:[c*(|c*)+] -> builds a list of strings
+   default:[c*] -> selects by default an item from the list
 example
    list {default:WPA2, items:WPA3|WPA2|WPA|WEP}
 ```
