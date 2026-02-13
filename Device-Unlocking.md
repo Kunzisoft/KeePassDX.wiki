@@ -134,13 +134,16 @@ KeePassDX only works **locally and uses a symmetric key system that must be very
 
 ## `Not implemented` (internal keystore)
 
-If you see the message `Not implemented (internal keystore code -100)`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
+If you see the message `Not implemented (internal keystore code -100)`, or `keystore code -X`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
 
 https://developer.android.com/privacy-and-security/keystore#HardwareSecurityModule
 
 In most cases, this is due to poor implementation of the biometric API by the OS, where a certificate to access this secure space is incorrect, causing the ROM to lose this functionality.
 
 It is also possible that your system's biometric API may malfunction and cause this error. Please **restart your device to complete your OS update**. If the same error is still displayed after this, **you cannot use biometrics**. Try to unlock with the device credential or simply disabling this feature.
+
+If another application works with biometrics on your device, this does not mean that its implementation is identical and uses the same security levels.
+https://github.com/Kunzisoft/KeePassDX/issues/2426#issuecomment-3896320315
 
 ## `User changed or deleted their auth credentials`
 
