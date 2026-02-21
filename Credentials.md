@@ -49,9 +49,9 @@ It's like locking a safe with a key and sending the locking key to the same safe
 
 It is possible to use a physical key to require an external user action to unlock the database. For more information on this unlocking factor, you can consult the dedicated [page](https://github.com/Kunzisoft/KeePassDX/wiki/Hardware-Key).
 
-## Advanced unlocking
+## Device unlocking
 
-Advanced unlocking is only a database opening aid and cannot be considered as a master unlocking system for KeePass files (in order to keep compatibility with all clients).
+[Device unlocking](https://github.com/Kunzisoft/KeePassDX/wiki/Device-Unlocking) is only a database opening aid and cannot be considered as a master unlocking system for KeePass files (in order to keep compatibility with all clients).
 
 Internally, this unlocking method uses strong password encryption using the phone's internal [keystore](https://developer.android.com/reference/java/security/KeyStore) and a [cipher](https://developer.android.com/reference/javax/crypto/Cipher) to link [biometric](https://developer.android.com/training/sign-in/biometric-auth) recognition and device unlocking in a secure way.
 The encrypted content can then be managed temporarily in a [volatile memory](https://github.com/Kunzisoft/KeePassDX/wiki/Advanced-Unlocking#e-optional-temporary-encrypted-key-memory) or not depending on the needs of the user.
