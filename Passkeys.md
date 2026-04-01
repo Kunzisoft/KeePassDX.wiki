@@ -218,7 +218,7 @@ If you have registered your browser signature in the entry:
 ### Request cancelled
 
 In some native apps, creating a passkey entry is blocked because the app deliberately prevents you from manually saving a passkey entry in a new KeePassDX activity.
-The solution is to create the passkey entry in a web browser and then sign in to the app by agreeing to save the app’s signature in the passkey entry you’ve already created.
+The solution is to create the passkey entry in a web browser in the same device and then sign in to the app by agreeing to save the app’s signature in the passkey entry you’ve already created.
 
 _[Issue X (twitter) blocking passkey creation](https://github.com/Kunzisoft/KeePassDX/issues/2465)_
 
