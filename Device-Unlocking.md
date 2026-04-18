@@ -136,6 +136,12 @@ KeePassDX only works **locally and uses a symmetric key system that must be very
 
 If the "error -28" occurs, your system is in a state where it no longer recognizes the encrypted keys in its keystore, which may be related to a system update. In that case, you will need to reset your biometric system:
 
+Method A:
+1. Under ‘Unlock with Face and Fingerprint’, disable ‘Verify your identity in apps / Use fingerprint’
+2. Restart the device
+3. Re-enable ‘Verify your identity in apps / Use fingerprint’
+
+Method B: 
 1. Completely remove all unlocking credentials in Android settings (biometrics, pin, password etc.)
 2. Turn of the phone then turn it on.
 3. Add your password, fingerprints etc. again
