@@ -18,8 +18,6 @@ User Verification mode is defined when a database is opened and cannot be change
 Please note that the methods for connecting to third-party services with autofill and magikeyboard have been greatly improved, and it is much less necessary to view or copy a password in order to use it.
 If your database remains open with UV mode disabled and the connection to a third-party service requires UV, you will not be able to connect.
 
-It is possible to change the default value of the UV mode with `Settings - App settings - User verification mode`
-
 ## Protected Field
 
 To protect an input field from quick viewing, the UV is added to each sensitive field, including password fields, credit card fields, OTP fields, and customized fields tagged as protected.
