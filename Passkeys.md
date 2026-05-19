@@ -22,7 +22,9 @@ _The service that manages passkeys is **only available on Android version 14 (AP
 
 <img width="400" alt="preffered service" src="https://github.com/user-attachments/assets/830e24f8-e873-466e-9530-120d61a7cbe8" />
 
-_Once selected, the `Credential provider service` toggle is now on, it switches back to off if another Credential provider / Autofill service in the system is selected._
+_Note: It is mandatory to set KeePassDX as the primary autofill service during setup, however once it is enabled, it will show up as an "additional service" in autofill settings, and you can change back to another primary autofill service while enabling KeePassDX as an additional service. This allows you to autofill passwords from a different password manager but still have KeePassDX respond to passkey requests._
+
+_Once selected, the `Credential provider service` toggle is now on, it switches back to off if another Credential provider / Autofill service in the system is selected, but KeePassDX will still respond to passkey requests as long as it is enabled as an "additional service"._
 
 3. A dialog box may ask you if you are sure to trust the app:
 
