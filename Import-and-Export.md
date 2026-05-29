@@ -6,7 +6,9 @@ It is possible to import/export two types of data in KeePassDX :
 
 It is possible to import and export KeePass database files to be compatible with KeePassDX.
 
-However, these operations must be done externally to the application because it does not yet have internal conversion tools. _(Do not hesitate to help with its design)_
+However, these operations must be done externally to the application because it does not yet have internal conversion tools.
+
+_This feature hasn't been a priority so far because importing a database is a one-time operation, only if you already have data from another application, but it requires a significant amount of implementation work. We prefer to focus on the most frequently used day-to-day features rather than on a feature designed to convert users who already have solutions. Do not hesitate to help us design it._
 
 ## Database Import
 
