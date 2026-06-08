@@ -132,9 +132,9 @@ _Study of the Quick Unlock feature : [https://github.com/Kunzisoft/KeePassDX/iss
 
 KeePassDX only works **locally and uses a symmetric key system that must be very strongly protected** (Level 3 with Keystore in Strongbox hardware chip). If other applications do not use this level of security or are simply services with asymmetric key APIs in server exchange, the **biometric recognition can work for these other apps but not with KeePassDX** because the technical prerequisites are not the same.
 
-## `Keystore error -28`
+## `Keystore error`
 
-If the "error -28" occurs, your system is in a state where it no longer recognizes the encrypted keys in its keystore, which may be related to a system update. In that case, you will need to reset your biometric system:
+If the "error -x" occurs _(typically -28 or -100)_, your system is in a state where it no longer recognizes the encrypted keys in its keystore, which may be related to a system update. In that case, you will need to reset your biometric system:
 
 Method A:
 1. Under ‘Unlock with Face and Fingerprint’, disable ‘Verify your identity in apps / Use fingerprint’
@@ -147,11 +147,17 @@ Method B:
 3. Add your password, fingerprints etc. again
 4. Activate biometric unlocking in KeePassDX
 
+Method C:
+1. Clear all KeepassDX data
+2. Disable device unlocking by fingerprint
+3. Reboot
+4. Enable fingerprint setting in KeePassDX
+
 https://github.com/Kunzisoft/KeePassDX/issues/2426#issuecomment-4108287326
 
 ## `Not implemented` (internal keystore)
 
-If you see the message `Not implemented (internal keystore code -100)`, or `keystore code -X`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
+If you see the message `Not implemented`, it means that the key **cannot be stored in the device's dedicated hardware chip**.
 
 https://developer.android.com/privacy-and-security/keystore#HardwareSecurityModule
 
