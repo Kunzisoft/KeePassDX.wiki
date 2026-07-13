@@ -174,6 +174,16 @@ _**Please note: There are still limitations to this method, which depends on the
 
 _Thanks @alensiljak_, [tested](https://github.com/Kunzisoft/KeePassDX/issues/1421#issuecomment-3424039332) with Windows and Android 16 on a Samsung phone, using the [passkeys.io](https://passkeys.io) website. 
 
+# Extensions
+
+## Pseudo-Random Function
+
+Starting with version 4.5.0, KeePassDX supports the Pseudo-Random Function (PRF) extension, that allows web applications to derive secret keys directly from an Entry during Passkey authentication. This unlocks end-to-end encrypted data or decrypting a secure third-party vault using only your passkey, without needing a separate password. Used, for example, to back up data in WhatsApp.
+The `KPEX_PASSKEY_PRF` field contained in your Passkey entry is the secret used to encrypt the symmetric content requested by the extension.
+You can try out the extension on: 
+ - Corbado : https://webauthn-passkeys-prf-demo.explore.corbado.com
+ - PasskeyPRF : https://www.passkeyprf.com/
+
 # Errors
 
 ## No dialog appears
