@@ -39,6 +39,8 @@ You will usually configure this behavior in your browser settings `Browser : Set
 
 <img width="select privileged app" alt="Image" src="https://github.com/user-attachments/assets/695b46bc-ee8b-4e59-b170-47eaefd4a1c2" />
 
+6. In many browsers, you need to enable Autofill settings for third parties in order to use passkeys (see [Browser Autofill service](#Browser-Autofill-Service)).
+
 ## Settings
 
 ### Close Database
@@ -189,6 +191,12 @@ You can try out the extension on:
 ## No dialog appears
 
 If no passkey window appears, check that your **Android ROM and web browser is compatible and up to date**. Otherwise, try restarting the Credential Provider Service by **disabling and re-enabling the toggle**.
+
+### Browser Autofill Service
+
+Please be sure to **enable the Autofill service for third parties in your browser**.
+The _Credential Provider service_ is basically the same old _Autofill service_ with new features, and because browsers block services outside their ecosystem by default, you must configure this behavior manually from your browser. Feel free to leave feedback for the developers of your favorite browser to help change and improve this behavior.
+https://github.com/Kunzisoft/KeePassDX/wiki/AutoFill#no-autofill-view-display
 
 ## Privileged Apps
 
