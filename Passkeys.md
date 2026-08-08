@@ -219,6 +219,10 @@ In order to meet minimum security requirements, KeePassDX verifies that a passke
 If you try to log in to an app whose signature is not recognized by the passkey, a “Wrong signature for [appId]” error will appear.
 This is a security measure designed to prevent you from signing in using an app that hasn't been signed by the developer of the app that generated the passkey, as the app may have been tampered with. Make sure you know where you downloaded the app from.
 
+Some developers ship several apps that are meant to work with the same passkey. For example, [Telegram](https://telegram.org/) has a direct download from their website app with app id `org.telegram.messenger.web` and a Google Play Store app with id `org.telegram.messenger`. Passkeys are meant to work across versions and Telegram confirms that in their [assetlinks.json](https://telegram.org/.well-known/assetlinks.json). However, KeePassDX cannot fetch this file because it does not have internet access. This results in a wrong signature error if you try to use the passkey from one app version in the other.
+
+You can fix this by manually editing the passkey entry. KeePassDX keeps track of which app the passkey belongs to with the entries`AndroidApp` and `AndroidApp Signature`. You can add an additional app by creating new entries `AndroidApp_1` and `AndroidApp Signature_1` with the appropriate values for the other app.
+
 ## User not verified
 
 If the message `User verification is not allowed for this opened database` appears, it means that you have opened your database with User Verification mode disabled and that the service is requesting it. Simply close your database and restart the service authentication which will force your database to open in User Verification mode.
