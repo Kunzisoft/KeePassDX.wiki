@@ -192,6 +192,8 @@ If no form is detected and no autofill view shown, there may be several reasons:
 
 * Chrome and its derivatives (Brave, etc...) require you to enable the `Setting -> Autofill services -> Autofill using another service directly from the browser` from a specific version, otherwise the compatibility service will be used and may not be compatible with your browser or operating system.
 
+* Some keyboards capture Autofill service but do not display remote views. In this case, use another compatible keyboard or disable the setting: `Settings > Form filling > Auto fill settings > Inline suggetions` to display Autofill views as pop-ups. (https://github.com/Kunzisoft/KeePassDX/issues/2639#issuecomment-5284286516)
+
 * If the problem persists, go to chrome://flags in Chrome 141 (or brave://flags) and enable: #autofill-update-context-for-web-contents.
 
 ## Autofill OTP Token
