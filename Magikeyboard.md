@@ -58,7 +58,13 @@ The keyboard will display a green box, which can be defined by a search context:
 - An **Application ID**, which is defined by a 9 points icon
 - A **URL**, which is defined by a world map icon
 
-**Warning: If you are in a native application, then you can continue to the next step but if you use the button in a web browser, the search context will be the name of the browser package defined by the Application Id and not the URL of the page. To searching the URL, use [Entry selection from URL sharing](#from-url-sharing) method.** 
+**WARNING:**
+ - If you use the key button to fill out a form in a web browser, the search context may be the name of the browser package defined by the application ID, rather than the page's URL. You must make sure that the page's URL appears in the Magikeyboard green box:
+   1. If the URL is not present but the browser's app ID is displayed, use the [Entry selection from URL sharing](#from-url-sharing) method.
+   2. If the URL is displayed correctly, simply click the key button on the Magikeyboard.
+ - If you want to fill out a form in a native Android app (rather than a web page form in a browser), the app ID is displayed, then you can continue to the next step.
+
+_By enabling “Settings - Form filling - Share to Magikeyboard”, you'll significantly increase the chances of the URL context being displayed correctly, so you won't have to share it from the browser, because you'll be allowing Autofill to share its context. If you don't want Autofill pop-ups to appear in addition to Magikeyboard, you can disable "Settings - Form filling - Autofill settings - Autofill suggestions"._
 
 2. Select your entry with the **key button** if the displayed **search context** matches the one you want in your database.
 
