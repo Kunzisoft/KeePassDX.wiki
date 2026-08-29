@@ -41,6 +41,8 @@ You will usually configure this behavior in your browser settings `Browser : Set
 
 6. In many browsers, you need to enable Autofill settings for third parties in order to use passkeys (see [Browser Autofill service](#Browser-Autofill-Service)).
 
+7. The Credentials Providers service also enables the Autofill service by default, since the two are closely related. If you do not want to use Autofill, you can disable Autofill suggestions and pop-ups by enabling `Settings -> Form filling -> Autofill settings -> Autofill suggestions`.
+
 ## Settings
 
 ### Close Database
