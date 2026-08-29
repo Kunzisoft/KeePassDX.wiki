@@ -114,9 +114,10 @@ At this stage, the keyboard will be replaced by your previous keyboard if the se
 
 With this method it is possible to automatically populate the keyboard when you manually select an entry while browsing a database.
 
-1. Activate the setting `Settings → Form filling → Magikeyboard settings → Entry selection`.
+_WARNING: Starting with version 4.5.0, this workflow is no longer automatic and cannot be enabled in the settings; instead, it must be activated manually to avoid conflicts._
 
-2. Open the desired entry, a notification appears indicating that the entry is available in the Magikeyboard.
+1. Open the desired entry to be sent to the keyboard.
+2. Click on the entry icon, a notification appears indicating that the entry is available in the Magikeyboard.
 
 _Note: If the Keyboard Switcher app is installed, you can click on the notification to switch keyboards._
 
