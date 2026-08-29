@@ -185,6 +185,9 @@ _Note that several browsers derived from Chromium code will not be compatible wi
 ## No Autofill view display
 
 If no form is detected and no autofill view shown, there may be several reasons: 
+
+* You have disabled the setting that prevents Autofill suggestion pop-ups from appearing when you use the Magikeyboard. In that case, simply re-enable `Settings -> Form filling -> Autofill settings -> Autofill suggestions`.
+
 * The KeePassDX Autofill service is enabled in the system but not initialized. Following a structural update _(such as version 4.2.0 which adds Passkey)_, the autofill service may no longer be recognized. **Simply disable the KeePassDX Autofill toggle and re-enable it even if it's already selected.**:
   - Select `None` in `Android settings -> preferred autofill service`
   - Go back
