@@ -23,3 +23,4 @@ The app is constantly changing, feel free to adapt and update the help procedure
  * [Attachments](https://github.com/Kunzisoft/KeePassDX/wiki/Attachments)
  * [Templates](https://github.com/Kunzisoft/KeePassDX/wiki/Templates)
  * [Log](https://github.com/Kunzisoft/KeePassDX/wiki/Log)
+ * [Opening error](https://github.com/Kunzisoft/KeePassDX/wiki/Opening-Error)
