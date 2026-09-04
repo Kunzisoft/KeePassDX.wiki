@@ -73,7 +73,7 @@ _This method is less compatible with cloud applications that, for the majority, 
 If you want to **maximize openness compatibility with a cloud app**:
 - **Press and hold the `Open existing vault` button** to open a file using the get content action.
 
-_With this method, the file's URI will explicitly become invalid after a certain amount of time, and you will need to select it again from its location._
+_With this method, the file’s URI will explicitly become invalid after a certain amount of time, you will need to select it again from its location, and the database may not be saved, depending on how your file manager works._
 
 <img width="400" alt="File manager ACTION_GET_CONTENT" src="https://github.com/user-attachments/assets/91ef938a-14fc-42de-b37f-74ef7efc9857" />
 
