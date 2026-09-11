@@ -1,16 +1,27 @@
 It is possible to import/export two types of data in KeePassDX : 
 * The data in a password database
-* The properties of the application parameters
+* The properties of the app parameters
 
 # Database
 
-It is possible to import and export KeePass database files to be compatible with KeePassDX.
+Importing and exporting databases containing your sensitive data allows you to switch between ecosystems and applications as you see fit.
+These actions can be performed in several different ways, either by using a dedicated protocol or by manually exporting the data.
 
-However, these operations must be done externally to the application because it does not yet have internal conversion tools.
+## Credential Exchange Format (CXF)
 
-_This feature hasn't been a priority so far because importing a database is a one-time operation, only if you already have data from another application, but it requires a significant amount of implementation work. We prefer to focus on the most frequently used day-to-day features rather than on a feature designed to convert users who already have solutions. Do not hesitate to help us design it._
+This is the safest way to import/export your credentials from/to another file manager, and it's even compatible with Passkeys
 
-## Database Import
+This is the method that KeePassDX will recommend but is not yet available and currently in development. Follow its progress via the [issue](https://github.com/Kunzisoft/KeePassDX/issues/2705).
+
+## Plaintext
+
+It is possible to import and export KeePass database files (.kdbx) in KeePassDX but not plain text (.csv, .json or .xml) files for several reasons. Although this method has been commonly used in the past by other programs, it requires the use of an unencrypted text file containing your login credentials, poses a security risk to your data and does not allow you to transfer your Passkeys from one credential manager to another.
+
+**KeePassDX does not and will not offer this plaintext import feature. Instead, it focuses on integrating new secure protocols for data transfer.**
+
+But these operations must be done externally to the app.
+
+### Import
 
 There are several ways to convert an external database file into a KeePass file with a .KDBX extension, but the best and easiest way is to **use a flat file that can be parsed more easily by the import tools**.
 
@@ -18,7 +29,7 @@ So, if you already have another password manager not compatible with KeePass, yo
 
 _Refer to your previous software manual for more information._
 
-### Import with computer
+#### Import with computer
 
 This method is recommended if you own a computer, it allows you to import with a configurable setting all the data from your CSV with a KeePass application that you will be able to use every day on your office machine. :kangaroo: 
 
@@ -28,7 +39,7 @@ This method is recommended if you own a computer, it allows you to import with a
 
 3. Get your .KDBX file on your portable device to use it with KeePassDX
 
-### Import with browser
+#### Import with browser
 
 This method allows you to use only the browser to convert files. Be careful though, some .CSV files are not compatible. :eagle: 
 
@@ -51,7 +62,7 @@ Now you can open it with your favourite Keepass app
 
 _(Thanks to [JavaCoder19](https://telegra.ph/CSV-to-KDBX-05-07))_
 
-### Hard way
+#### Hard way
 
 This method is very complicated but works only with a phone with F-Droid tools. :rabbit: 
 
@@ -76,7 +87,7 @@ Then visit localhost:8080 on your browser
 ps:requires git and python installed on termux
 
 
-## Database Export
+### Export
 
 The export must also be done with an external tool, [KeePass2](https://keepass.info/help/base/importexport.html), [KeePassXC](https://keepassxc.org/docs/KeePassXC_UserGuide.html#_exporting_databases) and [KeeWeb](https://app.keeweb.info/) all offer to convert your .KDBX file into a flat file.
 
